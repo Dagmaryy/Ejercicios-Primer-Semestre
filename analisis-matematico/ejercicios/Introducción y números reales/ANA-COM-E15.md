@@ -1,0 +1,29 @@
+---
+id: ANA-COM-E15
+asignatura: Análisis Matemático
+tema: Introducción y números reales
+subtema: Supremo y máximo
+dificultad: baja
+peso_examen: 1
+tipo: Pregunta de comprobación
+fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo I, pregunta de comprobación 5 (pág. 74)
+evaluacion_viernes: no
+dominio: 0
+intentos: 0
+fallos: 0
+causa_error: 
+ultimo_intento: 
+proximo_repaso: 
+---
+
+# Tomo I, Capítulo I: ¿Qué diferencia existe entre supremo y máximo?
+
+Referencia: libro «Análisis Matemático I» del Dr. Carlos Sánchez Fernández, Tomo I (Teoría de Límites), Capítulo I, sección «Preguntas de comprobación». Enunciado transcrito visualmente del PDF escaneado original.
+
+¿Qué diferencia existe entre supremo y máximo de un conjunto? Dé un ejemplo ilustrativo.
+
+## Registro
+
+- Resultado:
+- Dominio tras el intento (0-3):
+- Causa del error, si hubo (concepto, procedimiento, prerequisito, código, interpretación, descuido, tiempo):

@@ -1,0 +1,93 @@
+# Índices de Análisis Matemático I y Análisis Matemático II
+
+Actualizado el 2026-11-28 con conteos verificados en disco. **Análisis Matemático I: 938 notas. Análisis Matemático II: 108 notas.** (Total de ambos bancos: 1.046.)
+
+Las notas viven en `Banco/Análisis Matemático/` (AMI) y `Banco/Análisis Matemático II/` (AMII), una carpeta por tema. El banco es solo de enunciados: las soluciones, cuando existen, están únicamente en los PDF fuente que subió Dagmary.
+
+---
+
+# Análisis Matemático I — 938 notas
+
+## Por tema (carpeta)
+
+- Límites: 354
+- Continuidad: 206
+- Derivada y diferencial: 157
+- Introducción y números reales: 126
+- Funciones: 95
+
+## Series (qué es cada una y de dónde sale)
+
+| Serie | Notas | Rango | Fuente |
+|---|---|---|---|
+| ANA-TOM1 | 80 | E01–E80 | Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I: ejercicios para el trabajo independiente y complementarios, págs. impresas 10–103 |
+| ANA-TOM2 | 72 | E01–E72 | Ídem, págs. impresas 104–203 |
+| ANA-TOM3 | 110 | E01–E110 | Ídem, págs. impresas 204–336 |
+| ANA-COM | 78 | E01–E78 | Preguntas de comprobación del Tomo I (Preliminares 10, Cap. I 10, Cap. II 18, Cap. III 15, Cap. IV 10, Cap. V 15) |
+| ANA-CAP | 115 | E01–E121 (con huecos de fusiones) | Colecciones de ejercicios por capítulos, curso 2022: Cap. 1 «Introducción al Análisis Matemático», Cap. 2 «Funciones y sus límites. Continuidad», Cap. 3 «Derivada y diferencial» |
+| ANA-FUN | 62 | E01–E65 (con huecos) | Curso FUNCIONES (MSc. Valentina Badía Albanés, MATCOM-UH) |
+| ANA-PRE | 8 | E01–E08 | Clases prácticas Tema 1, clase práctica 1 |
+| ANA-LIM | 45 | E01–E51 (con huecos) | Clases prácticas Tema 1 (CP2–CP6) y clases de ejercicios 5, 6, 8 y 9 |
+| ANA-CON | 35 | E01–E48 (con huecos) | Clases de ejercicios 7, 8, 9 y 10 |
+| ANA-DER | 86 | E02–E91 | Cap. 3 de 2022 (la mayoría) + Clase 11 de ejercicios (E89–E91) |
+| ANA-EXD | 36 | E10–E45 | Colección de exámenes históricos de Juan Carlos, carpetas fuera de «Pruebas diana» (1999–2014) |
+| ANA-EXJ | 136 | E001–E431 (numeración compartida con AM2-EXJ) | Colección de exámenes «de Jaime» (1999–2016) |
+| ANA-EXH | 42 | Bloques E001–E004, E100–E122, E200–E223 (numeración compartida con AM2-EXH) | Colección «Pruebas diana» de Juan Carlos: 54 exámenes, 1999–2013 |
+| ANA-EXA | 4 | E01–E05 (la E04 se fusionó en ANA-CON-E45) | Examen Extraordinario de Análisis Matemático I, curso 2024-2025 (foto) |
+| ANA-REC | 29 | E01–E29 | Exámenes recientes en foto que la profesora mandó a mirar (ver detalle abajo) |
+
+### El Tomo I (series ANA-TOM y ANA-COM)
+
+- El libro tiene **336 páginas impresas** (166 hojas escaneadas, cada una un pliego de 2 páginas). De él se extrajeron solo los «Ejercicios para el trabajo independiente» y los «Ejercicios y problemas complementarios» (262) y las «Preguntas de comprobación» (78). Los «Ejercicios resueltos» no generan notas.
+- El Tomo I es «Teoría de Límites»: llega hasta Continuidad (§ V.9, continuidad uniforme). **No contiene derivada ni regla de L'Hôpital**; ese bloque del temario está cubierto en el banco por ANA-CAP (Cap. 3), ANA-DER y las clases.
+- **HUECO en el escaneo: las páginas impresas 308–309 no están** (la parte salta de la 307 a la 310): faltan los ejercicios 1–4 de § V.9 (continuidad uniforme). Si Dagmary consigue esas dos páginas, son +4 ejercicios. Las págs. 1–9 son los ensayos de la Introducción, sin ejercicios.
+
+### Serie ANA-REC (exámenes recientes en foto, 2026-11-28)
+
+29 notas nuevas y 16 referencias cruzadas en notas existentes, de 14 fotos: Extraordinario Curso 2023, Mundial Curso 2022, Final Curso 2021, Extraordinario Curso 2021, Extraordinario Curso 2022, Final Curso 2022, Extraordinario Curso 2024, Final 2024-2025, Tercera Convocatoria 2024-2025, TC 1 y TC 2 de 2024-2025, Intrasemestral 1 Curso 2022 (Variante A), Intrasemestral 2021 e Intrasemestral 1 2025-26. Solo enunciados impresos; las anotaciones manuscritas de corrección no se incorporan.
+
+Comparación de formato (hecha el 2026-11-28): frente a los 29 exámenes completos históricos, los 10 completos recientes suben en continuidad (58,6 % → 90 %), convergencia de sucesiones (55,2 % → 90 %) y Bolzano/raíces (34,5 % → 80 %), y **las series numéricas desaparecen (58,6 % → 0 %)**. La guía de estudio con el detalle está en `goals/exercise-banks-and-community-repository/files/guia-estudio-analisis-matematico-i.md`.
+
+## Advertencias vigentes (Análisis I)
+
+- **9 notas fronterizas AMI/AMII pendientes de decisión de Dagmary** (siguen en Análisis I, no se han movido): ANA-EXJ-E023, ANA-EXJ-E339, ANA-EXJ-E341, ANA-EXJ-E344 y ANA-EXJ-E347 (baterías V/F mixtas con 1–2 incisos de integrales), ANA-EXJ-E346 (Taylor como aproximación) y ANA-EXJ-E104, ANA-EXJ-E110, ANA-EXJ-E130 (series paramétricas de exámenes de AMI). No se creó ninguna nota AM2-MIG: ningún ejercicio puro de Análisis II se coló en el banco de AMI.
+- **Marcas [dudoso]**: quedan marcas de transcripción en 23 notas de AMI, casi todas de las colecciones de exámenes en .doc/.docx (fórmulas recuperadas del XML/WMF con algún dato no del todo legible); cada nota explica en el propio inciso qué es lo dudoso. Las dos de la serie ANA-REC son por foto cortada: **ANA-REC-E08** (Final 2021, ej. 3, la parábola: solo se lee el comienzo) y **ANA-REC-E29** (Final 2022, ej. 5: cortado en la foto). En ANA-EXH-E211 y ANA-EXH-E212 la fórmula de la sucesión no era legible en el .doc original y solo se conserva lo asociado.
+- No procesados por estar cortados en las fotos: el comienzo de un ejercicio 5 en la foto del Final 2024-2025 y el encabezado de otro examen al final de la foto del Intrasemestral 1 2025-26 (posible página siguiente no recibida).
+- Advertencias puntuales de transcripción (del llenado): ANA-LIM-E25 (Clase 5, ej. 1a): denominador impreso «t^2 + 2t - b», probable errata del original. ANA-CON-E06 (Clase 7, ej. 6): primera rama impresa «tax x», transcrita como tan x. ANA-LIM-E49 (Clase 9, EI ej. 1h): exponente con una «a» dudosa en el original. Ejercicios con gráfico (Clase 5 ej. 6; Clase 6 ej. 5 y TI ej. 4): la nota indica la página del PDF donde está el gráfico.
+- La Guía de estudio I no genera notas propias: sus ejercicios son los de las Clases prácticas (referenciados en cada nota). Las clases 12 y 13 solo tienen teoría, sin ejercicios asociados.
+
+## Calidad (auditorías del 2026-11-28)
+
+- Llenado inicial auditado: 25 duplicados fusionados (las notas conservadas ganaron la sección «También aparece como» con las demás fuentes) y 6 formulaciones corregidas contra su fuente.
+- Serie ANA-CAP restaurada contra los PDF originales: 112 notas reescritas en LaTeX limpio (la extracción plana había perdido o alterado datos); 3 erratas de los originales corregidas a petición de Dagmary y anotadas en la nota (ANA-CAP-E93, ANA-CAP-E95, ANA-CAP-E113).
+- Barrido final de duplicados entre todas las series: 82 fusiones + 5 entre series viejas. Re-escaneo: **0 duplicados exactos**, IDs únicos, frontmatter completo.
+- Verificación de resolubilidad por muestreo (ejercicios resueltos de verdad): Análisis 30/30 tras las correcciones aplicadas.
+
+---
+
+# Análisis Matemático II — 108 notas
+
+Banco de la asignatura del segundo semestre, creado el 2026-11-28: lo que en las colecciones de exámenes caía después de L'Hôpital no se descartó, se clasificó aquí. Frontmatter con `asignatura: Análisis Matemático II`.
+
+## Por tema (carpeta)
+
+- Integrales: 59
+- Aplicaciones de la integral: 24
+- Series: 11
+- Integrales impropias: 7
+- Ecuaciones diferenciales: 3
+- Continuidad (de varias variables): 2
+- Fórmula de Taylor: 2
+
+## Series
+
+| Serie | Notas | Rango | Fuente |
+|---|---|---|---|
+| AM2-EXD | 7 | E01–E07 | Colección de exámenes históricos de Juan Carlos, carpetas fuera de «Pruebas diana» |
+| AM2-EXJ | 42 | E001–E403 (numeración compartida con ANA-EXJ) | Colección de exámenes «de Jaime» |
+| AM2-EXH | 59 | E001–E227 (numeración compartida con ANA-EXH; bloques E001–E004, E100–E128, E200–E227) | Colección «Pruebas diana» de Juan Carlos |
+
+## Advertencias vigentes (Análisis II)
+
+- 13 notas llevan marcas [dudoso: …] de transcripción (fórmulas de .doc/.docx recuperadas del XML con algún elemento no del todo seguro); cada una lo explica en el inciso afectado. Entre ellas AM2-EXH-E206 y AM2-EXH-E208 (miembro/fracción reconstruidos de la lámina de fórmulas del original).
+- Las 9 notas fronterizas listadas en la parte de Análisis I siguen físicamente en el banco de AMI a la espera de la decisión de Dagmary; si decide moverlas o partirlas, este índice se actualiza entonces.
