@@ -1,18 +1,18 @@
 # Índices de Análisis Matemático I y Análisis Matemático II
 
-Actualizado el 2026-11-28 con conteos verificados en disco. **Análisis Matemático I: 938 notas. Análisis Matemático II: 108 notas.** (Total de ambos bancos: 1.046.)
+Actualizado el 2026-11-28 con conteos verificados en disco. **Análisis Matemático I: 927 notas. Análisis Matemático II: 117 notas.** (Total de ambos bancos: 1.044.)
 
 Las notas viven en `Banco/Análisis Matemático/` (AMI) y `Banco/Análisis Matemático II/` (AMII), una carpeta por tema. El banco es solo de enunciados: las soluciones, cuando existen, están únicamente en los PDF fuente que subió Dagmary.
 
 ---
 
-# Análisis Matemático I — 938 notas
+# Análisis Matemático I — 927 notas
 
 ## Por tema (carpeta)
 
-- Límites: 354
-- Continuidad: 206
-- Derivada y diferencial: 157
+- Límites: 350
+- Continuidad: 205
+- Derivada y diferencial: 151
 - Introducción y números reales: 126
 - Funciones: 95
 
@@ -31,8 +31,8 @@ Las notas viven en `Banco/Análisis Matemático/` (AMI) y `Banco/Análisis Matem
 | ANA-CON | 35 | E01–E48 (con huecos) | Clases de ejercicios 7, 8, 9 y 10 |
 | ANA-DER | 86 | E02–E91 | Cap. 3 de 2022 (la mayoría) + Clase 11 de ejercicios (E89–E91) |
 | ANA-EXD | 36 | E10–E45 | Colección de exámenes históricos de Juan Carlos, carpetas fuera de «Pruebas diana» (1999–2014) |
-| ANA-EXJ | 136 | E001–E431 (numeración compartida con AM2-EXJ) | Colección de exámenes «de Jaime» (1999–2016) |
-| ANA-EXH | 42 | Bloques E001–E004, E100–E122, E200–E223 (numeración compartida con AM2-EXH) | Colección «Pruebas diana» de Juan Carlos: 54 exámenes, 1999–2013 |
+| ANA-EXJ | 127 | E001–E431 (numeración compartida con AM2-EXJ) | Colección de exámenes «de Jaime» (1999–2016) |
+| ANA-EXH | 40 | Bloques E001–E004, E100–E122, E200–E223 (numeración compartida con AM2-EXH) | Colección «Pruebas diana» de Juan Carlos: 54 exámenes, 1999–2013 |
 | ANA-EXA | 4 | E01–E05 (la E04 se fusionó en ANA-CON-E45) | Examen Extraordinario de Análisis Matemático I, curso 2024-2025 (foto) |
 | ANA-REC | 29 | E01–E29 | Exámenes recientes en foto que la profesora mandó a mirar (ver detalle abajo) |
 
@@ -50,7 +50,7 @@ Comparación de formato (hecha el 2026-11-28): frente a los 29 exámenes complet
 
 ## Advertencias vigentes (Análisis I)
 
-- **9 notas fronterizas AMI/AMII pendientes de decisión de Dagmary** (siguen en Análisis I, no se han movido): ANA-EXJ-E023, ANA-EXJ-E339, ANA-EXJ-E341, ANA-EXJ-E344 y ANA-EXJ-E347 (baterías V/F mixtas con 1–2 incisos de integrales), ANA-EXJ-E346 (Taylor como aproximación) y ANA-EXJ-E104, ANA-EXJ-E110, ANA-EXJ-E130 (series paramétricas de exámenes de AMI). No se creó ninguna nota AM2-MIG: ningún ejercicio puro de Análisis II se coló en el banco de AMI.
+- **Regla de fidelidad AMI/AMII (Dagmary, 2026-11-28): los ejercicios se conservan completos y fieles a su examen, sin cortarlos por incisos; todo ejercicio con al menos un inciso de Análisis Matemático II vive ENTERO en el banco de Análisis Matemático II.** Esto revirtió la partición por incisos aplicada horas antes el mismo día. Salieron de este banco 9 notas, ahora completas en la serie AM2-MIG de Análisis II: ANA-EXJ-E023 → AM2-MIG-E01, ANA-EXJ-E344 → AM2-MIG-E02, ANA-EXJ-E347 → AM2-MIG-E03, ANA-EXJ-E346 → AM2-MIG-E04, ANA-EXJ-E104 → AM2-MIG-E05, ANA-EXJ-E339 → AM2-MIG-E08, ANA-EXJ-E341 → AM2-MIG-E09, ANA-EXH-E114 → AM2-MIG-E10 y ANA-EXH-E102 → AM2-MIG-E11. ANA-EXJ-E110 y ANA-EXJ-E130 ya habían migrado enteras (AM2-MIG-E06 y AM2-MIG-E07) y no cambian. Ojo: las notas ANA-EXD-E39 y ANA-EXD-E41 (versiones de la colección de Juan Carlos de los mismos exámenes que AM2-MIG-E08 y E09) se quedan en este banco con solo los incisos de Análisis I, como ya venían de su procesamiento original; sus Referencias apuntan ahora a la nota completa de Análisis II.
 - **Marcas [dudoso]**: quedan marcas de transcripción en 23 notas de AMI, casi todas de las colecciones de exámenes en .doc/.docx (fórmulas recuperadas del XML/WMF con algún dato no del todo legible); cada nota explica en el propio inciso qué es lo dudoso. Las dos de la serie ANA-REC son por foto cortada: **ANA-REC-E08** (Final 2021, ej. 3, la parábola: solo se lee el comienzo) y **ANA-REC-E29** (Final 2022, ej. 5: cortado en la foto). En ANA-EXH-E211 y ANA-EXH-E212 la fórmula de la sucesión no era legible en el .doc original y solo se conserva lo asociado.
 - No procesados por estar cortados en las fotos: el comienzo de un ejercicio 5 en la foto del Final 2024-2025 y el encabezado de otro examen al final de la foto del Intrasemestral 1 2025-26 (posible página siguiente no recibida).
 - Advertencias puntuales de transcripción (del llenado): ANA-LIM-E25 (Clase 5, ej. 1a): denominador impreso «t^2 + 2t - b», probable errata del original. ANA-CON-E06 (Clase 7, ej. 6): primera rama impresa «tax x», transcrita como tan x. ANA-LIM-E49 (Clase 9, EI ej. 1h): exponente con una «a» dudosa en el original. Ejercicios con gráfico (Clase 5 ej. 6; Clase 6 ej. 5 y TI ej. 4): la nota indica la página del PDF donde está el gráfico.
@@ -65,29 +65,30 @@ Comparación de formato (hecha el 2026-11-28): frente a los 29 exámenes complet
 
 ---
 
-# Análisis Matemático II — 108 notas
+# Análisis Matemático II — 117 notas
 
 Banco de la asignatura del segundo semestre, creado el 2026-11-28: lo que en las colecciones de exámenes caía después de L'Hôpital no se descartó, se clasificó aquí. Frontmatter con `asignatura: Análisis Matemático II`.
 
 ## Por tema (carpeta)
 
-- Integrales: 59
+- Integrales: 63
 - Aplicaciones de la integral: 24
-- Series: 11
+- Series: 15
 - Integrales impropias: 7
 - Ecuaciones diferenciales: 3
 - Continuidad (de varias variables): 2
-- Fórmula de Taylor: 2
+- Fórmula de Taylor: 3
 
 ## Series
 
 | Serie | Notas | Rango | Fuente |
 |---|---|---|---|
-| AM2-EXD | 7 | E01–E07 | Colección de exámenes históricos de Juan Carlos, carpetas fuera de «Pruebas diana» |
+| AM2-EXD | 5 | E01–E07 (quedan E02 y E04–E07; E01 y E03 se fusionaron en AM2-MIG-E08 y E09) | Colección de exámenes históricos de Juan Carlos, carpetas fuera de «Pruebas diana» |
 | AM2-EXJ | 42 | E001–E403 (numeración compartida con ANA-EXJ) | Colección de exámenes «de Jaime» |
 | AM2-EXH | 59 | E001–E227 (numeración compartida con ANA-EXH; bloques E001–E004, E100–E128, E200–E227) | Colección «Pruebas diana» de Juan Carlos |
+| AM2-MIG | 11 | E01–E11 | Ejercicios de examen COMPLETOS y fieles que viven en este banco por la regla de fidelidad (al menos un inciso de Análisis II → la nota entera va a Análisis II): E01 ← ANA-EXJ-E023, E02 ← ANA-EXJ-E344, E03 ← ANA-EXJ-E347, E04 ← ANA-EXJ-E346, E05 ← ANA-EXJ-E104, E06 ← ANA-EXJ-E110, E07 ← ANA-EXJ-E130 (estos siete de la colección «de Jaime»), E08 ← ANA-EXJ-E339 (con el inciso c de AM2-EXD-E01 fusionado), E09 ← ANA-EXJ-E341 (con el inciso d de AM2-EXD-E03 fusionado), E10 ← ANA-EXH-E114 y E11 ← ANA-EXH-E102 (estos dos de «Pruebas diana») |
 
 ## Advertencias vigentes (Análisis II)
 
 - 13 notas llevan marcas [dudoso: …] de transcripción (fórmulas de .doc/.docx recuperadas del XML con algún elemento no del todo seguro); cada una lo explica en el inciso afectado. Entre ellas AM2-EXH-E206 y AM2-EXH-E208 (miembro/fracción reconstruidos de la lámina de fórmulas del original).
-- Las 9 notas fronterizas listadas en la parte de Análisis I siguen físicamente en el banco de AMI a la espera de la decisión de Dagmary; si decide moverlas o partirlas, este índice se actualiza entonces.
+- **Regla de fidelidad (Dagmary, 2026-11-28): ejercicios completos, sin cortar por incisos; con al menos un inciso de Análisis II, la nota entera vive aquí.** La serie AM2-MIG (E01–E11) reúne esos ejercicios completos: nueve salieron del banco de Análisis I (siete que se habían partido por incisos horas antes y se reunieron: E01–E05 y E08–E09; más ANA-EXH-E114 → E10 y ANA-EXH-E102 → E11, que no se habían partido pero traían un inciso de integrales) y dos ya estaban enteros (E06, E07). AM2-EXD-E01 y AM2-EXD-E03 (incisos sueltos de la colección de Juan Carlos) se fusionaron en las notas completas de sus ejercicios, AM2-MIG-E08 y AM2-MIG-E09, con su procedencia registrada en «También aparece como». Los solapes parciales de otros exámenes (p. ej., el inciso d de AM2-MIG-E01, que también aparece en AM2-EXH-E227 y en las baterías de AM2-EXH-E109 y E126) quedan como referencias cruzadas, sin fusionar.

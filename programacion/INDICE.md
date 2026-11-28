@@ -172,6 +172,7 @@ Detectados 34 duplicados que NO se crearon (factorial, Fibonacci, Hanói, Collat
 
 ### Examen parcial y enunciados sueltos — 11 notas nuevas
 - Examen parcial de Programación, Versión A (2026-2027): 7 (PROG-EX-DIV-01, PROG-EX-DIC-01 a 03, PROG-EX-LIS-17, PROG-EX-FUN-01, PROG-EX-COND-01). La pregunta 8 no crea nota: es variante ya anotada en PROG-LIS-E01 y en PROG-EX-COND-01.
+- Examen parcial de Programación, Versiones B, C y D (2026-2027): **0 notas nuevas** (procesadas el 2026-11-28). Las tres versiones traen las mismas 8 preguntas que la Versión A, con enunciados idénticos y solo cambia el orden: quedaron como referencias cruzadas en «También aparece como» de las 7 notas de la Versión A, con el número de ejercicio que ocupa en cada versión, y la anotación de la pregunta 8b en PROG-EX-COND-01 se extendió a las tres versiones (la 8a ya estaba anotada para las cuatro versiones en PROG-LIS-E01). El total del banco no cambia: **618 notas**.
 - Traza con diccionarios (pe_tc): 3 (PROG-EX-DIC-04 a 06)
 - «Nivelando Terrenos»: 1 (PROG-DVA-E12)
 

@@ -49,6 +49,10 @@ def merge(a, b):
 
 Devuelve:
 
+## También aparece como
+
+- También aparece como: Examen parcial Versión B, curso 2026-2027, ejercicio 3; Examen parcial Versión C, curso 2026-2027, ejercicio 2; Examen parcial Versión D, curso 2026-2027, ejercicio 8 (enunciado idéntico en las cuatro versiones; cambia solo el orden de las preguntas dentro del examen).
+
 ## Registro
 
 - Resultado:

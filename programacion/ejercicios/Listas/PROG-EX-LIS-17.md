@@ -37,6 +37,10 @@ def f(xs):
 - ☐ Cuántas parejas de posiciones distintas tienen el mismo valor.
 - ☐ Cuántas veces aparece el elemento más repetido.
 
+## También aparece como
+
+- También aparece como: Examen parcial Versión B, curso 2026-2027, ejercicio 5; Examen parcial Versión C, curso 2026-2027, ejercicio 8; Examen parcial Versión D, curso 2026-2027, ejercicio 3 (enunciado idéntico en las cuatro versiones; cambia solo el orden de las preguntas dentro del examen).
+
 ## Registro
 
 - Resultado:

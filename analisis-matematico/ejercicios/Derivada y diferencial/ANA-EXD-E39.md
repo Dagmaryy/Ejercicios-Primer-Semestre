@@ -18,7 +18,7 @@ proximo_repaso:
 
 # Extraordinario 2010-2011, ejercicio 1 (a, b, d): Verdadero o falso
 
-Referencia: Examen Extraordinario de Análisis Matemático, curso 2010-2011, ejercicio 1. Enunciado completo en esta nota, transcrito del PDF original (EE2011.pdf). El inciso c) del ejercicio 1 trata de integrales y está en el banco de Análisis Matemático II (AM2-EXD-E01).
+Referencia: Examen Extraordinario de Análisis Matemático, curso 2010-2011, ejercicio 1. Enunciado completo en esta nota, transcrito del PDF original (EE2011.pdf). El ejercicio 1 completo y fiel a su examen, con el inciso c) de integrales, vive en el banco de Análisis Matemático II: nota AM2-MIG-E08.
 
 Diga si las siguientes afirmaciones son verdaderas o falsas. Justifique su respuesta.
 

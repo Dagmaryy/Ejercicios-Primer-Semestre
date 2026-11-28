@@ -54,7 +54,8 @@ def count_primes(limit):
 
 ## También aparece como
 
-- Aparición relacionada: en el mismo examen, la pregunta 8b trae esta misma `is_prime` con un error (el `range` llega hasta `int(math.sqrt(n))`, sin el `+ 1`) y pide marcar las entradas para las que devuelve un resultado incorrecto (4, 15, 21, 97). Es una tarea distinta (detectar el error), por eso se anota aquí y no crea nota nueva. La pregunta 8a, sobre `second_largest`, está anotada de la misma manera en PROG-LIS-E01.
+- También aparece como: Examen parcial Versión B, curso 2026-2027, ejercicio 2; Examen parcial Versión C, curso 2026-2027, ejercicio 3; Examen parcial Versión D, curso 2026-2027, ejercicio 6 (enunciado idéntico en las cuatro versiones; cambia solo el orden de las preguntas dentro del examen).
+- Aparición relacionada: en el mismo examen, la pregunta 8b trae esta misma `is_prime` con un error (el `range` llega hasta `int(math.sqrt(n))`, sin el `+ 1`) y pide marcar las entradas para las que devuelve un resultado incorrecto (4, 15, 21, 97). Ese ejercicio de detectar el error aparece también en las demás versiones del examen: Versión B, ejercicio 6b; Versión C, ejercicio 7b; Versión D, ejercicio 5b. Es una tarea distinta (detectar el error), por eso se anota aquí y no crea nota nueva. La pregunta 8a, sobre `second_largest`, está anotada de la misma manera en PROG-LIS-E01.
 
 ## Registro
 

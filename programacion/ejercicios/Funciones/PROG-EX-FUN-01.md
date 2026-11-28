@@ -97,6 +97,10 @@ return total
 
 ☐ A ☐ B ☐ C ☐ D ☐ E ☐ F
 
+## También aparece como
+
+- También aparece como: Examen parcial Versión B, curso 2026-2027, ejercicio 1; Examen parcial Versión C, curso 2026-2027, ejercicio 6; Examen parcial Versión D, curso 2026-2027, ejercicio 2 (enunciado idéntico en las cuatro versiones; cambia solo el orden de las preguntas dentro del examen).
+
 ## Registro
 
 - Resultado:

@@ -18,7 +18,7 @@ proximo_repaso:
 
 # Final 2010-2011, ejercicio 1 (a, b, c): Verdadero o falso
 
-Referencia: Examen Final de Análisis Matemático, curso 2010-2011, ejercicio 1. Enunciado completo en esta nota, transcrito del PDF original (EF2011.pdf). El inciso d) del ejercicio 1 trata de integrabilidad y está en el banco de Análisis Matemático II (AM2-EXD-E03).
+Referencia: Examen Final de Análisis Matemático, curso 2010-2011, ejercicio 1. Enunciado completo en esta nota, transcrito del PDF original (EF2011.pdf). El ejercicio 1 completo y fiel a su examen, con el inciso d) de integrabilidad, vive en el banco de Análisis Matemático II: nota AM2-MIG-E09.
 
 Diga si las siguientes afirmaciones son verdaderas o falsas. Justifique su respuesta.
 

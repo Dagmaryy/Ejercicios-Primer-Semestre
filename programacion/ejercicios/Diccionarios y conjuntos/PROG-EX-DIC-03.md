@@ -87,6 +87,7 @@ print(r)
 
 ## También aparece como
 
+- También aparece como: Examen parcial Versión B, curso 2026-2027, ejercicio 4; Examen parcial Versión C, curso 2026-2027, ejercicio 5; Examen parcial Versión D, curso 2026-2027, ejercicio 7 (enunciado idéntico en las cuatro versiones; cambia solo el orden de las preguntas dentro del examen).
 - Aparición relacionada: la hoja de ejercicios de traza con diccionarios (fuente pe_tc_59_voyu.md) trae en su pregunta 3, inciso (b), un programa casi idéntico al inciso (a) de esta pregunta (`actualizar` en vez de `add_one`, con la misma idea de copiar el diccionario antes de modificarlo); está en PROG-EX-DIC-06.
 
 ## Registro
