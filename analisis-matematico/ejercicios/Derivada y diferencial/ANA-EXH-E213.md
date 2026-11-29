@@ -34,6 +34,10 @@ ____ $\forall x, y \in \mathbb{R} \quad |\operatorname{sen} x - \operatorname{se
 
 ____ Para que la función $f(x) = ax^3 + bx^2 + cx + d$ posea un máximo relativo en $x = -1$ cuyo valor sea 10 y un punto de inflexión en $(1, -6)$, sus coeficientes deben satisfacer las condiciones $3a - 2b + c = 0$; $-a + b - c + d = 0$; $6a + 2b = 0$; $a + b + c + d = 0$.
 
+## También aparece como
+
+- El primer inciso también aparece como: Segundo TCC de Análisis Matemático II, curso 2007-2008, ítem 69 (batería de verdadero o falso) — serie AM2-VF.
+
 ## Registro
 
 - Resultado:

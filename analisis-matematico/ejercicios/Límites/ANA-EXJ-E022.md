@@ -26,6 +26,8 @@ b) Analice el carácter de la serie $\sum_{n=2}^{\infty} \dfrac{1}{n \ln n}$.
 
 ## También aparece como
 
+- También aparece como: Segundo TCC de Análisis Matemático II, curso 2007-2008, ítems 76 y 74 (batería de verdadero o falso: el ítem 76 afirma la desigualdad del inciso a) y el ítem 74 afirma que la serie del inciso b) es convergente) — serie AM2-VF.
+
 - También aparece como: Examen Extraordinario de Análisis Matemático I, curso 2000-2001 (colección «Pruebas diana»)
 - También aparece en: Examen Final de Análisis Matemático II, curso 2009-2010 (colección «Pruebas diana»).
 

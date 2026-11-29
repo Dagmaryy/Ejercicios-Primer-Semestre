@@ -25,6 +25,10 @@ Sea 𝑓(𝑥) continua en 𝑎, 𝑏 y dos veces derivable en                  
   Nu
   m
 
+## También aparece como
+
+- También aparece como: Segundo TCC de Análisis Matemático II, curso 2007-2008, ítem 8 (batería de verdadero o falso) — serie AM2-VF.
+
 ## Registro
 
 - Resultado:

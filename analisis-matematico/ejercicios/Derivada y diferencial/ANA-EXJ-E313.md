@@ -26,6 +26,10 @@ a) $\arccos x + \operatorname{arcsen} x = \frac{\pi}{2}$, $x \in (-1, 1)$
 b) $x - \frac{x^2}{2} \le \ln(x+1) \le x$, $x > 0$
 c) $\operatorname{sen} x \ge \frac{2}{\pi} x$, $x \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ [dudoso: en el original la desigualdad aparece sin valor absoluto; tal como está escrita solo es válida en $[0, \frac{\pi}{2})$, por lo que podría faltar el valor absoluto en el documento]
 
+## También aparece como
+
+- También aparece como: Segundo TCC de Análisis Matemático II, curso 2007-2008, ítems 3 y 9 (batería de verdadero o falso: el ítem 3 afirma la desigualdad doble con desigualdades estrictas, $x - \frac{x^2}{2} < \ln(x + 1) < x$ para $x > 0$, y el ítem 9 solo la cota $\ln(x + 1) \leq x$ para $x \geq 0$) — serie AM2-VF.
+
 ## Registro
 
 - Resultado:

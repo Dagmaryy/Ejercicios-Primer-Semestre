@@ -30,6 +30,8 @@ c) $\displaystyle\lim_{x \to 0} \left(\frac{1}{x^{2}} - \cot^{2} x\right)$
 
 ## También aparece como
 
+- El inciso c) también aparece como: Segundo TCC de Análisis Matemático II, curso 2007-2008, ítem 2 (batería de verdadero o falso: se afirma que el límite vale $\frac{1}{3}$) — serie AM2-VF.
+
 - También aparece como: Examen Intrasemestral (2do TCC) de Análisis Matemático I, curso 2003-2004 (colección «Pruebas diana»)
 
 ## Registro

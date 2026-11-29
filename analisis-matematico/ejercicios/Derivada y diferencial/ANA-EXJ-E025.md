@@ -24,6 +24,8 @@ Siendo $f \in C[a, b]$, dos veces derivable en $(a, b)$ y tal que el segmento de
 
 ## También aparece como
 
+- También aparece como: Segundo TCC de Análisis Matemático II, curso 2007-2008, ítem 10 (batería de verdadero o falso) — serie AM2-VF.
+
 - También aparece como: Examen Final de Análisis Matemático I, curso 2000-2001 (colección «Pruebas diana»)
 
 ## Registro

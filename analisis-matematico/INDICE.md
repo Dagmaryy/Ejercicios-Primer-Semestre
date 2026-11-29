@@ -1,18 +1,18 @@
 # Índices de Análisis Matemático I y Análisis Matemático II
 
-Actualizado el 2026-11-28 con conteos verificados en disco. **Análisis Matemático I: 927 notas. Análisis Matemático II: 117 notas.** (Total de ambos bancos: 1.044.)
+Actualizado el 2026-11-28 con conteos verificados en disco. **Análisis Matemático I: 934 notas. Análisis Matemático II: 189 notas.** (Total de ambos bancos: 1.123.)
 
 Las notas viven en `Banco/Análisis Matemático/` (AMI) y `Banco/Análisis Matemático II/` (AMII), una carpeta por tema. El banco es solo de enunciados: las soluciones, cuando existen, están únicamente en los PDF fuente que subió Dagmary.
 
 ---
 
-# Análisis Matemático I — 927 notas
+# Análisis Matemático I — 934 notas
 
 ## Por tema (carpeta)
 
 - Límites: 350
 - Continuidad: 205
-- Derivada y diferencial: 151
+- Derivada y diferencial: 158
 - Introducción y números reales: 126
 - Funciones: 95
 
@@ -29,7 +29,7 @@ Las notas viven en `Banco/Análisis Matemático/` (AMI) y `Banco/Análisis Matem
 | ANA-PRE | 8 | E01–E08 | Clases prácticas Tema 1, clase práctica 1 |
 | ANA-LIM | 45 | E01–E51 (con huecos) | Clases prácticas Tema 1 (CP2–CP6) y clases de ejercicios 5, 6, 8 y 9 |
 | ANA-CON | 35 | E01–E48 (con huecos) | Clases de ejercicios 7, 8, 9 y 10 |
-| ANA-DER | 86 | E02–E91 | Cap. 3 de 2022 (la mayoría) + Clase 11 de ejercicios (E89–E91) |
+| ANA-DER | 93 | E02–E98 | Cap. 3 de 2022 (la mayoría) + Clase 11 de ejercicios (E89–E91) + Clases 11 y 12 de ejercicios resueltos (E92–E98; solo enunciados, las soluciones quedan en los PDF) |
 | ANA-EXD | 36 | E10–E45 | Colección de exámenes históricos de Juan Carlos, carpetas fuera de «Pruebas diana» (1999–2014) |
 | ANA-EXJ | 127 | E001–E431 (numeración compartida con AM2-EXJ) | Colección de exámenes «de Jaime» (1999–2016) |
 | ANA-EXH | 40 | Bloques E001–E004, E100–E122, E200–E223 (numeración compartida con AM2-EXH) | Colección «Pruebas diana» de Juan Carlos: 54 exámenes, 1999–2013 |
@@ -65,7 +65,7 @@ Comparación de formato (hecha el 2026-11-28): frente a los 29 exámenes complet
 
 ---
 
-# Análisis Matemático II — 117 notas
+# Análisis Matemático II — 189 notas
 
 Banco de la asignatura del segundo semestre, creado el 2026-11-28: lo que en las colecciones de exámenes caía después de L'Hôpital no se descartó, se clasificó aquí. Frontmatter con `asignatura: Análisis Matemático II`.
 
@@ -73,11 +73,12 @@ Banco de la asignatura del segundo semestre, creado el 2026-11-28: lo que en las
 
 - Integrales: 63
 - Aplicaciones de la integral: 24
-- Series: 15
+- Verdadero o falso: 69
+- Series: 17
 - Integrales impropias: 7
 - Ecuaciones diferenciales: 3
 - Continuidad (de varias variables): 2
-- Fórmula de Taylor: 3
+- Fórmula de Taylor: 4
 
 ## Series
 
@@ -86,9 +87,12 @@ Banco de la asignatura del segundo semestre, creado el 2026-11-28: lo que en las
 | AM2-EXD | 5 | E01–E07 (quedan E02 y E04–E07; E01 y E03 se fusionaron en AM2-MIG-E08 y E09) | Colección de exámenes históricos de Juan Carlos, carpetas fuera de «Pruebas diana» |
 | AM2-EXJ | 42 | E001–E403 (numeración compartida con ANA-EXJ) | Colección de exámenes «de Jaime» |
 | AM2-EXH | 59 | E001–E227 (numeración compartida con ANA-EXH; bloques E001–E004, E100–E128, E200–E227) | Colección «Pruebas diana» de Juan Carlos |
+| AM2-VF | 72 | E01–E82 (la numeración sigue el nº de ítem de la batería; sin nota propia los ítems 2, 3, 8, 9, 10, 32, 60, 69, 74, 76 y 83, ya presentes en el banco y registrados como referencias cruzadas en ANA-EXJ-E117, ANA-EXJ-E313, ANA-DER-E29, ANA-EXJ-E025, ANA-EXJ-E309, AM2-EXJ-E210, ANA-EXH-E213, ANA-EXJ-E022 y AM2-MIG-E11) | Segundo TCC de Análisis Matemático II, curso 2007-2008: batería de 83 proposiciones de verdadero o falso (PDF «Verdaderos y Falsos», subido el 2026-11-28; el documento trae las respuestas desarrolladas, que NO se incorporan al banco) |
 | AM2-MIG | 11 | E01–E11 | Ejercicios de examen COMPLETOS y fieles que viven en este banco por la regla de fidelidad (al menos un inciso de Análisis II → la nota entera va a Análisis II): E01 ← ANA-EXJ-E023, E02 ← ANA-EXJ-E344, E03 ← ANA-EXJ-E347, E04 ← ANA-EXJ-E346, E05 ← ANA-EXJ-E104, E06 ← ANA-EXJ-E110, E07 ← ANA-EXJ-E130 (estos siete de la colección «de Jaime»), E08 ← ANA-EXJ-E339 (con el inciso c de AM2-EXD-E01 fusionado), E09 ← ANA-EXJ-E341 (con el inciso d de AM2-EXD-E03 fusionado), E10 ← ANA-EXH-E114 y E11 ← ANA-EXH-E102 (estos dos de «Pruebas diana») |
 
 ## Advertencias vigentes (Análisis II)
+
+- **Serie AM2-VF (añadida el 2026-11-28):** el PDF fuente del Segundo TCC 2007-2008 trae 83 enunciados numerados (págs. 1–7) pero su sección de respuestas llega hasta el nº 85, con desfase a partir del ítem 72: las respuestas 72, 73 y 76 justifican proposiciones (convexidad y secantes, inflexión de un producto, la serie de diferencias de $\ln \ln n$) que no están entre los 83 enunciados impresos. Se transcribe solo lo impreso en las páginas de enunciados; no se reconstruyen los ítems que falten en esa parte del documento.
 
 - 13 notas llevan marcas [dudoso: …] de transcripción (fórmulas de .doc/.docx recuperadas del XML con algún elemento no del todo seguro); cada una lo explica en el inciso afectado. Entre ellas AM2-EXH-E206 y AM2-EXH-E208 (miembro/fracción reconstruidos de la lámina de fórmulas del original).
 - **Regla de fidelidad (Dagmary, 2026-11-28): ejercicios completos, sin cortar por incisos; con al menos un inciso de Análisis II, la nota entera vive aquí.** La serie AM2-MIG (E01–E11) reúne esos ejercicios completos: nueve salieron del banco de Análisis I (siete que se habían partido por incisos horas antes y se reunieron: E01–E05 y E08–E09; más ANA-EXH-E114 → E10 y ANA-EXH-E102 → E11, que no se habían partido pero traían un inciso de integrales) y dos ya estaban enteros (E06, E07). AM2-EXD-E01 y AM2-EXD-E03 (incisos sueltos de la colección de Juan Carlos) se fusionaron en las notas completas de sus ejercicios, AM2-MIG-E08 y AM2-MIG-E09, con su procedencia registrada en «También aparece como». Los solapes parciales de otros exámenes (p. ej., el inciso d de AM2-MIG-E01, que también aparece en AM2-EXH-E227 y en las baterías de AM2-EXH-E109 y E126) quedan como referencias cruzadas, sin fusionar.

@@ -26,6 +26,7 @@ $$f(x) = \begin{cases} (x + \alpha) e^{-\beta x}, & x < 0, \\ \alpha x^2 + \beta
 
 ## También aparece como
 - También aparece en: Examen extraordinario de Análisis Matemático I, curso 2010-2011 (colección «de Jaime»), ejercicio 2.
+- También aparece en: Clase 12 de ejercicios resueltos de Análisis Matemático I (documento «Respuestas» de la Clase 12), ejercicio 4, con un inciso b) adicional: hallar $f'(x)$ para los valores de $\alpha$ y $\beta$ obtenidos.
 
 ## Registro
 

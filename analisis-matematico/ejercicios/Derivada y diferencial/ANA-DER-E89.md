@@ -24,6 +24,7 @@ Dada f = x² + ax + b, a, b ∈ ℝ. Halla a y b para que la recta y = 2x sea ta
 
 ## También aparece como
 - También aparece en: Colección de ejercicios del Capítulo 3 «Derivada y diferencial» (18 de marzo de 2022), epígrafe 3.1 «Concepto de derivada de una función de variable real. Propiedades», ejercicio 4 (era la nota ANA-DER-E04; fusionada y eliminada en la auditoría de calidad del 2026-11-28 por ser el mismo ejercicio).
+- También aparece en: Clase 11 de ejercicios resueltos de Análisis Matemático (documento «Respuestas» de la Clase 11), ejercicio 6.
 
 ## Registro
 

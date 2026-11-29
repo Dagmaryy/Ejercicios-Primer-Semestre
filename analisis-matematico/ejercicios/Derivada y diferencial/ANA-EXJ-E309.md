@@ -24,6 +24,10 @@ Sea $f$ una función derivable en $[a, b]$ tal que $f(a) = f(b)$. Suponga que $f
 
 [Nota de transcripción: en el documento original la condición aparece escrita como $f(x_1) * f(x_2) < 0$; por el contexto (función derivable con $f(a)=f(b)$ no constante) se interpreta referida a la derivada. Se conserva la duda: [dudoso: en el original dice $f(x_1) * f(x_2) < 0$, sin apóstrofos de derivada].]
 
+## También aparece como
+
+- También aparece como: Segundo TCC de Análisis Matemático II, curso 2007-2008, ítem 32 (batería de verdadero o falso) — serie AM2-VF.
+
 ## Registro
 
 - Resultado:
