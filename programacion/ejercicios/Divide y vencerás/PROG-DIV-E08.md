@@ -3,17 +3,8 @@ id: PROG-DIV-E08
 asignatura: Programación
 tema: Divide y vencerás
 subtema: Análisis de costo de divide y vencerás
-dificultad: media
-peso_examen: 2
 tipo: Análisis sin ejecutar
 fuente: Libro, cap. 9 «Divide y vencerás», ejercicio 8
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 9 «Divide y vencerás», ejercicio 8: La rápida ordenada con un millón: niveles y RecursionError

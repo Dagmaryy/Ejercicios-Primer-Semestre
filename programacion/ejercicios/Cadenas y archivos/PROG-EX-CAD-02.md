@@ -3,17 +3,8 @@ id: PROG-EX-CAD-02
 asignatura: Programación
 tema: Cadenas y archivos
 subtema: Procesamiento de texto y líneas
-dificultad: media
-peso_examen: 2
 tipo: Problema de examen
 fuente: Examen iterativo: Evaluar expresión
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen iterativo: Evaluar expresión: Evaluar expresión

@@ -3,17 +3,8 @@ id: PROG-EX-COND-01
 asignatura: Programación
 tema: Condicionales y ciclos
 subtema: Conteo de iteraciones y de operaciones
-dificultad: media
-peso_examen: 3
 tipo: Problema de examen
 fuente: Examen parcial de Programación, Versión A (curso 2026-2027), pregunta 7
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen parcial, Versión A, pregunta 7: Responde con un número: vueltas de ciclos y n % d en count_primes(20)

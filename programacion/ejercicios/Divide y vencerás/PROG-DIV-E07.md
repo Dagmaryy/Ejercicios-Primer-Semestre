@@ -3,17 +3,8 @@ id: PROG-DIV-E07
 asignatura: Programación
 tema: Divide y vencerás
 subtema: Selección y mediana
-dificultad: alta
-peso_examen: 3
 tipo: Implementación divide y vencerás
 fuente: Libro, cap. 9 «Divide y vencerás», ejercicio 7
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 9 «Divide y vencerás», ejercicio 7: seleccionar(lista, k) con la idea de la rápida

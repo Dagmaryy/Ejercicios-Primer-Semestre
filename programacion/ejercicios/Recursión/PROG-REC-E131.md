@@ -3,17 +3,8 @@ id: PROG-REC-E131
 asignatura: Programación
 tema: Recursión
 subtema: Recursión de conteo y optimización
-dificultad: media
-peso_examen: 1
 tipo: Función recursiva y análisis de complejidad
 fuente: Clase práctica: recursividad y complejidad (Programación, MATCOM, curso 2026-2027), ejercicio 34
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase práctica de recursividad y complejidad, ejercicio 34: lis: longitud de la subsecuencia creciente más larga

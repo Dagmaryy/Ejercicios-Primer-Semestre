@@ -3,17 +3,8 @@ id: PROG-EX-DIC-06
 asignatura: Programación
 tema: Diccionarios y conjuntos
 subtema: Qué imprime: aliasing y copias
-dificultad: media
-peso_examen: 2
 tipo: Ejercicio de traza
 fuente: Hoja de ejercicios de traza con diccionarios (pe_tc_59_voyu.md), pregunta 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Traza con diccionarios, pregunta 3: ¿Qué imprime cada programa? (a)–(c)

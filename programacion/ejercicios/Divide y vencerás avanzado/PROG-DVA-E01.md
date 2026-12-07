@@ -3,17 +3,8 @@ id: PROG-DVA-E01
 asignatura: Programación
 tema: Divide y vencerás avanzado
 subtema: Mejor racha
-dificultad: alta
-peso_examen: 3
 tipo: Modificación de algoritmo
 fuente: Libro, cap. 10 «Divide y vencerás, cuando no es evidente», ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 10 «Divide y vencerás, cuando no es evidente», ejercicio 1: mejor_racha devolviendo también el primer y el último día

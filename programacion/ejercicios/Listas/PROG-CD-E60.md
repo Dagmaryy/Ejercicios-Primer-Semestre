@@ -3,17 +3,8 @@ id: PROG-CD-E60
 asignatura: Programación
 tema: Listas
 subtema: Transformaciones de listas
-dificultad: media
-peso_examen: 2
 tipo: Implementación de función
 fuente: Clase Práctica 5, repo matcom/programming-for-data-science (curso 2023-2024)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase Práctica 5, ejercicio 7: Intercalar dos listas

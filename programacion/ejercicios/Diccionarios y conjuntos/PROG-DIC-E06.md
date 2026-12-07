@@ -3,17 +3,8 @@ id: PROG-DIC-E06
 asignatura: Programación
 tema: Diccionarios y conjuntos
 subtema: Conjuntos y operaciones
-dificultad: baja
-peso_examen: 1
 tipo: Problema con conjuntos
 fuente: Libro, cap. 6 «Diccionarios y conjuntos», ejercicio 6
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 6 «Diccionarios y conjuntos», ejercicio 6: Aprobados con operaciones de conjuntos

@@ -3,17 +3,8 @@ id: PROG-LIS-E08
 asignatura: Programación
 tema: Listas
 subtema: Criba y rendimiento
-dificultad: media
-peso_examen: 2
 tipo: Análisis y medición
 fuente: Libro, cap. 4 «Listas», ejercicio 8
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 4 «Listas», ejercicio 8: Primos con la criba hasta cien millones: el límite es la memoria

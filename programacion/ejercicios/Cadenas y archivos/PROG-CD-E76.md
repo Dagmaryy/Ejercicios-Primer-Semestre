@@ -3,17 +3,8 @@ id: PROG-CD-E76
 asignatura: Programación
 tema: Cadenas y archivos
 subtema: Conteo de palabras en un texto
-dificultad: baja
-peso_examen: 2
 tipo: Implementación de función
 fuente: Ejercicios de Estudio, repo matcom/programming-for-data-science (curso 2023-2024)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Ejercicios de Estudio, sección «Going smoothly», ejercicio 6: Contar las ocurrencias de una palabra en una cadena

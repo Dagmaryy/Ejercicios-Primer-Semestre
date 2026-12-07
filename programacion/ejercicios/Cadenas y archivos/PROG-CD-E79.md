@@ -3,17 +3,8 @@ id: PROG-CD-E79
 asignatura: Programación
 tema: Cadenas y archivos
 subtema: Búsqueda de patrones en textos
-dificultad: alta
-peso_examen: 2
 tipo: Implementación de función
 fuente: Ejercicios de Estudio, repo matcom/programming-for-data-science (curso 2023-2024)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Ejercicios de Estudio, sección «Leveling Up», ejercicio 1: palabra_combinatoria: la combinación de letras de la palabra que aparece en la frase

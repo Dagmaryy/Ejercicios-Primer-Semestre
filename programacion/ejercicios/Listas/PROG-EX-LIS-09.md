@@ -3,17 +3,8 @@ id: PROG-EX-LIS-09
 asignatura: Programación
 tema: Listas
 subtema: Simulación y juegos sobre arrays
-dificultad: media
-peso_examen: 2
 tipo: Problema de examen
 fuente: Examen iterativo: Juego de Saltos
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen iterativo: Juego de Saltos: Juego de Saltos

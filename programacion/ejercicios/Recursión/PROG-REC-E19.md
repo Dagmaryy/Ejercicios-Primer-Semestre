@@ -3,17 +3,8 @@ id: PROG-REC-E19
 asignatura: Programación
 tema: Recursión
 subtema: Problemas de búsqueda y vuelta atrás
-dificultad: alta
-peso_examen: 1
 tipo: Problema de búsqueda recursiva
 fuente: Libro «Teoría de la Recursividad» (Daniel de Bittencourt), cap. 7 «Colección de ejercicios», ejercicio 10
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Teoría de la Recursividad, cap. 7, ejercicio 10: El rey blanco de [0,0] a [7,7] esquivando los peones negros

@@ -3,17 +3,8 @@ id: PROG-CAD-E02
 asignatura: Programación
 tema: Cadenas y archivos
 subtema: Archivos: lectura y escritura
-dificultad: baja
-peso_examen: 1
 tipo: Implementación de función
 fuente: Libro, cap. 5 «Cadenas y archivos», ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 5 «Cadenas y archivos», ejercicio 2: contar_lineas, contar_palabras y contar_caracteres de un archivo

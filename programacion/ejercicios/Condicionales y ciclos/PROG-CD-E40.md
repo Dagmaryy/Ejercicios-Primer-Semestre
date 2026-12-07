@@ -3,17 +3,8 @@ id: PROG-CD-E40
 asignatura: Programación
 tema: Condicionales y ciclos
 subtema: Ciclos anidados y palíndromos
-dificultad: media
-peso_examen: 2
 tipo: Programa con ciclos
 fuente: Clase Práctica 3, repo matcom/programming-for-data-science (curso 2023-2024)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase Práctica 3, sección «Es hora de hacer Alquimia (ciclos dentro de ciclos)», ejercicio 4.1: Todos los números palíndromos de 3 cifras

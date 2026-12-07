@@ -3,17 +3,8 @@ id: PROG-DIC-E08
 asignatura: Programación
 tema: Diccionarios y conjuntos
 subtema: Predicción de salida
-dificultad: media
-peso_examen: 2
 tipo: Predicción de salida
 fuente: Libro, cap. 6 «Diccionarios y conjuntos», ejercicio 8
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 6 «Diccionarios y conjuntos», ejercicio 8: Qué imprimen tres programas: get, conjuntos y aliasing de diccionarios

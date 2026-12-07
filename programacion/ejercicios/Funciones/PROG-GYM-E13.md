@@ -3,17 +3,8 @@ id: PROG-GYM-E13
 asignatura: Programación
 tema: Funciones
 subtema: Filtrado de listas
-dificultad: baja
-peso_examen: 1
 tipo: Ejercicio de práctica
 fuente: matcom-gym (repo matcom/gym), ejercicio «filter_positive», tema funciones
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # matcom-gym, tema «funciones»: Filtrar los positivos

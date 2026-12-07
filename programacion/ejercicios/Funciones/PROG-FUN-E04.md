@@ -3,17 +3,8 @@ id: PROG-FUN-E04
 asignatura: Programación
 tema: Funciones
 subtema: Definición y composición de funciones
-dificultad: media
-peso_examen: 2
 tipo: Implementación de función
 fuente: Libro, cap. 3 «Funciones», ejercicio 4
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 3 «Funciones», ejercicio 4: longitud_collatz y la secuencia más larga bajo 1000

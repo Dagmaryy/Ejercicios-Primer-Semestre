@@ -3,17 +3,8 @@ id: PROG-REC-E08
 asignatura: Programación
 tema: Recursión
 subtema: Recursión de cola y conversión a ciclo
-dificultad: alta
-peso_examen: 3
 tipo: Implementación recursiva
 fuente: Libro, cap. 8 «Estrategias de solución y recursividad — Recursión», ejercicio 8
-evaluacion_viernes: si
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 8 «Estrategias de solución y recursividad — Recursión», ejercicio 8: suma de lista de cola, su ciclo y el millón de elementos

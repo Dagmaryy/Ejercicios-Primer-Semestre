@@ -3,17 +3,8 @@ id: PROG-EX-LIS-17
 asignatura: Programación
 tema: Listas
 subtema: Interpretación de código con ciclos anidados
-dificultad: media
-peso_examen: 3
 tipo: Problema de examen
 fuente: Examen parcial de Programación, Versión A (curso 2026-2027), pregunta 4
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen parcial, Versión A, pregunta 4: ¿Qué devuelve f(xs)?

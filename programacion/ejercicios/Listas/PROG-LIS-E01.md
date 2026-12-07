@@ -3,17 +3,8 @@ id: PROG-LIS-E01
 asignatura: Programación
 tema: Listas
 subtema: Recorridos y extremos
-dificultad: media
-peso_examen: 2
 tipo: Implementación de función
 fuente: Libro, cap. 4 «Listas», ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 4 «Listas», ejercicio 1: segundo_mayor en una sola pasada, sin ordenar

@@ -3,17 +3,8 @@ id: PROG-EX-DIC-04
 asignatura: Programación
 tema: Diccionarios y conjuntos
 subtema: Traza de una función con diccionario y lista
-dificultad: media
-peso_examen: 2
 tipo: Ejercicio de traza
 fuente: Hoja de ejercicios de traza con diccionarios (pe_tc_59_voyu.md), pregunta 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Traza con diccionarios, pregunta 1: Traza de combinar([2, 3, 4, 5], [10, 20, 30, 40])

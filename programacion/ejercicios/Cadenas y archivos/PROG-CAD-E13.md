@@ -3,17 +3,8 @@ id: PROG-CAD-E13
 asignatura: Programación
 tema: Cadenas y archivos
 subtema: Excepciones: try-except
-dificultad: baja
-peso_examen: 1
 tipo: Programa con excepciones
 fuente: Libro «Curso Intensivo de Python» (Eric Matthes, 3ª ed.), cap. 10, ejercicio 10-6
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Curso Intensivo de Python, cap. 10: Suma

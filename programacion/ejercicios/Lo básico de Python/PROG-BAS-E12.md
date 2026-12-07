@@ -3,17 +3,8 @@ id: PROG-BAS-E12
 asignatura: Programación
 tema: Lo básico de Python
 subtema: Variables y cadenas
-dificultad: baja
-peso_examen: 1
 tipo: Programa sencillo
 fuente: Libro «Curso Intensivo de Python» (Eric Matthes, 3ª ed.), cap. 2, ejercicio 2-3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Curso Intensivo de Python, cap. 2: Mensaje personal

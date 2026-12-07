@@ -3,17 +3,8 @@ id: PROG-CD-E43
 asignatura: Programación
 tema: Condicionales y ciclos
 subtema: Ciclos anidados y patrones
-dificultad: media
-peso_examen: 2
 tipo: Programa con ciclos
 fuente: Clase Práctica 3, repo matcom/programming-for-data-science (curso 2023-2024)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase Práctica 3, sección «Es hora de hacer Alquimia (ciclos dentro de ciclos)», ejercicio 4.4: Triángulo invertido en ambos ejes

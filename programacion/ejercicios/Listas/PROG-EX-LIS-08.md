@@ -3,17 +3,8 @@ id: PROG-EX-LIS-08
 asignatura: Programación
 tema: Listas
 subtema: Transformaciones de listas
-dificultad: alta
-peso_examen: 3
 tipo: Problema de examen
 fuente: Examen iterativo: Inviertebot
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen iterativo: Inviertebot: Inviertebot

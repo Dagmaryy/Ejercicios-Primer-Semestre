@@ -3,17 +3,8 @@ id: PROG-REC-E02
 asignatura: Programación
 tema: Recursión
 subtema: Recursión simple numérica
-dificultad: baja
-peso_examen: 2
 tipo: Implementación recursiva
 fuente: Libro, cap. 8 «Estrategias de solución y recursividad — Recursión», ejercicio 2
-evaluacion_viernes: si
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 8 «Estrategias de solución y recursividad — Recursión», ejercicio 2: contar_digitos y suma_digitos recursivas

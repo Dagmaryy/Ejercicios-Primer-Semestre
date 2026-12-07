@@ -2,7 +2,6 @@
 
 - **Materia:**
 - **Tema:**
-- **Dificultad:** básico / intermedio / avanzado
 - **Fuente:**
 
 ## Enunciado

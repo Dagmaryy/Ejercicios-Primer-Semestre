@@ -3,17 +3,8 @@ id: PROG-REC-E79
 asignatura: Programación
 tema: Recursión
 subtema: Recursión sobre cadenas
-dificultad: media
-peso_examen: 1
 tipo: Función recursiva
 fuente: CP12.5-Los 100 Ejercicios (curso 2025-2026), ejercicio 59
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP12.5 «Los 100 Ejercicios», ejercicio 59: Es subsecuencia

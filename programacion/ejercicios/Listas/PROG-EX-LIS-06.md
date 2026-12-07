@@ -3,17 +3,8 @@ id: PROG-EX-LIS-06
 asignatura: Programación
 tema: Listas
 subtema: Simulación y juegos sobre arrays
-dificultad: alta
-peso_examen: 3
 tipo: Problema de examen
 fuente: Examen iterativo: El Contenedor (Día 1): Contenedores
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen iterativo: El Contenedor (Día 1): Contenedores: El Contenedor (Día 1): Contenedores

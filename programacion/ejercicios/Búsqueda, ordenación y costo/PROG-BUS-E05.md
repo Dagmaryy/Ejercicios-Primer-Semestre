@@ -3,17 +3,8 @@ id: PROG-BUS-E05
 asignatura: Programación
 tema: Búsqueda, ordenación y costo
 subtema: Ordenación: selección, inserción y burbuja
-dificultad: media
-peso_examen: 2
 tipo: Modificación de algoritmo
 fuente: Libro, cap. 7 «Búsqueda, ordenación y costo», ejercicio 5
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 7 «Búsqueda, ordenación y costo», ejercicio 5: Selección doble: menor y mayor en cada pasada

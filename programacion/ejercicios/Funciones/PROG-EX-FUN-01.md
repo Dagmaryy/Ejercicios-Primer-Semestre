@@ -3,17 +3,8 @@ id: PROG-EX-FUN-01
 asignatura: Programación
 tema: Funciones
 subtema: Equivalencia de versiones de una función
-dificultad: media
-peso_examen: 3
 tipo: Problema de examen
 fuente: Examen parcial de Programación, Versión A (curso 2026-2027), pregunta 5
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen parcial, Versión A, pregunta 5: ¿Qué versiones de sum_evens equivalen a la original?

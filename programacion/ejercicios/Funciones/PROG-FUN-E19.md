@@ -3,17 +3,8 @@ id: PROG-FUN-E19
 asignatura: Programación
 tema: Funciones
 subtema: Argumentos arbitrarios: *args
-dificultad: baja
-peso_examen: 1
 tipo: Programa con funciones
 fuente: Libro «Curso Intensivo de Python» (Eric Matthes, 3ª ed.), cap. 8, ejercicio 8-12
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Curso Intensivo de Python, cap. 8: Sándwiches

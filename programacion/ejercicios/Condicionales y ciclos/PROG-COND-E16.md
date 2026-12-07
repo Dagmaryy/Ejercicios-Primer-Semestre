@@ -3,17 +3,8 @@ id: PROG-COND-E16
 asignatura: Programación
 tema: Condicionales y ciclos
 subtema: Comprobar listas vacías
-dificultad: baja
-peso_examen: 1
 tipo: Programa con condicionales
 fuente: Libro «Curso Intensivo de Python» (Eric Matthes, 3ª ed.), cap. 5, ejercicio 5-9
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Curso Intensivo de Python, cap. 5: Sin usuarios

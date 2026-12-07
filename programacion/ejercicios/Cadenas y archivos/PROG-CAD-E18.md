@@ -3,17 +3,8 @@ id: PROG-CAD-E18
 asignatura: Programación
 tema: Cadenas y archivos
 subtema: Almacenar datos con JSON
-dificultad: baja
-peso_examen: 1
 tipo: Programa con archivos JSON
 fuente: Libro «Curso Intensivo de Python» (Eric Matthes, 3ª ed.), cap. 10, ejercicio 10-11
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Curso Intensivo de Python, cap. 10: Número favorito

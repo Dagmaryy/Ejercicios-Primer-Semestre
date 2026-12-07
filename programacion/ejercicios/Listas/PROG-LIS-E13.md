@@ -3,17 +3,8 @@ id: PROG-LIS-E13
 asignatura: Programación
 tema: Listas
 subtema: Modificar listas: añadir elementos
-dificultad: baja
-peso_examen: 1
 tipo: Programa con listas
 fuente: Libro «Curso Intensivo de Python» (Eric Matthes, 3ª ed.), cap. 3, ejercicio 3-4
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Curso Intensivo de Python, cap. 3: Lista de invitados

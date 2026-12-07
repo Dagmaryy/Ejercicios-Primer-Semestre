@@ -3,17 +3,8 @@ id: PROG-CD-E13
 asignatura: Programación
 tema: Cadenas y archivos
 subtema: División de cadenas (split)
-dificultad: baja
-peso_examen: 2
 tipo: Programa con cadenas
 fuente: Clase Práctica 2, repo matcom/programming-for-data-science (curso 2023-2024)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase Práctica 2, sección «Trabajando con textos (strings)», ejercicio 9: Las palabras de una cadena en una lista

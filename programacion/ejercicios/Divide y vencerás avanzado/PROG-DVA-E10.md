@@ -3,17 +3,8 @@ id: PROG-DVA-E10
 asignatura: Programación
 tema: Divide y vencerás avanzado
 subtema: Problemas de diseño con divide y vencerás
-dificultad: alta
-peso_examen: 3
 tipo: Implementación divide y vencerás
 fuente: Repaso 2026-11-19, ejercicio 4 (Ejercicios por D&C)
-evaluacion_viernes: si
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Repaso 2026-11-19, ejercicio 4 (Ejercicios por D&C): Cubrir un tablero con una celda defectuosa usando trominós en L

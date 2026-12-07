@@ -3,17 +3,8 @@ id: PROG-CAD-E03
 asignatura: Programación
 tema: Cadenas y archivos
 subtema: Cadenas y palíndromos
-dificultad: baja
-peso_examen: 1
 tipo: Implementación de función
 fuente: Libro, cap. 5 «Cadenas y archivos», ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 5 «Cadenas y archivos», ejercicio 3: capitalizar sin title ni capitalize

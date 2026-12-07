@@ -3,17 +3,8 @@ id: PROG-CON-E06
 asignatura: Programación
 tema: Búsqueda, ordenación y costo
 subtema: Conteo de inversiones y desacuerdos
-dificultad: alta
-peso_examen: 3
 tipo: Problema de concurso
 fuente: "Concurso de Programación C-121 (Conquest), problema 6"
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Concurso C-121, problema 6: Inversiones Globales y Locales

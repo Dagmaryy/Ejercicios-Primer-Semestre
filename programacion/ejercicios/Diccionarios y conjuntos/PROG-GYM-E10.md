@@ -3,17 +3,8 @@ id: PROG-GYM-E10
 asignatura: Programación
 tema: Diccionarios y conjuntos
 subtema: Búsqueda en diccionarios
-dificultad: baja
-peso_examen: 1
 tipo: Ejercicio de práctica
 fuente: matcom-gym (repo matcom/gym), ejercicio «max_value_key», tema diccionarios
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # matcom-gym, tema «diccionarios»: Clave con el valor máximo

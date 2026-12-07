@@ -3,17 +3,8 @@ id: PROG-COND-E19
 asignatura: Programación
 tema: Condicionales y ciclos
 subtema: Estilo en sentencias if
-dificultad: baja
-peso_examen: 1
 tipo: Revisión de código
 fuente: Libro «Curso Intensivo de Python» (Eric Matthes, 3ª ed.), cap. 5, ejercicio 5-12
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Curso Intensivo de Python, cap. 5: Dar estilo a sentencias if

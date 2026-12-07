@@ -3,17 +3,8 @@ id: PROG-CON-E05
 asignatura: Programación
 tema: Listas
 subtema: Transformaciones de listas
-dificultad: media
-peso_examen: 2
 tipo: Problema de concurso
 fuente: "Concurso de Programación C-121 (Conquest), problema 5"
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Concurso C-121, problema 5: Insertar Intervalo

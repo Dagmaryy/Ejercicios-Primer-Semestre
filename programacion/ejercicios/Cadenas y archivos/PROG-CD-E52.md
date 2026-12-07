@@ -3,17 +3,8 @@ id: PROG-CD-E52
 asignatura: Programación
 tema: Cadenas y archivos
 subtema: Funciones con cadenas
-dificultad: media
-peso_examen: 2
 tipo: Implementación de función
 fuente: Clase Práctica 4, repo matcom/programming-for-data-science (curso 2023-2024)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase Práctica 4, sección «Resolviendo problemas», ejercicio 2: find_substring: primera ocurrencia de una subcadena

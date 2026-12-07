@@ -3,17 +3,8 @@ id: PROG-BUS-E04
 asignatura: Programación
 tema: Búsqueda, ordenación y costo
 subtema: Ordenación: selección, inserción y burbuja
-dificultad: media
-peso_examen: 2
 tipo: Análisis con contraejemplo
 fuente: Libro, cap. 7 «Búsqueda, ordenación y costo», ejercicio 4
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 7 «Búsqueda, ordenación y costo», ejercicio 4: La selección no es estable: contraejemplo con parejas

@@ -3,17 +3,8 @@ id: PROG-LIS-E34
 asignatura: Programación
 tema: Listas
 subtema: Estilo PEP 8
-dificultad: baja
-peso_examen: 1
 tipo: Revisión de código
 fuente: Libro «Curso Intensivo de Python» (Eric Matthes, 3ª ed.), cap. 4, ejercicio 4-14
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Curso Intensivo de Python, cap. 4: PEP 8

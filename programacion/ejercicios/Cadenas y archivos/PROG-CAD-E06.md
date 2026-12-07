@@ -3,17 +3,8 @@ id: PROG-CAD-E06
 asignatura: Programación
 tema: Cadenas y archivos
 subtema: Entrada validada y errores
-dificultad: media
-peso_examen: 2
 tipo: Programa interactivo
 fuente: Libro, cap. 5 «Cadenas y archivos», ejercicio 6
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 5 «Cadenas y archivos», ejercicio 6: Sumar números válidos del usuario y avisar de cada entrada mala

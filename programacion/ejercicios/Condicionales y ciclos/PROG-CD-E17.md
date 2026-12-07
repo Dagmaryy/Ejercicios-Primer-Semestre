@@ -3,17 +3,8 @@ id: PROG-CD-E17
 asignatura: Programación
 tema: Condicionales y ciclos
 subtema: Condicionales
-dificultad: baja
-peso_examen: 2
 tipo: Programa con condicionales
 fuente: Clase Práctica 2, repo matcom/programming-for-data-science (curso 2023-2024)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase Práctica 2, sección «Vamos a bifurcar», ejercicio 4: Día de la semana según un número del 1 al 7

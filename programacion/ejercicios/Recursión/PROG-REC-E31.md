@@ -3,17 +3,8 @@ id: PROG-REC-E31
 asignatura: Programación
 tema: Recursión
 subtema: Recursión numérica simple
-dificultad: baja
-peso_examen: 1
 tipo: Función recursiva
 fuente: CP12.5-Los 100 Ejercicios (curso 2025-2026), ejercicio 6
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP12.5 «Los 100 Ejercicios», ejercicio 6: Módulo usando restas

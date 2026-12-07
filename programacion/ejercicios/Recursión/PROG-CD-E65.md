@@ -3,17 +3,8 @@ id: PROG-CD-E65
 asignatura: Programación
 tema: Recursión
 subtema: Ordenación recursiva
-dificultad: media
-peso_examen: 2
 tipo: Implementación de función
 fuente: Clase Práctica 6, repo matcom/programming-for-data-science (curso 2023-2024)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase Práctica 6, ejercicio 6: Merge sort recursivo

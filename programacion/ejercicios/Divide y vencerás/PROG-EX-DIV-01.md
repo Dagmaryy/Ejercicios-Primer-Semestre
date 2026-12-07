@@ -3,17 +3,8 @@ id: PROG-EX-DIV-01
 asignatura: Programación
 tema: Divide y vencerás
 subtema: Traza de la mezcla (merge)
-dificultad: media
-peso_examen: 3
 tipo: Problema de examen
 fuente: Examen parcial de Programación, Versión A (curso 2026-2027), pregunta 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen parcial, Versión A, pregunta 1: Traza de merge([1, 4, 6], [2, 3, 7, 8])

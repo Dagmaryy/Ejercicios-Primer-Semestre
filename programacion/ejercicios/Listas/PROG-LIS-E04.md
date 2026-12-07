@@ -3,17 +3,8 @@ id: PROG-LIS-E04
 asignatura: Programación
 tema: Listas
 subtema: Transformaciones de listas
-dificultad: baja
-peso_examen: 1
 tipo: Implementación de función
 fuente: Libro, cap. 4 «Listas», ejercicio 4
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 4 «Listas», ejercicio 4: sin_repetidos conservando el orden

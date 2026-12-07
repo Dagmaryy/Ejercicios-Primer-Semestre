@@ -25,5 +25,5 @@ Cada materia tiene dos carpetas:
 ## Cómo aportar
 
 Lee `CONTRIBUTING.md` y usa la plantilla de `PLANTILLA-EJERCICIO.md`.
-Un buen aporte trae enunciado claro, tema, nivel de dificultad y,
+Un buen aporte trae enunciado claro, tema y,
 si puedes, la solución paso a paso en la carpeta que corresponde.

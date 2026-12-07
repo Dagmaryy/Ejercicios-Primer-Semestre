@@ -3,17 +3,8 @@ id: PROG-REC-E54
 asignatura: Programación
 tema: Recursión
 subtema: Recursión sobre dígitos
-dificultad: media
-peso_examen: 1
 tipo: Función recursiva
 fuente: CP12.5-Los 100 Ejercicios (curso 2025-2026), ejercicio 31
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP12.5 «Los 100 Ejercicios», ejercicio 31: Rotación izquierda de dígitos

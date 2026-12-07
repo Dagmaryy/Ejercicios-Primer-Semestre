@@ -3,17 +3,8 @@ id: PROG-BUS-E07
 asignatura: Programación
 tema: Búsqueda, ordenación y costo
 subtema: Construcción de casos de prueba
-dificultad: alta
-peso_examen: 3
 tipo: Construcción de casos
 fuente: Libro, cap. 7 «Búsqueda, ordenación y costo», ejercicio 7
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 7 «Búsqueda, ordenación y costo», ejercicio 7: Listas que hacen pocas comparaciones en inserción y burbuja

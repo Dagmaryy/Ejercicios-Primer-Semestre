@@ -3,17 +3,8 @@ id: PROG-LIS-E10
 asignatura: Programación
 tema: Listas
 subtema: Acceso a elementos de una lista
-dificultad: baja
-peso_examen: 1
 tipo: Programa con listas
 fuente: Libro «Curso Intensivo de Python» (Eric Matthes, 3ª ed.), cap. 3, ejercicio 3-1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Curso Intensivo de Python, cap. 3: Nombres

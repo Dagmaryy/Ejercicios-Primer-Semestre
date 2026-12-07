@@ -3,17 +3,8 @@ id: PROG-REC-E09
 asignatura: Programación
 tema: Recursión
 subtema: Recursión con varias llamadas y árboles
-dificultad: media
-peso_examen: 3
 tipo: Implementación recursiva
 fuente: Repaso 2026-11-19, ejercicio 1
-evaluacion_viernes: si
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Repaso 2026-11-19, ejercicio 1: La escalera de n escalones: formas de subir de 1 en 1 o de 2 en 2

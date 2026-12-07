@@ -3,17 +3,8 @@ id: PROG-CON-E10
 asignatura: Programación
 tema: Búsqueda, ordenación y costo
 subtema: Búsqueda lineal y binaria
-dificultad: alta
-peso_examen: 3
 tipo: Problema de concurso
 fuente: "Concurso de Programación C-121 (Conquest), problema 10"
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Concurso C-121, problema 10: La k-ésima Menor Distancia

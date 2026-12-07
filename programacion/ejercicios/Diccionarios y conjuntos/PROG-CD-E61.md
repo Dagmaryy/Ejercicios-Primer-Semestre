@@ -3,17 +3,8 @@ id: PROG-CD-E61
 asignatura: Programación
 tema: Diccionarios y conjuntos
 subtema: Operaciones con diccionarios
-dificultad: baja
-peso_examen: 2
 tipo: Implementación de función
 fuente: Clase Práctica 6, repo matcom/programming-for-data-science (curso 2023-2024)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase Práctica 6, ejercicio 1: Suma de los valores de un diccionario

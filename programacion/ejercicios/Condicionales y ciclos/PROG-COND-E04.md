@@ -3,17 +3,8 @@ id: PROG-COND-E04
 asignatura: Programación
 tema: Condicionales y ciclos
 subtema: Secuencias y divisores
-dificultad: media
-peso_examen: 2
 tipo: Programa con ciclos
 fuente: Libro, cap. 2 «Condicionales y ciclos», ejercicio 4
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 2 «Condicionales y ciclos», ejercicio 4: La secuencia de Collatz completa y su longitud

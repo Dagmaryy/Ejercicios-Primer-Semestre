@@ -3,17 +3,8 @@ id: PROG-COND-E06
 asignatura: Programación
 tema: Condicionales y ciclos
 subtema: Ciclos y acumuladores
-dificultad: baja
-peso_examen: 1
 tipo: Programa con ciclos
 fuente: Libro, cap. 2 «Condicionales y ciclos», ejercicio 6
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 2 «Condicionales y ciclos», ejercicio 6: El término n-ésimo de Fibonacci con un ciclo

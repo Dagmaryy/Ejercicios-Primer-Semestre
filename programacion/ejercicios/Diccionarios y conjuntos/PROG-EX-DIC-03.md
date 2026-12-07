@@ -3,17 +3,8 @@ id: PROG-EX-DIC-03
 asignatura: Programación
 tema: Diccionarios y conjuntos
 subtema: Qué imprime: copias, aliasing y ámbito
-dificultad: alta
-peso_examen: 3
 tipo: Problema de examen
 fuente: Examen parcial de Programación, Versión A (curso 2026-2027), pregunta 6
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen parcial, Versión A, pregunta 6: ¿Qué imprime cada programa? (a)–(e)

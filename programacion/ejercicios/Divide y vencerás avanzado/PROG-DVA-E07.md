@@ -3,17 +3,8 @@ id: PROG-DVA-E07
 asignatura: Programación
 tema: Divide y vencerás avanzado
 subtema: Problemas de diseño con divide y vencerás
-dificultad: alta
-peso_examen: 3
 tipo: Implementación divide y vencerás
 fuente: Libro, cap. 10 «Divide y vencerás, cuando no es evidente», ejercicio 7
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 10 «Divide y vencerás, cuando no es evidente», ejercicio 7: El par más cercano en una recta, bruta y divide y vencerás

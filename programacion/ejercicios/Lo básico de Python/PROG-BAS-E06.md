@@ -3,17 +3,8 @@ id: PROG-BAS-E06
 asignatura: Programación
 tema: Lo básico de Python
 subtema: Predicción de salida y tipos
-dificultad: media
-peso_examen: 2
 tipo: Predicción de salida
 fuente: Libro, cap. 1 «Lo básico de Python», ejercicio 6
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 1 «Lo básico de Python», ejercicio 6: Qué imprime cada línea: división, tipos y round

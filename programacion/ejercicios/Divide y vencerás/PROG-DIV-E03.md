@@ -3,17 +3,8 @@ id: PROG-DIV-E03
 asignatura: Programación
 tema: Divide y vencerás
 subtema: Mezcla y ordenación por mezcla
-dificultad: alta
-peso_examen: 3
 tipo: Implementación iterativa
 fuente: Libro, cap. 9 «Divide y vencerás», ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 9 «Divide y vencerás», ejercicio 3: ordenar_mezcla_ciclo sin recursión, de abajo arriba

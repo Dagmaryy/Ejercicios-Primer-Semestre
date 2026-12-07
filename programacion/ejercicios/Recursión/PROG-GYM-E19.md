@@ -3,17 +3,8 @@ id: PROG-GYM-E19
 asignatura: Programación
 tema: Recursión
 subtema: Recursión sobre listas
-dificultad: baja
-peso_examen: 1
 tipo: Ejercicio de práctica
 fuente: matcom-gym (repo matcom/gym), ejercicio «sum_list_recursive», tema recursion
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # matcom-gym, tema «recursion»: Suma recursiva de una lista

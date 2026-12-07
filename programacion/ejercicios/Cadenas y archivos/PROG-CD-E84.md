@@ -3,17 +3,8 @@ id: PROG-CD-E84
 asignatura: Programación
 tema: Cadenas y archivos
 subtema: Cifrado César
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Prueba parcial, repo matcom/programming-for-data-science (curso 2023-2024)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Prueba parcial (Ciencia de Datos): Cifrado César: encrypt y decrypt

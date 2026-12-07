@@ -3,17 +3,8 @@ id: PROG-DIV-E05
 asignatura: Programación
 tema: Divide y vencerás
 subtema: Ordenación rápida y pivote
-dificultad: media
-peso_examen: 2
 tipo: Medición y análisis
 fuente: Libro, cap. 9 «Divide y vencerás», ejercicio 5
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 9 «Divide y vencerás», ejercicio 5: contar_rapida: comparaciones de la rápida con el primer pivote

@@ -3,17 +3,8 @@ id: PROG-LIS-E07
 asignatura: Programación
 tema: Listas
 subtema: Criba y rendimiento
-dificultad: media
-peso_examen: 2
 tipo: Implementación y medición
 fuente: Libro, cap. 4 «Listas», ejercicio 7
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 4 «Listas», ejercicio 7: contar_gemelos sobre la criba y cronometraje

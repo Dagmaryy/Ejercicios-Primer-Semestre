@@ -3,17 +3,8 @@ id: PROG-CD-E48
 asignatura: Programación
 tema: Cadenas y archivos
 subtema: Slices de cadenas
-dificultad: baja
-peso_examen: 2
 tipo: Completar código
 fuente: Clase Práctica 4, repo matcom/programming-for-data-science (curso 2023-2024)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase Práctica 4, sección «Usando slices», ejercicio 3: Caracteres en posición impar con slices

@@ -3,17 +3,8 @@ id: PROG-EX-CAD-06
 asignatura: Programación
 tema: Cadenas y archivos
 subtema: Aritmética y conversión con cadenas
-dificultad: alta
-peso_examen: 3
 tipo: Problema de examen
 fuente: Examen iterativo: Sumando números binarios
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen iterativo: Sumando números binarios: Sumando números binarios

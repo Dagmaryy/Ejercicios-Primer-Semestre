@@ -3,17 +3,8 @@ id: PROG-DVA-E04
 asignatura: Programación
 tema: Divide y vencerás avanzado
 subtema: Potencia rápida
-dificultad: alta
-peso_examen: 3
 tipo: Implementación iterativa
 fuente: Libro, cap. 10 «Divide y vencerás, cuando no es evidente», ejercicio 4
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 10 «Divide y vencerás, cuando no es evidente», ejercicio 4: potencia sin recursión mirando los bits del exponente

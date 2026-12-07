@@ -3,17 +3,8 @@ id: PROG-COND-E01
 asignatura: Programación
 tema: Condicionales y ciclos
 subtema: Condicionales y clasificación
-dificultad: baja
-peso_examen: 1
 tipo: Programa con condicionales
 fuente: Libro, cap. 2 «Condicionales y ciclos», ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 2 «Condicionales y ciclos», ejercicio 1: Sexo según el penúltimo dígito del carné

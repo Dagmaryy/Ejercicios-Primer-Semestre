@@ -3,17 +3,8 @@ id: PROG-DIC-E02
 asignatura: Programación
 tema: Diccionarios y conjuntos
 subtema: Conteo y frecuencias con diccionarios
-dificultad: media
-peso_examen: 2
 tipo: Corrección de función
 fuente: Libro, cap. 6 «Diccionarios y conjuntos», ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 6 «Diccionarios y conjuntos», ejercicio 2: Corregir mas_comunes cuando k supera las palabras distintas

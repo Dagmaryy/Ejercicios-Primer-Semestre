@@ -3,17 +3,8 @@ id: PROG-EX-LIS-13
 asignatura: Programación
 tema: Listas
 subtema: Recorridos y extremos
-dificultad: media
-peso_examen: 2
 tipo: Problema de examen
 fuente: Examen iterativo: Puntos Más Cercanos
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen iterativo: Puntos Más Cercanos: Puntos Más Cercanos

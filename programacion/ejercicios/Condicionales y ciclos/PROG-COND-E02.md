@@ -3,17 +3,8 @@ id: PROG-COND-E02
 asignatura: Programación
 tema: Condicionales y ciclos
 subtema: Condicionales y clasificación
-dificultad: media
-peso_examen: 2
 tipo: Programa con condicionales
 fuente: Libro, cap. 2 «Condicionales y ciclos», ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 2 «Condicionales y ciclos», ejercicio 2: Qué tipo de triángulo forman tres enteros

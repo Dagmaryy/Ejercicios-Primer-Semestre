@@ -3,17 +3,8 @@ id: PROG-DIV-E04
 asignatura: Programación
 tema: Divide y vencerás
 subtema: Ordenación rápida y pivote
-dificultad: alta
-peso_examen: 3
 tipo: Análisis con contraejemplo
 fuente: Libro, cap. 9 «Divide y vencerás», ejercicio 4
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 9 «Divide y vencerás», ejercicio 4: Pivote en menores: la lista más corta que da RecursionError

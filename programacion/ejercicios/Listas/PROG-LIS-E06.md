@@ -3,17 +3,8 @@ id: PROG-LIS-E06
 asignatura: Programación
 tema: Listas
 subtema: Listas de listas y tablas
-dificultad: media
-peso_examen: 2
 tipo: Implementación de función
 fuente: Libro, cap. 4 «Listas», ejercicio 6
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 4 «Listas», ejercicio 6: transpuesta de una tabla

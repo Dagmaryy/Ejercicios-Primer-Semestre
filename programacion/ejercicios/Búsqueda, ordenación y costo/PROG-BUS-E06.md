@@ -3,17 +3,8 @@ id: PROG-BUS-E06
 asignatura: Programación
 tema: Búsqueda, ordenación y costo
 subtema: Conteo de operaciones y costo
-dificultad: media
-peso_examen: 2
 tipo: Medición y análisis
 fuente: Libro, cap. 7 «Búsqueda, ordenación y costo», ejercicio 6
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 7 «Búsqueda, ordenación y costo», ejercicio 6: Contar escrituras en selección, inserción y burbuja

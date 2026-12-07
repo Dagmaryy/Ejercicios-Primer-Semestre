@@ -3,17 +3,8 @@ id: PROG-DVA-E06
 asignatura: Programación
 tema: Divide y vencerás avanzado
 subtema: Conteo de inversiones y desacuerdos
-dificultad: media
-peso_examen: 2
 tipo: Aplicación de algoritmo
 fuente: Libro, cap. 10 «Divide y vencerás, cuando no es evidente», ejercicio 6
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 10 «Divide y vencerás, cuando no es evidente», ejercicio 6: Desacuerdo entre dos ordenaciones de canciones con ordenar_contando

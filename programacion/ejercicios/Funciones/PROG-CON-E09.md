@@ -3,17 +3,8 @@ id: PROG-CON-E09
 asignatura: Programación
 tema: Funciones
 subtema: Funciones numéricas clásicas
-dificultad: media
-peso_examen: 2
 tipo: Problema de concurso
 fuente: "Concurso de Programación C-121 (Conquest), problema 9"
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Concurso C-121, problema 9: Suma de Números Consecutivos

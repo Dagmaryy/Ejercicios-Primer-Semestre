@@ -3,17 +3,8 @@ id: PROG-CON-E07
 asignatura: Programación
 tema: Búsqueda, ordenación y costo
 subtema: Selección y mediana
-dificultad: media
-peso_examen: 2
 tipo: Problema de concurso
 fuente: "Concurso de Programación C-121 (Conquest), problema 7"
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Concurso C-121, problema 7: Los k Elementos Más Fuertes del Array

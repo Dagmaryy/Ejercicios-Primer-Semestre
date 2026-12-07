@@ -3,17 +3,8 @@ id: PROG-REC-E140
 asignatura: Programación
 tema: Recursión
 subtema: Búsqueda del mínimo de pasos
-dificultad: alta
-peso_examen: 1
 tipo: Problema recursivo analizado
 fuente: Libro «Teoría de la Recursividad» (Daniel de Bittencourt), cap. 5 «Análisis y solución de tres problemas», problema III «El problema de las cajas chinas»
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Teoría de la Recursividad, cap. 5, problema III «El problema de las cajas chinas»: Las cajas chinas: las «a» a la izquierda de las «b» en el menor número de pasos

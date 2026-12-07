@@ -3,17 +3,8 @@ id: PROG-LIS-E09
 asignatura: Programación
 tema: Listas
 subtema: Predicción de salida y aliasing
-dificultad: alta
-peso_examen: 3
 tipo: Predicción de salida
 fuente: Libro, cap. 4 «Listas», ejercicio 9
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 4 «Listas», ejercicio 9: Qué imprimen tres programas: aliasing y modificar al recorrer

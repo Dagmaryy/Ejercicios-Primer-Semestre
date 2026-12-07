@@ -3,17 +3,8 @@ id: PROG-CD-E78
 asignatura: Programación
 tema: Funciones
 subtema: Lectura y análisis de código
-dificultad: media
-peso_examen: 2
 tipo: Análisis de código
 fuente: Ejercicios de Estudio, repo matcom/programming-for-data-science (curso 2023-2024)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Ejercicios de Estudio, sección «What's this function for?»: ¿Para qué sirve cada función?

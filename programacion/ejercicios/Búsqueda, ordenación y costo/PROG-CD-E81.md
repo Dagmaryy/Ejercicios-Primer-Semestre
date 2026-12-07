@@ -3,17 +3,8 @@ id: PROG-CD-E81
 asignatura: Programación
 tema: Búsqueda, ordenación y costo
 subtema: Algoritmos de ordenación
-dificultad: media
-peso_examen: 2
 tipo: Implementación de función
 fuente: Ejercicios de Estudio, repo matcom/programming-for-data-science (curso 2023-2024)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Ejercicios de Estudio, sección «Leveling Up», ejercicio 3: Bubble Sort: ordenación por burbuja

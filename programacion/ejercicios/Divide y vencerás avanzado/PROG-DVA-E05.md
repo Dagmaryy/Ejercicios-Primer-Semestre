@@ -3,17 +3,8 @@ id: PROG-DVA-E05
 asignatura: Programación
 tema: Divide y vencerás avanzado
 subtema: Potencia rápida
-dificultad: media
-peso_examen: 2
 tipo: Aplicación y estimación
 fuente: Libro, cap. 10 «Divide y vencerás, cuando no es evidente», ejercicio 5
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 10 «Divide y vencerás, cuando no es evidente», ejercicio 5: Últimos cuatro dígitos con potencia_resto

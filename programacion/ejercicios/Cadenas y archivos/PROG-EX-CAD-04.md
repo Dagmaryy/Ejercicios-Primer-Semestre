@@ -3,17 +3,8 @@ id: PROG-EX-CAD-04
 asignatura: Programación
 tema: Cadenas y archivos
 subtema: Aritmética y conversión con cadenas
-dificultad: alta
-peso_examen: 3
 tipo: Problema de examen
 fuente: Examen iterativo: Sistemas de Numeración
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen iterativo: Sistemas de Numeración: Sistemas de Numeración

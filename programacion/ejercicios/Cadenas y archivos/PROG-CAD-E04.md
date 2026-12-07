@@ -3,17 +3,8 @@ id: PROG-CAD-E04
 asignatura: Programación
 tema: Cadenas y archivos
 subtema: Archivos: lectura y escritura
-dificultad: baja
-peso_examen: 1
 tipo: Programa con archivos
 fuente: Libro, cap. 5 «Cadenas y archivos», ejercicio 4
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 5 «Cadenas y archivos», ejercicio 4: quijote-numerado.txt: cada línea precedida de su número

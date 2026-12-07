@@ -3,17 +3,8 @@ id: PROG-CD-E73
 asignatura: Programación
 tema: Listas
 subtema: Búsqueda de parejas en listas
-dificultad: media
-peso_examen: 2
 tipo: Implementación de función
 fuente: Ejercicios de Estudio, repo matcom/programming-for-data-science (curso 2023-2024)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Ejercicios de Estudio, sección «Going smoothly», ejercicio 3: encontrar_parejas: parejas cuyo producto es n

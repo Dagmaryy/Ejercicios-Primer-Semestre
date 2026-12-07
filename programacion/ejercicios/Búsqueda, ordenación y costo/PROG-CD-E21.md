@@ -3,17 +3,8 @@ id: PROG-CD-E21
 asignatura: Programación
 tema: Búsqueda, ordenación y costo
 subtema: Ordenación por intercambio con ciclos anidados
-dificultad: media
-peso_examen: 2
 tipo: Completar código
 fuente: Clase Práctica 2, repo matcom/programming-for-data-science (curso 2023-2024)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase Práctica 2, sección «Vamos a bifurcar», ejercicio 8: Ordenar una lista en orden ascendente completando el intercambio

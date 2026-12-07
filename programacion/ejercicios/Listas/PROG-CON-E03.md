@@ -3,17 +3,8 @@ id: PROG-CON-E03
 asignatura: Programación
 tema: Listas
 subtema: Recorridos y extremos
-dificultad: media
-peso_examen: 2
 tipo: Problema de concurso
 fuente: "Concurso de Programación C-121 (Conquest), problema 3"
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Concurso C-121, problema 3: Mejor Día Para Compra-Venta

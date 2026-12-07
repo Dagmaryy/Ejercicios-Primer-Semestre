@@ -5,6 +5,12 @@ validar_banco.py — Validación automática del banco de ejercicios.
 Revisa que cada nota de ejercicio (.md con frontmatter YAML) tenga sus campos,
 que no haya IDs duplicados y que no haya enlaces internos rotos.
 
+Las notas solo llevan: id, asignatura, tema, subtema, tipo y fuente.
+Los campos de dificultad, peso de examen, evaluación, dominio, intentos,
+fallos y seguimiento (causa_error, ultimo_intento, proximo_repaso) se
+eliminaron del banco el 2026-12-07 por decisión de la autora y ya no se
+validan.
+
 Uso:
     python3 validar_banco.py [carpeta_del_banco]
 
@@ -24,20 +30,12 @@ import re
 import sys
 
 # Campos que toda nota de ejercicio debe tener y no pueden estar vacíos.
-CAMPOS_OBLIGATORIOS = ["id", "asignatura", "tema", "dificultad", "tipo", "fuente"]
+CAMPOS_OBLIGATORIOS = ["id", "asignatura", "tema", "tipo", "fuente"]
 
-# Campos que deben estar presentes (pueden ser 0 o vacíos, pero la clave debe existir).
+# Campos que deben estar presentes (pueden ser vacíos, pero la clave debe existir).
 CAMPOS_PRESENTES = [
     "subtema",
-    "peso_examen",
-    "evaluacion_viernes",
-    "dominio",
-    "intentos",
-    "fallos",
 ]
-
-DIFICULTADES_VALIDAS = {"baja", "media", "alta"}
-EVALUACION_VALIDAS = {"si", "no"}
 
 # Archivos que no son notas de ejercicio y se saltan aunque tengan frontmatter.
 ARCHIVOS_SALTAR = {"PLANTILLA-EJERCICIO.md", "INDICE.md", "README.md", "CONTRIBUTING.md"}
@@ -124,41 +122,12 @@ def revisar_nota(ruta_archivo, errores_por_archivo, avisos_por_archivo, ids_vist
         elif campos[campo] == "":
             errores.append(f"el campo '{campo}' está vacío")
 
-    # 2. Campos que deben existir (aunque valgan 0 o estén vacíos).
+    # 2. Campos que deben existir (aunque estén vacíos).
     for campo in CAMPOS_PRESENTES:
         if campo not in campos:
             errores.append(f"falta el campo '{campo}'")
 
-    # 3. Valores con formato esperado.
-    if "dificultad" in campos and campos["dificultad"]:
-        if campos["dificultad"] not in DIFICULTADES_VALIDAS:
-            errores.append(
-                f"dificultad '{campos['dificultad']}' no válida "
-                f"(debe ser baja, media o alta)"
-            )
-    if "evaluacion_viernes" in campos and campos["evaluacion_viernes"]:
-        if campos["evaluacion_viernes"] not in EVALUACION_VALIDAS:
-            errores.append(
-                f"evaluacion_viernes '{campos['evaluacion_viernes']}' "
-                f"no válido (debe ser si o no)"
-            )
-    if "dominio" in campos and campos["dominio"] != "":
-        try:
-            dominio = int(campos["dominio"])
-            if dominio < 0 or dominio > 3:
-                errores.append(f"dominio {dominio} fuera de rango (0-3)")
-        except ValueError:
-            errores.append(f"dominio '{campos['dominio']}' no es un número")
-    for campo in ("intentos", "fallos", "peso_examen"):
-        if campo in campos and campos[campo] != "":
-            try:
-                valor = int(campos[campo])
-                if valor < 0:
-                    errores.append(f"{campo} {valor} no puede ser negativo")
-            except ValueError:
-                errores.append(f"{campo} '{campos[campo]}' no es un número")
-
-    # 4. ID duplicado.
+    # 3. ID duplicado.
     id_nota = campos.get("id", "")
     if id_nota:
         if id_nota in ids_vistos:
@@ -168,11 +137,11 @@ def revisar_nota(ruta_archivo, errores_por_archivo, avisos_por_archivo, ids_vist
         else:
             ids_vistos[id_nota] = ruta_archivo
 
-    # 5. Sección Registro (la plantilla la exige).
+    # 4. Sección Registro (la plantilla la exige).
     if "## Registro" not in cuerpo:
         avisos.append("falta la sección '## Registro'")
 
-    # 6. Enlaces internos.
+    # 5. Enlaces internos.
     revisar_enlaces(ruta_archivo, texto, errores, avisos)
 
     if errores:

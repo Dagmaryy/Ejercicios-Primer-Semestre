@@ -3,17 +3,8 @@ id: PROG-BAS-E07
 asignatura: Programación
 tema: Lo básico de Python
 subtema: Exploración de python.org
-dificultad: baja
-peso_examen: 1
 tipo: Exploración
 fuente: Libro «Curso Intensivo de Python» (Eric Matthes, 3ª ed.), cap. 1, ejercicio 1-1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Curso Intensivo de Python, cap. 1: python.org

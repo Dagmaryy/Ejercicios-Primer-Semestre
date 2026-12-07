@@ -3,17 +3,8 @@ id: PROG-BUS-E01
 asignatura: Programación
 tema: Búsqueda, ordenación y costo
 subtema: Búsqueda lineal y binaria
-dificultad: media
-peso_examen: 2
 tipo: Implementación de función
 fuente: Libro, cap. 7 «Búsqueda, ordenación y costo», ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 7 «Búsqueda, ordenación y costo», ejercicio 1: buscar_ultimo de dos maneras y sus comparaciones

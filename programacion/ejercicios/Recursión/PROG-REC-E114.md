@@ -3,17 +3,8 @@ id: PROG-REC-E114
 asignatura: Programación
 tema: Recursión
 subtema: Generación recursiva y vuelta atrás
-dificultad: media
-peso_examen: 1
 tipo: Función recursiva y análisis de complejidad
 fuente: Clase práctica: recursividad y complejidad (Programación, MATCOM, curso 2026-2027), ejercicio 11
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase práctica de recursividad y complejidad, ejercicio 11: combinations: escoger k elementos sin importar el orden

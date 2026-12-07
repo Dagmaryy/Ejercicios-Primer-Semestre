@@ -3,17 +3,8 @@ id: PROG-DIC-E19
 asignatura: Programación
 tema: Diccionarios y conjuntos
 subtema: Diccionarios anidados
-dificultad: baja
-peso_examen: 1
 tipo: Programa con diccionarios
 fuente: Libro «Curso Intensivo de Python» (Eric Matthes, 3ª ed.), cap. 6, ejercicio 6-11
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Curso Intensivo de Python, cap. 6: Ciudades

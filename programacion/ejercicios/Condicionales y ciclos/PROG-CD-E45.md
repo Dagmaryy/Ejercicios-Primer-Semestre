@@ -3,17 +3,8 @@ id: PROG-CD-E45
 asignatura: Programación
 tema: Condicionales y ciclos
 subtema: Ciclos anidados
-dificultad: alta
-peso_examen: 2
 tipo: Problema con ciclos anidados
 fuente: Clase Práctica 3, repo matcom/programming-for-data-science (curso 2023-2024)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase Práctica 3, sección «El jefe final de la clase», ejercicio único: El Triángulo de Mordor

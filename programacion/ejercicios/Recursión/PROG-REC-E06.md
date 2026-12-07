@@ -3,17 +3,8 @@ id: PROG-REC-E06
 asignatura: Programación
 tema: Recursión
 subtema: Recursión sobre listas y cadenas
-dificultad: media
-peso_examen: 3
 tipo: Implementación recursiva
 fuente: Libro, cap. 8 «Estrategias de solución y recursividad — Recursión», ejercicio 6
-evaluacion_viernes: si
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 8 «Estrategias de solución y recursividad — Recursión», ejercicio 6: profundidad de una lista anidada

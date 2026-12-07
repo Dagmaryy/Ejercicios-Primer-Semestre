@@ -3,17 +3,8 @@ id: PROG-COND-E20
 asignatura: Programación
 tema: Condicionales y ciclos
 subtema: Ideas de programas
-dificultad: baja
-peso_examen: 1
 tipo: Reflexión
 fuente: Libro «Curso Intensivo de Python» (Eric Matthes, 3ª ed.), cap. 5, ejercicio 5-13
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Curso Intensivo de Python, cap. 5: Sus ideas

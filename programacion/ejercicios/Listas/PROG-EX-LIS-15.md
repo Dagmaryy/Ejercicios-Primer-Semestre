@@ -3,17 +3,8 @@ id: PROG-EX-LIS-15
 asignatura: Programación
 tema: Listas
 subtema: Simulación y juegos sobre arrays
-dificultad: alta
-peso_examen: 3
 tipo: Problema de examen
 fuente: Examen iterativo: Un parchís un poco raro
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen iterativo: Un parchís un poco raro: Un parchís un poco raro

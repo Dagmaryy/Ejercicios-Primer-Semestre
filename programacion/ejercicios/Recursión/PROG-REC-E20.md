@@ -3,17 +3,8 @@ id: PROG-REC-E20
 asignatura: Programación
 tema: Recursión
 subtema: Problemas de búsqueda y vuelta atrás
-dificultad: media
-peso_examen: 1
 tipo: Problema de búsqueda recursiva
 fuente: Libro «Teoría de la Recursividad» (Daniel de Bittencourt), cap. 7 «Colección de ejercicios», ejercicio 11
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Teoría de la Recursividad, cap. 7, ejercicio 11: Menor sucesión de operaciones para llegar a N en la pantalla

@@ -3,17 +3,8 @@ id: PROG-REC-E139
 asignatura: Programación
 tema: Recursión
 subtema: Vuelta atrás sobre un tablero lineal
-dificultad: alta
-peso_examen: 1
 tipo: Problema recursivo analizado
 fuente: Libro «Teoría de la Recursividad» (Daniel de Bittencourt), cap. 5 «Análisis y solución de tres problemas», problema II «Avances y retrocesos»
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Teoría de la Recursividad, cap. 5, problema II «Avances y retrocesos»: Avances y retrocesos: recorrer las N casillas sin tocar ninguna dos veces

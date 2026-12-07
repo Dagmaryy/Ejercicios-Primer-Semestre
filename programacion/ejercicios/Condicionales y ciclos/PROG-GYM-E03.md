@@ -3,17 +3,8 @@ id: PROG-GYM-E03
 asignatura: Programación
 tema: Condicionales y ciclos
 subtema: Ciclos y acumulación
-dificultad: baja
-peso_examen: 1
 tipo: Ejercicio de práctica
 fuente: matcom-gym (repo matcom/gym), ejercicio «factorial_iterative», tema ciclos
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # matcom-gym, tema «ciclos»: Factorial iterativo

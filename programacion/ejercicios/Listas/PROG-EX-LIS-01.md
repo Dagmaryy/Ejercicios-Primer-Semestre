@@ -3,17 +3,8 @@ id: PROG-EX-LIS-01
 asignatura: Programación
 tema: Listas
 subtema: Listas de listas y tablas
-dificultad: alta
-peso_examen: 3
 tipo: Problema de examen
 fuente: Examen iterativo: Alineación por Columnas
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen iterativo: Alineación por Columnas: Alineación por Columnas

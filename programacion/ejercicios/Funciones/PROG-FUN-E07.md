@@ -3,17 +3,8 @@ id: PROG-FUN-E07
 asignatura: Programación
 tema: Funciones
 subtema: Predicción de salida
-dificultad: media
-peso_examen: 2
 tipo: Predicción de salida
 fuente: Libro, cap. 3 «Funciones», ejercicio 7
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 3 «Funciones», ejercicio 7: Qué imprimen tres programas: alcance, return y valores por defecto

@@ -3,17 +3,8 @@ id: PROG-BUS-E02
 asignatura: Programación
 tema: Búsqueda, ordenación y costo
 subtema: Búsqueda lineal y binaria
-dificultad: alta
-peso_examen: 3
 tipo: Implementación de función
 fuente: Libro, cap. 7 «Búsqueda, ordenación y costo», ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 7 «Búsqueda, ordenación y costo», ejercicio 2: buscar_binaria_primero: el primer índice con búsqueda binaria

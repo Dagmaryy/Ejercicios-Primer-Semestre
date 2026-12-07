@@ -3,17 +3,8 @@ id: PROG-DIC-E05
 asignatura: Programación
 tema: Diccionarios y conjuntos
 subtema: Agrupación e inversión de diccionarios
-dificultad: media
-peso_examen: 2
 tipo: Implementación de función
 fuente: Libro, cap. 6 «Diccionarios y conjuntos», ejercicio 5
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 6 «Diccionarios y conjuntos», ejercicio 5: invertir un diccionario de conteos

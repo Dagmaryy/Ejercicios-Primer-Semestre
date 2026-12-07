@@ -3,17 +3,8 @@ id: PROG-BAS-E01
 asignatura: Programación
 tema: Lo básico de Python
 subtema: Entrada, salida y variables
-dificultad: baja
-peso_examen: 1
 tipo: Programa con entrada y salida
 fuente: Libro, cap. 1 «Lo básico de Python», ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 1 «Lo básico de Python», ejercicio 1: Hipotenusa con dos cifras decimales

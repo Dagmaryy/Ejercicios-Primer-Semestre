@@ -3,17 +3,8 @@ id: PROG-GYM-E08
 asignatura: Programación
 tema: Diccionarios y conjuntos
 subtema: Conteo de apariciones
-dificultad: baja
-peso_examen: 1
 tipo: Ejercicio de práctica
 fuente: matcom-gym (repo matcom/gym), ejercicio «histogram», tema diccionarios
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # matcom-gym, tema «diccionarios»: Histograma

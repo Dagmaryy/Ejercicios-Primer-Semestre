@@ -3,17 +3,8 @@ id: PROG-EX-CAD-01
 asignatura: Programación
 tema: Cadenas y archivos
 subtema: Procesamiento de texto y líneas
-dificultad: alta
-peso_examen: 3
 tipo: Problema de examen
 fuente: Examen iterativo: Ajuste de Líneas
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen iterativo: Ajuste de Líneas: Ajuste de Líneas

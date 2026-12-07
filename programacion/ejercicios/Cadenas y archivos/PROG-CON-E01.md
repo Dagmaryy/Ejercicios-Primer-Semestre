@@ -3,17 +3,8 @@ id: PROG-CON-E01
 asignatura: Programación
 tema: Cadenas y archivos
 subtema: Procesamiento de texto y líneas
-dificultad: baja
-peso_examen: 1
 tipo: Problema de concurso
 fuente: "Concurso de Programación C-121 (Conquest), problema 1"
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Concurso C-121, problema 1: Prefijo Común

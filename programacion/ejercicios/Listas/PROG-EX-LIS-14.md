@@ -3,17 +3,8 @@ id: PROG-EX-LIS-14
 asignatura: Programación
 tema: Listas
 subtema: Recorridos y extremos
-dificultad: media
-peso_examen: 2
 tipo: Problema de examen
 fuente: Examen iterativo: Secuencia Creciente de Mayor Longitud
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen iterativo: Secuencia Creciente de Mayor Longitud: Secuencia Creciente de Mayor Longitud

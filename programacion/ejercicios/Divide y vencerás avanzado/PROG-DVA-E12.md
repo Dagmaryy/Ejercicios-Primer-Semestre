@@ -3,17 +3,8 @@ id: PROG-DVA-E12
 asignatura: Programación
 tema: Divide y vencerás avanzado
 subtema: Viajes mínimos de nivelación con intervalos
-dificultad: alta
-peso_examen: 2
 tipo: Implementación divide y vencerás
 fuente: Enunciado «Nivelando Terrenos» (nivelando_terrenos_69_eheb.md)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Nivelando Terrenos: menor cantidad de viajes para nivelar una parcela

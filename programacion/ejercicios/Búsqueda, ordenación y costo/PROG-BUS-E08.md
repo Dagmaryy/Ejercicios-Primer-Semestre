@@ -3,17 +3,8 @@ id: PROG-BUS-E08
 asignatura: Programación
 tema: Búsqueda, ordenación y costo
 subtema: Conteo de operaciones y costo
-dificultad: media
-peso_examen: 2
 tipo: Implementación y análisis
 fuente: Libro, cap. 7 «Búsqueda, ordenación y costo», ejercicio 8
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 7 «Búsqueda, ordenación y costo», ejercicio 8: esta_ordenada sin métodos del capítulo y su costo

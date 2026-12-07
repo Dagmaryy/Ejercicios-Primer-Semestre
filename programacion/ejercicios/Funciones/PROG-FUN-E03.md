@@ -3,17 +3,8 @@ id: PROG-FUN-E03
 asignatura: Programación
 tema: Funciones
 subtema: Definición y composición de funciones
-dificultad: media
-peso_examen: 2
 tipo: Implementación de función
 fuente: Libro, cap. 3 «Funciones», ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 3 «Funciones», ejercicio 3: suma_de_divisores y es_perfecto en una línea

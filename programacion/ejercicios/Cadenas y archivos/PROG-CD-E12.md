@@ -3,17 +3,8 @@ id: PROG-CD-E12
 asignatura: Programación
 tema: Cadenas y archivos
 subtema: Conteo de caracteres en una cadena
-dificultad: baja
-peso_examen: 2
 tipo: Programa con cadenas
 fuente: Clase Práctica 2, repo matcom/programming-for-data-science (curso 2023-2024)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase Práctica 2, sección «Trabajando con textos (strings)», ejercicio 8: Contar las apariciones de la letra «a»

@@ -3,17 +3,8 @@ id: PROG-FUN-E01
 asignatura: Programación
 tema: Funciones
 subtema: Funciones numéricas clásicas
-dificultad: media
-peso_examen: 2
 tipo: Implementación de función
 fuente: Libro, cap. 3 «Funciones», ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 3 «Funciones», ejercicio 1: mcd con Euclides y mcm en una línea

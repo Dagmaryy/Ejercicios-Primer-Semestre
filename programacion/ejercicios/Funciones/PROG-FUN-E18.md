@@ -3,17 +3,8 @@ id: PROG-FUN-E18
 asignatura: Programación
 tema: Funciones
 subtema: Copias de listas en funciones
-dificultad: baja
-peso_examen: 1
 tipo: Programa con funciones
 fuente: Libro «Curso Intensivo de Python» (Eric Matthes, 3ª ed.), cap. 8, ejercicio 8-11
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Curso Intensivo de Python, cap. 8: Mensajes archivados

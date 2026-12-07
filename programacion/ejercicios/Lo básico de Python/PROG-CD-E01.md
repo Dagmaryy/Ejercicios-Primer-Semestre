@@ -3,17 +3,8 @@ id: PROG-CD-E01
 asignatura: Programación
 tema: Lo básico de Python
 subtema: Tipos de errores
-dificultad: baja
-peso_examen: 2
 tipo: Análisis de código
 fuente: Clase Práctica 1, repo matcom/programming-for-data-science (curso 2023-2024)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase Práctica 1, sección «Tipos de errores»: ¿Qué tipo de error se lanzará al ejecutar cada fragmento?

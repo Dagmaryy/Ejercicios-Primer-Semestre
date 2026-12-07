@@ -3,17 +3,8 @@ id: PROG-CAD-E12
 asignatura: Programación
 tema: Cadenas y archivos
 subtema: Bucle while y escritura en archivos
-dificultad: baja
-peso_examen: 1
 tipo: Programa con archivos
 fuente: Libro «Curso Intensivo de Python» (Eric Matthes, 3ª ed.), cap. 10, ejercicio 10-5
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Curso Intensivo de Python, cap. 10: Libro de invitados

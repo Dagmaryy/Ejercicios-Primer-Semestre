@@ -3,17 +3,8 @@ id: PROG-CD-E16
 asignatura: Programación
 tema: Condicionales y ciclos
 subtema: Depuración de condicionales
-dificultad: media
-peso_examen: 2
 tipo: Análisis de código
 fuente: Clase Práctica 2, repo matcom/programming-for-data-science (curso 2023-2024)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase Práctica 2, sección «Vamos a bifurcar», ejercicio 3: Detectar y corregir el error en el precio final

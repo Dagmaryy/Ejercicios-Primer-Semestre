@@ -3,17 +3,8 @@ id: PROG-LIS-E03
 asignatura: Programación
 tema: Listas
 subtema: Transformaciones de listas
-dificultad: media
-peso_examen: 2
 tipo: Implementación de función
 fuente: Libro, cap. 4 «Listas», ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 4 «Listas», ejercicio 3: invertir e invertir_en_el_lugar

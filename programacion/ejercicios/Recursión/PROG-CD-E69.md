@@ -3,17 +3,8 @@ id: PROG-CD-E69
 asignatura: Programación
 tema: Recursión
 subtema: Vuelta atrás en tableros
-dificultad: alta
-peso_examen: 2
 tipo: Implementación de función
 fuente: Clase Práctica 7, repo matcom/programming-for-data-science (curso 2023-2024)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase Práctica 7, ejercicio 4: Caminos del caballo de una esquina a la otra sin repetir casillas

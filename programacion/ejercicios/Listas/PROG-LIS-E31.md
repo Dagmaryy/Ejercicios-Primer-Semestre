@@ -3,17 +3,8 @@ id: PROG-LIS-E31
 asignatura: Programación
 tema: Listas
 subtema: Copiar listas
-dificultad: baja
-peso_examen: 1
 tipo: Programa con listas
 fuente: Libro «Curso Intensivo de Python» (Eric Matthes, 3ª ed.), cap. 4, ejercicio 4-11
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Curso Intensivo de Python, cap. 4: Mis pizzas, sus pizzas

@@ -3,17 +3,8 @@ id: PROG-GYM-E14
 asignatura: Programación
 tema: Listas
 subtema: Búsqueda en listas
-dificultad: baja
-peso_examen: 1
 tipo: Ejercicio de práctica
 fuente: matcom-gym (repo matcom/gym), ejercicio «linear_search», tema listas
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # matcom-gym, tema «listas»: Búsqueda lineal

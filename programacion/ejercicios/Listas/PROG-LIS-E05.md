@@ -3,17 +3,8 @@ id: PROG-LIS-E05
 asignatura: Programación
 tema: Listas
 subtema: Recorridos y extremos
-dificultad: baja
-peso_examen: 1
 tipo: Implementación de función
 fuente: Libro, cap. 4 «Listas», ejercicio 5
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Libro, cap. 4 «Listas», ejercicio 5: es_capicua sin construir ninguna lista nueva

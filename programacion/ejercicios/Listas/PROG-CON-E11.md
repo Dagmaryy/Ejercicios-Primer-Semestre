@@ -3,17 +3,8 @@ id: PROG-CON-E11
 asignatura: Programación
 tema: Listas
 subtema: Transformaciones de listas
-dificultad: alta
-peso_examen: 3
 tipo: Problema de concurso
 fuente: "Concurso de Programación C-121 (Conquest), problema 11"
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Concurso C-121, problema 11: Rotación de Máximo Score
