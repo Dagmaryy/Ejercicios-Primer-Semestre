@@ -3,17 +3,8 @@ id: LOG-SMU-E45
 asignatura: Lógica
 tema: "Lógica proposicional: lenguaje e interpretación"
 subtema: Los cofres de Porcia y de Bellini y Cellini
-dificultad: media
-peso_examen: 1
 tipo: Razonamiento proposicional
 fuente: Raymond Smullyan, ¿Cómo se llama este libro? (1978), cap. 5, problema 69A
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Smullyan, cap. 5, problema 69A: Porcia III, primera prueba: evitar el cofre de la daga

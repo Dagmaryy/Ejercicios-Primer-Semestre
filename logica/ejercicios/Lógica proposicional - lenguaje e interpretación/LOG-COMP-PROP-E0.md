@@ -3,17 +3,8 @@ id: LOG-COMP-PROP-E0
 asignatura: Lógica
 tema: "Lógica proposicional: lenguaje e interpretación"
 subtema: Tablas de verdad y clasificación de fórmulas
-dificultad: baja
-peso_examen: 1
 tipo: Tablas de verdad
 fuente: Compendio, ejercicio 0 (Lógica proposicional)
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Compendio, ejercicio 0 (Lógica proposicional): Evaluar y clasificar una fórmula

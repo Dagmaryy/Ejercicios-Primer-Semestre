@@ -3,17 +3,8 @@ id: LOG-EXTC1-E01
 asignatura: Lógica
 tema: Relaciones de equivalencia y funciones
 subtema: "Clases de equivalencia: cálculo y conteo"
-dificultad: alta
-peso_examen: 3
 tipo: Demostración formal
 fuente: 1er TC 2025-2026, pregunta 1
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # 1er TC 2025-2026, pregunta 1: Cadenas de bits: Rn es relación de equivalencia

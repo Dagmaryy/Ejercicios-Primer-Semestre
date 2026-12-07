@@ -3,17 +3,8 @@ id: LOG-CP1-E06
 asignatura: Lógica
 tema: Conjuntos
 subtema: Demostraciones de identidades
-dificultad: media
-peso_examen: 3
 tipo: Demostración formal
 fuente: CP1, ejercicio 6
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP1, ejercicio 6: Demostraciones de identidades de conjuntos (8 incisos)

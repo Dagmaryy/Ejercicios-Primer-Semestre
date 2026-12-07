@@ -3,17 +3,8 @@ id: LOG-COMP-CONJ-E9
 asignatura: Lógica
 tema: Relaciones y propiedades
 subtema: Verdadero o falso
-dificultad: media
-peso_examen: 1
 tipo: Verdadero o falso justificado
 fuente: Compendio, ejercicio 9 (Conjuntos, relaciones y funciones)
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Compendio, ejercicio 9 (Conjuntos, relaciones y funciones): Verdadero o falso: funciones que son órdenes

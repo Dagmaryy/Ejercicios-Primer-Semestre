@@ -3,17 +3,8 @@ id: LOG-SMU-E99
 asignatura: Lógica
 tema: "Lógica proposicional: lenguaje e interpretación"
 subtema: Enunciados bicondicionales: caballeros y escuderos
-dificultad: alta
-peso_examen: 1
 tipo: Formalización
 fuente: Raymond Smullyan, ¿Cómo se llama este libro? (1978), cap. 8, problema 124
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Smullyan, cap. 8, problema 124: Cómo me hice rico: una pregunta para encontrar el oro

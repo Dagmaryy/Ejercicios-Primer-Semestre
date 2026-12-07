@@ -3,17 +3,8 @@ id: LOG-SMU-E104
 asignatura: Lógica
 tema: "Lógica proposicional: lenguaje e interpretación"
 subtema: Bellini y Cellini: diseñar la inscripción
-dificultad: alta
-peso_examen: 1
 tipo: Formalización
 fuente: Raymond Smullyan, ¿Cómo se llama este libro? (1978), cap. 9, problema 129
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Smullyan, cap. 9, problema 129: Una inscripción que obliga a concluir Bellini o Cellini, sin saber cuál

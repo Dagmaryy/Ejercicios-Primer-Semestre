@@ -3,17 +3,8 @@ id: LOG-COMP-CIRC-E8
 asignatura: Lógica
 tema: Circuitos lógicos
 subtema: Circuitos con bit de control
-dificultad: alta
-peso_examen: 2
 tipo: Diseño de circuito
 fuente: Compendio, ejercicio 8 (Circuitos)
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Compendio, ejercicio 8 (Circuitos): Identificar el bit de control en una tabla (operaciones ¬⇔ y ¬∧)

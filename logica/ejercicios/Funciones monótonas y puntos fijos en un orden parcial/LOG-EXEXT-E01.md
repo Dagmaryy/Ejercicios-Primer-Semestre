@@ -3,17 +3,8 @@ id: LOG-EXEXT-E01
 asignatura: Lógica
 tema: Funciones monótonas y puntos fijos en un orden parcial
 subtema: Puntos fijos de funciones monótonas
-dificultad: alta
-peso_examen: 3
 tipo: Demostración formal
 fuente: Extraordinario 2025-2026, pregunta 1
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Extraordinario 2025-2026, pregunta 1: Punto fijo de f y g

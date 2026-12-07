@@ -3,17 +3,8 @@ id: LOG-EX1718-EE-E02
 asignatura: Lógica
 tema: Circuitos lógicos
 subtema: Diseño desde una fórmula
-dificultad: alta
-peso_examen: 2
 tipo: Formalización y diseño
 fuente: Examen EE 2017-2018, pregunta 2
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen EE 2017-2018, pregunta 2: Pares reflexivos de S con números de 4 bits: circuito solo NOR

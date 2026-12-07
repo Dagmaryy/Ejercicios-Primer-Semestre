@@ -3,17 +3,8 @@ id: LOG-EX1920-EF-E01
 asignatura: Lógica
 tema: Deducción en lógica de predicados
 subtema: Formalizar y deducir en predicados
-dificultad: alta
-peso_examen: 3
 tipo: Formalización, demostración e interpretación
 fuente: Examen EF 2019-2020, pregunta 1
-en_examen_martes: si
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen EF 2019-2020, pregunta 1: Frikis y Durakos: traducir, demostrar que existe una persona que no es Friki y completar la interpretación

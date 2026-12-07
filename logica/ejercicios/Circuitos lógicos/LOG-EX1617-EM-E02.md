@@ -3,17 +3,8 @@ id: LOG-EX1617-EM-E02
 asignatura: Lógica
 tema: Circuitos lógicos
 subtema: Diseño desde una fórmula
-dificultad: alta
-peso_examen: 2
 tipo: Diseño de circuito
 fuente: Examen EM 2016-2017, pregunta 2
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen EM 2016-2017, pregunta 2: Circuito NOR para la pertenencia a los conjuntos D y E

@@ -3,17 +3,8 @@ id: LOG-CP1-E05
 asignatura: Lógica
 tema: Conjuntos
 subtema: Verdadero o falso y completar
-dificultad: baja
-peso_examen: 1
 tipo: Completar
 fuente: CP1, ejercicio 5
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP1, ejercicio 5: Completar con ∈ o ⊆

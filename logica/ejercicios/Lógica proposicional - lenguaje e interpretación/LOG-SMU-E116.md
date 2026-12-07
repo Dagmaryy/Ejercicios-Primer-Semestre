@@ -3,17 +3,8 @@ id: LOG-SMU-E116
 asignatura: Lógica
 tema: "Lógica proposicional: lenguaje e interpretación"
 subtema: Bellini y Cellini: parejas de cofres
-dificultad: alta
-peso_examen: 1
 tipo: Razonamiento proposicional
 fuente: Raymond Smullyan, ¿Cómo se llama este libro? (1978), cap. 9, problema 141
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Smullyan, cap. 9, problema 141: Una aventura maravillosa: dos juegos de cofres mezclados

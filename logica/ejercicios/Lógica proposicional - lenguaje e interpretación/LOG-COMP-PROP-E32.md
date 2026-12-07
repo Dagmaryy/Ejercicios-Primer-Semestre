@@ -3,17 +3,8 @@ id: LOG-COMP-PROP-E32
 asignatura: Lógica
 tema: "Lógica proposicional: lenguaje e interpretación"
 subtema: Formalización de enunciados
-dificultad: baja
-peso_examen: 1
 tipo: Formalización
 fuente: Compendio, ejercicio 32 (Lógica proposicional)
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Compendio, ejercicio 32 (Lógica proposicional): Formalizar: declaraciones de seis habitantes de la isla

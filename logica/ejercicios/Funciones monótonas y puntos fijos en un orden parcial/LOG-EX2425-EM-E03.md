@@ -3,17 +3,8 @@ id: LOG-EX2425-EM-E03
 asignatura: Lógica
 tema: Funciones monótonas y puntos fijos en un orden parcial
 subtema: Puntos fijos de funciones monótonas
-dificultad: alta
-peso_examen: 3
 tipo: Demostración formal
 fuente: Examen EM 2024-2025, pregunta 3
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen EM 2024-2025, pregunta 3: Iteración de f monótona y relación de equivalencia entre órbitas

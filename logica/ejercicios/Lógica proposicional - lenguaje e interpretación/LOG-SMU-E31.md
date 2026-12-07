@@ -3,17 +3,8 @@ id: LOG-SMU-E31
 asignatura: Lógica
 tema: "Lógica proposicional: lenguaje e interpretación"
 subtema: Tweedledum y Tweedledee
-dificultad: alta
-peso_examen: 1
 tipo: Razonamiento proposicional
 fuente: Raymond Smullyan, ¿Cómo se llama este libro? (1978), cap. 4, problema 58
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Smullyan, cap. 4, problema 58: Tres misterios en un solo encuentro

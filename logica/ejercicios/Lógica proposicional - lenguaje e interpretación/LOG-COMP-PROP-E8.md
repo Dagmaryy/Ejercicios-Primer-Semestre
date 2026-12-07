@@ -3,17 +3,8 @@ id: LOG-COMP-PROP-E8
 asignatura: Lógica
 tema: "Lógica proposicional: lenguaje e interpretación"
 subtema: Formalización de enunciados
-dificultad: alta
-peso_examen: 2
 tipo: Formalización
 fuente: Compendio, ejercicio 8 (Lógica proposicional)
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Compendio, ejercicio 8 (Lógica proposicional): Formalizar: encrucijada con cuatro caminos a la capital

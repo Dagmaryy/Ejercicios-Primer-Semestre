@@ -3,17 +3,8 @@ id: LOG-SMU-E92
 asignatura: Lógica
 tema: Deducción proposicional
 subtema: Deducción con enunciados condicionales
-dificultad: baja
-peso_examen: 1
 tipo: Razonamiento proposicional
 fuente: Raymond Smullyan, ¿Cómo se llama este libro? (1978), cap. 8, problema 116
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Smullyan, cap. 8, problema 116: Amor y lógica: «Amo a Isabel o amo a María»

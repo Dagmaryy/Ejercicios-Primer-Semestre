@@ -3,17 +3,8 @@ id: LOG-CP11-E01
 asignatura: Lógica
 tema: Deducción en lógica de predicados
 subtema: Demostraciones con conjuntos y relaciones
-dificultad: alta
-peso_examen: 3
-en_examen_martes: si
 tipo: Demostración formal
 fuente: CP11, ejercicio 1
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP11, ejercicio 1: Demostraciones de conjuntos con producto cartesiano

@@ -3,17 +3,8 @@ id: LOG-CP6-E04
 asignatura: Lógica
 tema: "Lógica proposicional: leyes y equivalencias"
 subtema: Formas normales desde tablas
-dificultad: media
-peso_examen: 2
 tipo: Formas normales
 fuente: CP6, ejercicio 4
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP6, ejercicio 4: De tablas a fórmulas s1, s2, s3

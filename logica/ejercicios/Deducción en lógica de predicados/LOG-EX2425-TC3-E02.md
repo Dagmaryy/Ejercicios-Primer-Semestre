@@ -3,17 +3,8 @@ id: LOG-EX2425-TC3-E02
 asignatura: Lógica
 tema: Deducción en lógica de predicados
 subtema: Axiomas de Peano
-dificultad: alta
-peso_examen: 3
 tipo: Formalización y demostración
 fuente: Examen TC3 2024-2025, pregunta 2
-en_examen_martes: si
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen TC3 2024-2025, pregunta 2: Peano: demostrar que ≤ es un orden total

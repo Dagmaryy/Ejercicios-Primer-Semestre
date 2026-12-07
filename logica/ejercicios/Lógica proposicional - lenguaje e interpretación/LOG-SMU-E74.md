@@ -3,17 +3,8 @@ id: LOG-SMU-E74
 asignatura: Lógica
 tema: "Lógica proposicional: lenguaje e interpretación"
 subtema: Diseñar un enunciado o una pregunta
-dificultad: media
-peso_examen: 1
 tipo: Formalización
 fuente: Raymond Smullyan, ¿Cómo se llama este libro? (1978), cap. 7, problema 97
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Smullyan, cap. 7, problema 97: Cómo elegir una novia: una pregunta de sí o no al hermano

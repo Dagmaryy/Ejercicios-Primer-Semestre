@@ -3,18 +3,9 @@ id: LOG-CP6-E06
 asignatura: Lógica
 tema: Deducción proposicional
 subtema: Truhanes y caballeros
-dificultad: alta
-peso_examen: 3
 tipo: Formalización y demostración
 fuente: CP6, ejercicio 6
-en_examen_martes: si
 duplicado_de: LOG-CP8-E08
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP6, ejercicio 6: Honestos, viles y normales

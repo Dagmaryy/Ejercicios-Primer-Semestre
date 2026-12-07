@@ -3,17 +3,8 @@ id: LOG-EX1920-EE-E02
 asignatura: Lógica
 tema: Deducción proposicional
 subtema: Truhanes y caballeros
-dificultad: media
-peso_examen: 3
 tipo: Formalización y demostración
 fuente: Examen EE 2019-2020, pregunta 2
-en_examen_martes: si
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen EE 2019-2020, pregunta 2: Apocalipsis zombi: formalizar y demostrar que los muertos vivientes no bailan

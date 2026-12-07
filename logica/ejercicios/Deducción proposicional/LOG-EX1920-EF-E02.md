@@ -3,17 +3,8 @@ id: LOG-EX1920-EF-E02
 asignatura: Lógica
 tema: Deducción proposicional
 subtema: Casos del Inspector Craig
-dificultad: media
-peso_examen: 3
 tipo: Formalización y demostración
 fuente: Examen EF 2019-2020, pregunta 2
-en_examen_martes: si
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen EF 2019-2020, pregunta 2: El testigo mudo: formalizar y determinar si el testigo principal es mudo

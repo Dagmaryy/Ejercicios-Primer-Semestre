@@ -3,17 +3,8 @@ id: LOG-EX2021-EM-E01
 asignatura: Lógica
 tema: Relaciones de equivalencia y funciones
 subtema: "Equivalencias y particiones: demostraciones"
-dificultad: alta
-peso_examen: 3
 tipo: Demostración formal
 fuente: Examen EM 2020-2021, pregunta 1
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen EM 2020-2021, pregunta 1: Todas las equivalencias de A frente a las particiones: |ℜ(A)| ≤ |𝔓(A)|

@@ -3,17 +3,8 @@ id: LOG-EX2425-EM-E04
 asignatura: Lógica
 tema: Circuitos lógicos
 subtema: Codificación y diseño
-dificultad: alta
-peso_examen: 3
 tipo: Codificación y diseño de circuito
 fuente: Examen EM 2024-2025, pregunta 4
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen EM 2024-2025, pregunta 4: Circuito para una clave basada en código Morse

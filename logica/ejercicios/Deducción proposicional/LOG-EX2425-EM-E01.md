@@ -3,17 +3,8 @@ id: LOG-EX2425-EM-E01
 asignatura: Lógica
 tema: Deducción proposicional
 subtema: Deducción desde hechos dados
-dificultad: alta
-peso_examen: 3
 tipo: Formalización y demostración
 fuente: Examen EM 2024-2025, pregunta 1
-en_examen_martes: si
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen EM 2024-2025, pregunta 1: Estudiantes que trabajan bien o mal en un circuito

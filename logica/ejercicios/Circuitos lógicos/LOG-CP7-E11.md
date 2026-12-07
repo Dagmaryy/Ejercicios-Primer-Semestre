@@ -3,17 +3,8 @@ id: LOG-CP7-E11
 asignatura: Lógica
 tema: Circuitos lógicos
 subtema: Codificación y diseño
-dificultad: alta
-peso_examen: 3
 tipo: Codificación y diseño
 fuente: CP7, ejercicio 11
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP7, ejercicio 11: Circuito: acceso a laboratorio con 3 tarjetas

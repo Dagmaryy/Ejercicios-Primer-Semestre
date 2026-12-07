@@ -3,17 +3,8 @@ id: LOG-COMP-PROP-E29
 asignatura: Lógica
 tema: "Lógica proposicional: lenguaje e interpretación"
 subtema: Formalización de enunciados
-dificultad: media
-peso_examen: 2
 tipo: Formalización
 fuente: Compendio, ejercicio 29 (Lógica proposicional)
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Compendio, ejercicio 29 (Lógica proposicional): Formalizar: el retrato de Petra en uno de tres cofres

@@ -3,17 +3,8 @@ id: LOG-EX2425-EF-E03
 asignatura: Lógica
 tema: Deducción proposicional
 subtema: Truhanes y caballeros
-dificultad: alta
-peso_examen: 3
 tipo: Formalización y demostración
 fuente: Examen EF 2024-2025, pregunta 3
-en_examen_martes: si
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen EF 2024-2025, pregunta 3: Las cuatro puertas y el Archivo de los Secretos

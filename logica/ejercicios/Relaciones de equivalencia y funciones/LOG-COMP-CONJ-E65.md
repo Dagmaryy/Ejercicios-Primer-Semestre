@@ -3,17 +3,8 @@ id: LOG-COMP-CONJ-E65
 asignatura: Lógica
 tema: Relaciones de equivalencia y funciones
 subtema: Clasificar y analizar relaciones
-dificultad: media
-peso_examen: 2
 tipo: Clasificación justificada
 fuente: Compendio, ejercicio 65 (Conjuntos, relaciones y funciones)
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Compendio, ejercicio 65 (Conjuntos, relaciones y funciones): Clasificar cuatro relaciones: sumatoria, productoria, seno y logaritmo

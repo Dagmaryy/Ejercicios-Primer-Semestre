@@ -3,17 +3,8 @@ id: LOG-COMP-CIRC-E25
 asignatura: Lógica
 tema: Circuitos lógicos
 subtema: Codificación y diseño
-dificultad: alta
-peso_examen: 3
 tipo: Codificación y diseño
 fuente: Compendio, ejercicio 25 (Circuitos)
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Compendio, ejercicio 25 (Circuitos): Elevador que se mueve en vertical y horizontal: palancas de tres estados

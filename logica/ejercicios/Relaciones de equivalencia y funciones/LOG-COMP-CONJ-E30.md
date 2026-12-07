@@ -3,17 +3,8 @@ id: LOG-COMP-CONJ-E30
 asignatura: Lógica
 tema: Relaciones de equivalencia y funciones
 subtema: Clasificar y analizar relaciones
-dificultad: media
-peso_examen: 2
 tipo: Análisis de propiedades
 fuente: Compendio, ejercicio 30 (Conjuntos, relaciones y funciones)
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Compendio, ejercicio 30 (Conjuntos, relaciones y funciones): Las Amazoides: relaciones Q (misma madre) y R (misma abuela)

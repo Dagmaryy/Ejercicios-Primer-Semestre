@@ -3,17 +3,8 @@ id: LOG-COMP-CIRC-E26
 asignatura: Lógica
 tema: Circuitos lógicos
 subtema: Formalizar un enunciado y diseñar el circuito
-dificultad: alta
-peso_examen: 2
 tipo: Formalización y diseño
 fuente: Compendio, ejercicio 26 (Circuitos)
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Compendio, ejercicio 26 (Circuitos): Máquina expendedora de líquidos con 2 interruptores, solo AND y NAND

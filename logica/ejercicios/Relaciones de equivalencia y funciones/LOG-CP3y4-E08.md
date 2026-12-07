@@ -3,17 +3,8 @@ id: LOG-CP3y4-E08
 asignatura: Lógica
 tema: Relaciones de equivalencia y funciones
 subtema: "Funciones: inyectividad, sobreyectividad y composición"
-dificultad: media
-peso_examen: 3
 tipo: Demostración formal / refutación
 fuente: CP3y4, ejercicio 8
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP3y4, ejercicio 8: Composición de funciones: inyectividad y sobreyectividad

@@ -3,17 +3,8 @@ id: LOG-CP5-E04
 asignatura: Lógica
 tema: "Lógica proposicional: lenguaje e interpretación"
 subtema: Formalización de enunciados
-dificultad: media
-peso_examen: 3
 tipo: Razonamiento proposicional
 fuente: CP5, ejercicio 4
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP5, ejercicio 4: Truhanes y caballeros: primeras declaraciones

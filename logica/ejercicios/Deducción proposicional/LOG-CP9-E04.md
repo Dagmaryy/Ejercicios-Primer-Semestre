@@ -3,17 +3,8 @@ id: LOG-CP9-E04
 asignatura: Lógica
 tema: Deducción proposicional
 subtema: Demostración formal con reglas de inferencia
-dificultad: alta
-peso_examen: 3
-en_examen_martes: si
 tipo: Demostración formal / refutación
 fuente: CP9, ejercicio 4
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP9, ejercicio 4: Demostrar o refutar con conjuntos

@@ -3,17 +3,8 @@ id: LOG-EX1617-EM-E03
 asignatura: Lógica
 tema: Deducción en lógica de predicados
 subtema: Formalizar y deducir en predicados
-dificultad: alta
-peso_examen: 3
 tipo: Formalización, demostración e interpretación
 fuente: Examen EM 2016-2017, pregunta 3
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen EM 2016-2017, pregunta 3: Sustantivos: sinónimos y mismo género

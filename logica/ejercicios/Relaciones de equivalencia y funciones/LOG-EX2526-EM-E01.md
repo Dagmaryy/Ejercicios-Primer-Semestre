@@ -3,17 +3,8 @@ id: LOG-EX2526-EM-E01
 asignatura: Lógica
 tema: Relaciones de equivalencia y funciones
 subtema: "Clases de equivalencia: cálculo y conteo"
-dificultad: alta
-peso_examen: 3
 tipo: Demostración formal
 fuente: Examen EM 2025-2026, pregunta 1
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen EM 2025-2026, pregunta 1: Cadenas sobre un alfabeto de k símbolos: Rn es de equivalencia

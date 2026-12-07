@@ -3,17 +3,8 @@ id: LOG-COMP-CONJ-E36
 asignatura: Lógica
 tema: Relaciones y propiedades
 subtema: Análisis de propiedades de una relación
-dificultad: media
-peso_examen: 2
 tipo: Análisis de propiedades
 fuente: Compendio, ejercicio 36 (Conjuntos, relaciones y funciones)
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Compendio, ejercicio 36 (Conjuntos, relaciones y funciones): R sobre 2^A con ocho pares: ¿orden parcial? ¿funcional?

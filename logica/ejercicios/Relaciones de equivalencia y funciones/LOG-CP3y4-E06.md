@@ -3,17 +3,8 @@ id: LOG-CP3y4-E06
 asignatura: Lógica
 tema: Relaciones de equivalencia y funciones
 subtema: "Clases de equivalencia: cálculo y conteo"
-dificultad: media
-peso_examen: 2
 tipo: Cálculo y representación
 fuente: CP3y4, ejercicio 6
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP3y4, ejercicio 6: Clases de equivalencia y particiones: cálculo

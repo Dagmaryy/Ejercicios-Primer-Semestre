@@ -3,17 +3,8 @@ id: LOG-EX0708-TC1-E02
 asignatura: Lógica
 tema: Relaciones y propiedades
 subtema: Análisis de propiedades de una relación
-dificultad: media
-peso_examen: 2
 tipo: Análisis de propiedades
 fuente: Control Parcial 1 2007-2008, ejercicio 1.2
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Control Parcial 1 2007-2008, ejercicio 1.2: Verdadero o falso sobre A = {a, 3, 6, b, φ} y propiedades de una relación en A

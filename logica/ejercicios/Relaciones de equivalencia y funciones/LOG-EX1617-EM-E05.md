@@ -3,17 +3,8 @@ id: LOG-EX1617-EM-E05
 asignatura: Lógica
 tema: Relaciones de equivalencia y funciones
 subtema: "Equivalencias y particiones: demostraciones"
-dificultad: alta
-peso_examen: 3
 tipo: Demostración formal
 fuente: Examen EM 2016-2017, pregunta 5
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen EM 2016-2017, pregunta 5: Si R ⊆ S, dos equivalencias, entonces |A/R| ≥ |A/S|

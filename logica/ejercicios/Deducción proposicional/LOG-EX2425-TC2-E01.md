@@ -3,17 +3,8 @@ id: LOG-EX2425-TC2-E01
 asignatura: Lógica
 tema: Deducción proposicional
 subtema: Truhanes y caballeros
-dificultad: alta
-peso_examen: 3
 tipo: Formalización y demostración
 fuente: Examen TC2 2024-2025, pregunta 1
-en_examen_martes: si
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen TC2 2024-2025, pregunta 1: Parejas casadas en la isla: truhanes, caballeros y normales

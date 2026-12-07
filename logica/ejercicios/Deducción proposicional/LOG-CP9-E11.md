@@ -3,17 +3,8 @@ id: LOG-CP9-E11
 asignatura: Lógica
 tema: Deducción proposicional
 subtema: Casos del Inspector Craig
-dificultad: media
-peso_examen: 3
-en_examen_martes: si
 tipo: Formalización y demostración
 fuente: CP9, ejercicio 11
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP9, ejercicio 11: Inspector Craig: robo de joyería

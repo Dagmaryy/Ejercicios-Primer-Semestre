@@ -3,17 +3,8 @@ id: LOG-EX1819-EM-E05
 asignatura: Lógica
 tema: Deducción en lógica de predicados
 subtema: Formalizar y deducir en predicados
-dificultad: alta
-peso_examen: 3
 tipo: Demostración formal
 fuente: Examen EM 2018-2019, pregunta 5
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen EM 2018-2019, pregunta 5: Demostrar la Ley 58 sin usar leyes de número 58 o superior

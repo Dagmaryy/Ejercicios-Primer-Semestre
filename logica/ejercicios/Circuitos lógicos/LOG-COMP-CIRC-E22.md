@@ -3,17 +3,8 @@ id: LOG-COMP-CIRC-E22
 asignatura: Lógica
 tema: Circuitos lógicos
 subtema: Diseño desde una fórmula
-dificultad: alta
-peso_examen: 2
 tipo: Diseño de circuito
 fuente: Compendio, ejercicio 22 (Circuitos)
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Compendio, ejercicio 22 (Circuitos): Dos salidas S1 y S2 con cantidades fijas de componentes

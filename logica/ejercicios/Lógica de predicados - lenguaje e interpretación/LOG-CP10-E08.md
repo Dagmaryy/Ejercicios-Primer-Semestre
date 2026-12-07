@@ -3,17 +3,8 @@ id: LOG-CP10-E08
 asignatura: Lógica
 tema: "Lógica de predicados: lenguaje e interpretación"
 subtema: Formalización e interpretación
-dificultad: media
-peso_examen: 3
-en_examen_martes: si
 tipo: Formalización e interpretación
 fuente: CP10, ejercicio 8
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP10, ejercicio 8: Formalizar familia y verificar por interpretación

@@ -3,17 +3,8 @@ id: LOG-SMU-E102
 asignatura: Lógica
 tema: "Lógica proposicional: lenguaje e interpretación"
 subtema: Bellini y Cellini: cofres e inscripciones
-dificultad: media
-peso_examen: 1
 tipo: Razonamiento proposicional
 fuente: Raymond Smullyan, ¿Cómo se llama este libro? (1978), cap. 9, problema 127
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Smullyan, cap. 9, problema 127: «Este cofre no lo ha hecho ningún hijo de Bellini»

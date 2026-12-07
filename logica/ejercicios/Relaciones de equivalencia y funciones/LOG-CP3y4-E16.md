@@ -3,17 +3,8 @@ id: LOG-CP3y4-E16
 asignatura: Lógica
 tema: Relaciones de equivalencia y funciones
 subtema: Órdenes sobre clases y puntos fijos
-dificultad: alta
-peso_examen: 2
 tipo: Demostración formal / refutación
 fuente: CP3y4, ejercicio 16
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP3y4, ejercicio 16: Relación S inducida por un orden en A/R

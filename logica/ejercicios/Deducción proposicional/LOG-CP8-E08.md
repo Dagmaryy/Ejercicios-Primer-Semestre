@@ -3,17 +3,8 @@ id: LOG-CP8-E08
 asignatura: Lógica
 tema: Deducción proposicional
 subtema: Truhanes y caballeros
-dificultad: alta
-peso_examen: 3
-en_examen_martes: si
 tipo: Formalización y demostración
 fuente: CP8, ejercicio 8
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP8, ejercicio 8: Honestos, viles y normales

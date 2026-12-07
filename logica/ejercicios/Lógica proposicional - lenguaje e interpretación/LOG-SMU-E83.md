@@ -3,17 +3,8 @@ id: LOG-SMU-E83
 asignatura: Lógica
 tema: "Lógica proposicional: lenguaje e interpretación"
 subtema: Diseñar enunciados: convencer al rey
-dificultad: alta
-peso_examen: 1
 tipo: Formalización
 fuente: Raymond Smullyan, ¿Cómo se llama este libro? (1978), cap. 7, problema 106
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Smullyan, cap. 7, problema 106: Convencer al rey de que no eres normal

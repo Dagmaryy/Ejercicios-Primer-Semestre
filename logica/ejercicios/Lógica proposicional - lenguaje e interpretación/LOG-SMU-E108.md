@@ -3,17 +3,8 @@ id: LOG-SMU-E108
 asignatura: Lógica
 tema: "Lógica proposicional: lenguaje e interpretación"
 subtema: Bellini y Cellini: parejas de cofres
-dificultad: media
-peso_examen: 1
 tipo: Razonamiento proposicional
 fuente: Raymond Smullyan, ¿Cómo se llama este libro? (1978), cap. 9, problema 133
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Smullyan, cap. 9, problema 133: «Si este cofre es obra de algún Bellini, el de plata es obra de Cellini»

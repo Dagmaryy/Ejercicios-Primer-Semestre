@@ -3,17 +3,8 @@ id: LOG-COL-REL-E01
 asignatura: Lógica
 tema: Relaciones y propiedades
 subtema: Representación extensional y cálculo
-dificultad: media
-peso_examen: 2
 tipo: Cálculo y representación
 fuente: Colección Ejercicios de Relaciones (documento .doc), ejercicio 1
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Colección Ejercicios de Relaciones (documento .doc), ejercicio 1: Representación extensional de R y sus operaciones con A = {0, …, 9}

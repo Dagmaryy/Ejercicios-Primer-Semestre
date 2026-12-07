@@ -3,17 +3,8 @@ id: LOG-COMP-CONJ-E21
 asignatura: Lógica
 tema: Relaciones de equivalencia y funciones
 subtema: "Clases de equivalencia: cálculo y conteo"
-dificultad: media
-peso_examen: 2
 tipo: Cálculo y representación
 fuente: Compendio, ejercicio 21 (Conjuntos, relaciones y funciones)
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Compendio, ejercicio 21 (Conjuntos, relaciones y funciones): Clases de equivalencia sobre D = {a, b, 1}: relación y partición

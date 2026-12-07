@@ -3,17 +3,8 @@ id: LOG-SMU-E15
 asignatura: Lógica
 tema: "Lógica proposicional: lenguaje e interpretación"
 subtema: Caballeros, escuderos y normales
-dificultad: alta
-peso_examen: 1
 tipo: Razonamiento proposicional
 fuente: Raymond Smullyan, ¿Cómo se llama este libro? (1978), cap. 3, problema 42
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Smullyan, cap. 3, problema 42: Una cuestión de rango: «Yo soy de rango más bajo que B»

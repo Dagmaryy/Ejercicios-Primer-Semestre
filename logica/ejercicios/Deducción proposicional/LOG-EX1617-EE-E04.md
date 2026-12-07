@@ -3,17 +3,8 @@ id: LOG-EX1617-EE-E04
 asignatura: Lógica
 tema: Deducción proposicional
 subtema: Deducción desde hechos dados
-dificultad: media
-peso_examen: 3
 tipo: Formalización y demostración
 fuente: Examen EE 2016-2017, pregunta 4
-en_examen_martes: si
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen EE 2016-2017, pregunta 4: Dos becas para cuatro estudiantes: formalizar y determinar quiénes las obtienen

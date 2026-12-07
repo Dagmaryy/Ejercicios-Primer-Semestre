@@ -3,17 +3,8 @@ id: LOG-EX1617-EF-E02
 asignatura: Lógica
 tema: Relaciones de equivalencia y funciones
 subtema: Verdadero o falso
-dificultad: media
-peso_examen: 2
 tipo: Verdadero o falso justificado
 fuente: Examen EF 2016-2017, pregunta 2
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen EF 2016-2017, pregunta 2: Verdadero o falso: particiones con el mismo cardinal y un cardinal de conjunto potencia

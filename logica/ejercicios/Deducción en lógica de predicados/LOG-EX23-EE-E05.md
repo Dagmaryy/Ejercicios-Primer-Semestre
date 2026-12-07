@@ -3,17 +3,8 @@ id: LOG-EX23-EE-E05
 asignatura: Lógica
 tema: Deducción en lógica de predicados
 subtema: Axiomas de Peano
-dificultad: alta
-peso_examen: 3
 tipo: Formalización y demostración
 fuente: Examen EE 2023, pregunta 5
-en_examen_martes: si
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen EE 2023, pregunta 5: Peano: un número que sumado consigo mismo da 2 y todo mayor que 0 como suma de dos distintos

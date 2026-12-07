@@ -3,17 +3,8 @@ id: LOG-SMU-E105
 asignatura: Lógica
 tema: "Lógica proposicional: lenguaje e interpretación"
 subtema: Bellini y Cellini: cofres e inscripciones
-dificultad: media
-peso_examen: 1
 tipo: Razonamiento proposicional
 fuente: Raymond Smullyan, ¿Cómo se llama este libro? (1978), cap. 9, problema 130
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Smullyan, cap. 9, problema 130: De lo sublime a lo ridículo: «Este está hecho por mí»

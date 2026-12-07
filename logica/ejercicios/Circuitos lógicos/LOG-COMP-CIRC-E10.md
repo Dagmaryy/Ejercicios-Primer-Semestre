@@ -3,17 +3,8 @@ id: LOG-COMP-CIRC-E10
 asignatura: Lógica
 tema: Circuitos lógicos
 subtema: Diseño de un sistema descrito
-dificultad: media
-peso_examen: 2
 tipo: Diseño de circuito
 fuente: Compendio, ejercicio 10 (Circuitos)
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Compendio, ejercicio 10 (Circuitos): Restador total a partir de flujos de bits

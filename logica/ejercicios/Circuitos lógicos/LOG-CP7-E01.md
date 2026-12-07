@@ -3,17 +3,8 @@ id: LOG-CP7-E01
 asignatura: Lógica
 tema: Circuitos lógicos
 subtema: Equivalencia de circuitos
-dificultad: media
-peso_examen: 2
 tipo: Demostración de equivalencia
 fuente: CP7, ejercicio 1
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP7, ejercicio 1: Equivalencia de dos circuitos dados

@@ -3,17 +3,8 @@ id: LOG-COMP-PROP-E4
 asignatura: Lógica
 tema: "Lógica proposicional: lenguaje e interpretación"
 subtema: Análisis sintáctico de fórmulas
-dificultad: media
-peso_examen: 2
 tipo: Análisis sintáctico y tablas de verdad
 fuente: Compendio, ejercicio 4 (Lógica proposicional)
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Compendio, ejercicio 4 (Lógica proposicional): Análisis bottom-up y clasificación por tabla veritativa

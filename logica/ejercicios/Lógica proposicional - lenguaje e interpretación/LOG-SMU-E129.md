@@ -3,17 +3,8 @@ id: LOG-SMU-E129
 asignatura: Lógica
 tema: "Lógica proposicional: lenguaje e interpretación"
 subtema: La isla de Baal: humanos, monos, caballeros y escuderos
-dificultad: alta
-peso_examen: 1
 tipo: Razonamiento proposicional
 fuente: Raymond Smullyan, ¿Cómo se llama este libro? (1978), cap. 10, problema 155
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Smullyan, cap. 10, problema 155: Las cuatro puertas y los ocho sacerdotes

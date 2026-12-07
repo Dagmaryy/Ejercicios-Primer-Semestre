@@ -3,17 +3,8 @@ id: LOG-EX1718-EE-E01
 asignatura: Lógica
 tema: Relaciones y propiedades
 subtema: Verdadero o falso
-dificultad: media
-peso_examen: 2
 tipo: Verdadero o falso justificado
 fuente: Examen EE 2017-2018, pregunta 1
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen EE 2017-2018, pregunta 1: Verdadero o falso: órdenes parciales y totales como funciones

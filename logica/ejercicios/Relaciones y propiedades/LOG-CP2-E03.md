@@ -3,17 +3,8 @@ id: LOG-CP2-E03
 asignatura: Lógica
 tema: Relaciones y propiedades
 subtema: Verdadero o falso
-dificultad: media
-peso_examen: 2
 tipo: Verdadero o falso justificado
 fuente: CP2, ejercicio 3
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP2, ejercicio 3: Verdadero o falso sobre propiedades de relaciones

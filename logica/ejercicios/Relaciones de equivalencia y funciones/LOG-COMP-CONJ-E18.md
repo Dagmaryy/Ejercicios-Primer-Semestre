@@ -3,17 +3,8 @@ id: LOG-COMP-CONJ-E18
 asignatura: Lógica
 tema: Relaciones de equivalencia y funciones
 subtema: "Equivalencias y particiones: demostraciones"
-dificultad: alta
-peso_examen: 3
 tipo: Demostración formal
 fuente: Compendio, ejercicio 18 (Conjuntos, relaciones y funciones)
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Compendio, ejercicio 18 (Conjuntos, relaciones y funciones): Una relación de equivalencia construida sobre D y sus clases

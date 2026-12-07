@@ -3,17 +3,8 @@ id: LOG-CP8-E05
 asignatura: Lógica
 tema: Deducción proposicional
 subtema: Demostración formal con reglas de inferencia
-dificultad: media
-peso_examen: 2
-en_examen_martes: si
 tipo: Demostración formal
 fuente: CP8, ejercicio 5
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP8, ejercicio 5: Implicación entre fórmulas (⇛)

@@ -3,18 +3,9 @@ id: LOG-CP6-E05
 asignatura: Lógica
 tema: Deducción proposicional
 subtema: Casos del Inspector Craig
-dificultad: media
-peso_examen: 3
 tipo: Formalización y demostración
 fuente: CP6, ejercicio 5
-en_examen_martes: si
 duplicado_de: LOG-CP8-E07
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP6, ejercicio 5: Inspector Craig: D es culpable

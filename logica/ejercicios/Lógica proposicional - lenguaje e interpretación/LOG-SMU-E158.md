@@ -3,17 +3,8 @@ id: LOG-SMU-E158
 asignatura: Lógica
 tema: "Lógica proposicional: lenguaje e interpretación"
 subtema: Transilvania: humanos, vampiros, cuerdos y locos
-dificultad: alta
-peso_examen: 1
 tipo: Razonamiento proposicional
 fuente: Raymond Smullyan, ¿Cómo se llama este libro? (1978), cap. 12, problema 184
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Smullyan, cap. 12, problema 184: Un enunciado que convence de que Drácula vive sin revelar su valor de verdad

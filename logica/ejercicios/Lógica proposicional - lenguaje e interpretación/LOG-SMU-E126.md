@@ -3,17 +3,8 @@ id: LOG-SMU-E126
 asignatura: Lógica
 tema: "Lógica proposicional: lenguaje e interpretación"
 subtema: La isla de Baal: humanos, monos, caballeros y escuderos
-dificultad: media
-peso_examen: 1
 tipo: Razonamiento proposicional
 fuente: Raymond Smullyan, ¿Cómo se llama este libro? (1978), cap. 10, problema 152
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Smullyan, cap. 10, problema 152: Cuarta prueba: «Al menos uno de nosotros es mono» / «…es escudero»

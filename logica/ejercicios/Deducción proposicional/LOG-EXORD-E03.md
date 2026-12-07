@@ -3,17 +3,8 @@ id: LOG-EXORD-E03
 asignatura: Lógica
 tema: Deducción proposicional
 subtema: Truhanes y caballeros
-dificultad: alta
-peso_examen: 3
 tipo: Formalización y demostración
 fuente: Ordinario 2025-2026, pregunta 3
-en_examen_martes: si
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Ordinario 2025-2026, pregunta 3: Truhanes en el aeropuerto: puerta de embarque

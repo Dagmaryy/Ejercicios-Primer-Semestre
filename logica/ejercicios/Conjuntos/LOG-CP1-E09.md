@@ -3,17 +3,8 @@ id: LOG-CP1-E09
 asignatura: Lógica
 tema: Conjuntos
 subtema: Demostraciones de identidades
-dificultad: media
-peso_examen: 2
 tipo: Demostración formal
 fuente: CP1, ejercicio 9
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP1, ejercicio 9: Igualdad de conjuntos probada con todo X

@@ -3,17 +3,8 @@ id: LOG-COMP-CONJ-E16
 asignatura: Lógica
 tema: Relaciones de equivalencia y funciones
 subtema: "Funciones: inyectividad, sobreyectividad y composición"
-dificultad: alta
-peso_examen: 3
 tipo: Demostración formal
 fuente: Compendio, ejercicio 16 (Conjuntos, relaciones y funciones)
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Compendio, ejercicio 16 (Conjuntos, relaciones y funciones): Función sobreyectiva de R en O: valores posibles de |f|

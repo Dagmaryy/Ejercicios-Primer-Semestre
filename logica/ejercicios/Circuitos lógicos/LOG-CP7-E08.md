@@ -3,17 +3,8 @@ id: LOG-CP7-E08
 asignatura: Lógica
 tema: Circuitos lógicos
 subtema: Diseño de un sistema descrito
-dificultad: alta
-peso_examen: 3
 tipo: Diseño de circuito
 fuente: CP7, ejercicio 8
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP7, ejercicio 8: Circuito: acceso por pares de la misma categoría

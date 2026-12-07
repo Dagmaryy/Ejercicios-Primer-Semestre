@@ -3,17 +3,8 @@ id: LOG-CP7-E06
 asignatura: Lógica
 tema: Circuitos lógicos
 subtema: Diseño desde una fórmula
-dificultad: media
-peso_examen: 2
 tipo: Diseño de circuito
 fuente: CP7, ejercicio 6
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP7, ejercicio 6: Circuito de pertenencia a D = (A − B) − (A − (B ∪ C))

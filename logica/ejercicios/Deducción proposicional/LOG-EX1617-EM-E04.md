@@ -3,17 +3,8 @@ id: LOG-EX1617-EM-E04
 asignatura: Lógica
 tema: Deducción proposicional
 subtema: Truhanes y caballeros
-dificultad: alta
-peso_examen: 3
 tipo: Formalización y demostración
 fuente: Examen EM 2016-2017, pregunta 4
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen EM 2016-2017, pregunta 4: Cuatro caminos a la capital: declaraciones de A, B, C y D

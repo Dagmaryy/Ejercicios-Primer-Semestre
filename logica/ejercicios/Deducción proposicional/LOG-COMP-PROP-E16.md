@@ -3,17 +3,8 @@ id: LOG-COMP-PROP-E16
 asignatura: Lógica
 tema: Deducción proposicional
 subtema: Casos del Inspector Craig
-dificultad: alta
-peso_examen: 3
 tipo: Formalización y demostración
 fuente: Compendio, ejercicio 16 (Lógica proposicional)
-en_examen_martes: si
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Compendio, ejercicio 16 (Lógica proposicional): Inspector Craig: el faltante de carne en la carnicería

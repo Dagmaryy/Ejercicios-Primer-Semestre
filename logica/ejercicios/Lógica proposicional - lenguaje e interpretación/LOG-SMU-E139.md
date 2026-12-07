@@ -3,17 +3,8 @@ id: LOG-SMU-E139
 asignatura: Lógica
 tema: "Lógica proposicional: lenguaje e interpretación"
 subtema: Semi-zombis
-dificultad: alta
-peso_examen: 1
 tipo: Razonamiento proposicional
 fuente: Raymond Smullyan, ¿Cómo se llama este libro? (1978), cap. 11, problema 165
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Smullyan, cap. 11, problema 165: La pregunta sobre «Bal» respondida en lengua nativa

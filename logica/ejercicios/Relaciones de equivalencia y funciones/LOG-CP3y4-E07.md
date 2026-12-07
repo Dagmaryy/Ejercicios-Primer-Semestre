@@ -3,17 +3,8 @@ id: LOG-CP3y4-E07
 asignatura: Lógica
 tema: Relaciones de equivalencia y funciones
 subtema: "Funciones: inyectividad, sobreyectividad y composición"
-dificultad: media
-peso_examen: 3
 tipo: Clasificación justificada
 fuente: CP3y4, ejercicio 7
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP3y4, ejercicio 7: Clasificar relaciones: función parcial, total, inyectiva, sobreyectiva

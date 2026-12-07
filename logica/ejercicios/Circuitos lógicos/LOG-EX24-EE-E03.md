@@ -3,17 +3,8 @@ id: LOG-EX24-EE-E03
 asignatura: Lógica
 tema: Circuitos lógicos
 subtema: Codificación y diseño
-dificultad: alta
-peso_examen: 3
 tipo: Codificación y diseño
 fuente: Examen EE 2024, pregunta 3
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen EE 2024, pregunta 3: Codificación y circuito: 25 estudiantes y el examen extraordinario

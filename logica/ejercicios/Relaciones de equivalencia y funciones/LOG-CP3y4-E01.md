@@ -3,17 +3,8 @@ id: LOG-CP3y4-E01
 asignatura: Lógica
 tema: Relaciones de equivalencia y funciones
 subtema: Clasificar y analizar relaciones
-dificultad: media
-peso_examen: 3
 tipo: Análisis de propiedades
 fuente: CP3y4, ejercicio 1
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP3y4, ejercicio 1: Cuáles relaciones son de equivalencia (5 casos)

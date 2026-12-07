@@ -3,17 +3,8 @@ id: LOG-COMP-CONJ-E40
 asignatura: Lógica
 tema: Conjuntos
 subtema: Verdadero o falso y completar
-dificultad: media
-peso_examen: 2
 tipo: Verdadero o falso justificado
 fuente: Compendio, ejercicio 40 (Conjuntos, relaciones y funciones)
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Compendio, ejercicio 40 (Conjuntos, relaciones y funciones): Verdadero o falso: reflexividad, funciones compuestas y potencias

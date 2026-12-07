@@ -3,17 +3,8 @@ id: LOG-EX2526-TC2-E01
 asignatura: Lógica
 tema: Circuitos lógicos
 subtema: Circuitos secuenciales
-dificultad: alta
-peso_examen: 3
 tipo: Diseño de circuito secuencial
 fuente: Examen TC2 2025-2026, pregunta 1
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen TC2 2025-2026, pregunta 1: Circuito secuencial: cinta de bits que para con tres 1 consecutivos

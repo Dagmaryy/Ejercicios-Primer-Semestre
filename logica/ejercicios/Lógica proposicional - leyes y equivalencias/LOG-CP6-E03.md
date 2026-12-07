@@ -3,17 +3,8 @@ id: LOG-CP6-E03
 asignatura: Lógica
 tema: "Lógica proposicional: leyes y equivalencias"
 subtema: Demostrar equivalencias y tautologías
-dificultad: media
-peso_examen: 2
 tipo: Demostración formal
 fuente: CP6, ejercicio 3
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP6, ejercicio 3: Sustitución de equivalentes en una tautología

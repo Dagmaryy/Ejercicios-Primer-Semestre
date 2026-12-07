@@ -3,17 +3,8 @@ id: LOG-CP9-E09
 asignatura: Lógica
 tema: Deducción proposicional
 subtema: Casos del Inspector Craig
-dificultad: alta
-peso_examen: 3
-en_examen_martes: si
 tipo: Formalización y demostración
 fuente: CP9, ejercicio 9
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP9, ejercicio 9: Crimen en la isla: culpables y tipos

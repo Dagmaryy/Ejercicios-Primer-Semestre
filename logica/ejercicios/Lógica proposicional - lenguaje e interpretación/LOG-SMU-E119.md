@@ -3,17 +3,8 @@ id: LOG-SMU-E119
 asignatura: Lógica
 tema: "Lógica proposicional: lenguaje e interpretación"
 subtema: En busca de la isla de Maya
-dificultad: media
-peso_examen: 1
 tipo: Razonamiento proposicional
 fuente: Raymond Smullyan, ¿Cómo se llama este libro? (1978), cap. 10, problema 144
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Smullyan, cap. 10, problema 144: La tercera isla: ¿es ésta la isla de Maya?

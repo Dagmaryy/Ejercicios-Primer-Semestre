@@ -3,17 +3,8 @@ id: LOG-EX1617-EF-E05
 asignatura: Lógica
 tema: Deducción proposicional
 subtema: Casos del Inspector Craig
-dificultad: alta
-peso_examen: 3
 tipo: Formalización y demostración
 fuente: Examen EF 2016-2017, pregunta 5
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen EF 2016-2017, pregunta 5: Inspector Craig: crimen en la isla con solo tres habitantes

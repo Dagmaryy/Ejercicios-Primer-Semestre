@@ -3,17 +3,8 @@ id: LOG-COMP-CIRC-E31
 asignatura: Lógica
 tema: Circuitos lógicos
 subtema: Diseño desde una tabla de verdad
-dificultad: media
-peso_examen: 2
 tipo: Diseño de circuito
 fuente: Compendio, ejercicio 31 (Circuitos)
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Compendio, ejercicio 31 (Circuitos): Circuitos equivalentes a dos tablas con salidas s1, s2 y s3

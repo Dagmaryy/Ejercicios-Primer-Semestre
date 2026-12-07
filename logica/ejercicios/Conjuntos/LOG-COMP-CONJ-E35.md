@@ -3,17 +3,8 @@ id: LOG-COMP-CONJ-E35
 asignatura: Lógica
 tema: Conjuntos
 subtema: Conjunto potencia
-dificultad: media
-peso_examen: 2
 tipo: "Igualdades: verificar o corregir"
 fuente: Compendio, ejercicio 35 (Conjuntos, relaciones y funciones)
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Compendio, ejercicio 35 (Conjuntos, relaciones y funciones): Igualdades con conjuntos potencia: verificar o reescribir (2)

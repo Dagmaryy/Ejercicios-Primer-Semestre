@@ -3,17 +3,8 @@ id: LOG-COMP-CONJ-E17
 asignatura: Lógica
 tema: Relaciones de equivalencia y funciones
 subtema: Verdadero o falso
-dificultad: media
-peso_examen: 2
 tipo: Verdadero o falso justificado
 fuente: Compendio, ejercicio 17 (Conjuntos, relaciones y funciones)
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Compendio, ejercicio 17 (Conjuntos, relaciones y funciones): Verdadero o falso: inclusiones, particiones y conjuntos potencia

@@ -3,17 +3,8 @@ id: LOG-EX2526-TC2-E02
 asignatura: Lógica
 tema: Deducción proposicional
 subtema: Deducción desde hechos dados
-dificultad: alta
-peso_examen: 3
 tipo: Formalización y demostración
 fuente: Examen TC2 2025-2026, pregunta 2
-en_examen_martes: si
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen TC2 2025-2026, pregunta 2: El Servidor Principal está protegido: formalizar y deducir

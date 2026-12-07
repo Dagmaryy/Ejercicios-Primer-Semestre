@@ -3,17 +3,8 @@ id: LOG-CP10-E03
 asignatura: Lógica
 tema: "Lógica de predicados: lenguaje e interpretación"
 subtema: Formalización en lenguaje de predicados
-dificultad: media
-peso_examen: 2
-en_examen_martes: si
 tipo: Formalización
 fuente: CP10, ejercicio 3
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP10, ejercicio 3: Formalizar propiedades: concatenación de cadenas

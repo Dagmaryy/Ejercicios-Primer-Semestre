@@ -3,17 +3,8 @@ id: LOG-CP2-E04
 asignatura: Lógica
 tema: Relaciones y propiedades
 subtema: Demostraciones sobre propiedades y órdenes
-dificultad: baja
-peso_examen: 2
 tipo: Demostración formal
 fuente: CP2, ejercicio 4
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP2, ejercicio 4: Producto cartesiano: distributivas

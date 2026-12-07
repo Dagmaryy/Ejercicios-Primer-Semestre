@@ -3,17 +3,8 @@ id: LOG-SMU-E42
 asignatura: Lógica
 tema: "Lógica proposicional: lenguaje e interpretación"
 subtema: Los cofres de Porcia
-dificultad: media
-peso_examen: 1
 tipo: Razonamiento proposicional
 fuente: Raymond Smullyan, ¿Cómo se llama este libro? (1978), cap. 5, problema 67B
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Smullyan, cap. 5, problema 67B: Porcia, segunda vez: al menos un enunciado verdadero y al menos uno falso

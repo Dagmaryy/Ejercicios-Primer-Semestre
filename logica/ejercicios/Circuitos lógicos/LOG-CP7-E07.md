@@ -3,17 +3,8 @@ id: LOG-CP7-E07
 asignatura: Lógica
 tema: Circuitos lógicos
 subtema: Formalizar un enunciado y diseñar el circuito
-dificultad: media
-peso_examen: 3
 tipo: Formalización y diseño
 fuente: CP7, ejercicio 7
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP7, ejercicio 7: Circuito: camino válido de recogida de mercancías

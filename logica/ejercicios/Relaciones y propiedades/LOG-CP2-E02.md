@@ -3,17 +3,8 @@ id: LOG-CP2-E02
 asignatura: Lógica
 tema: Relaciones y propiedades
 subtema: Demostraciones sobre propiedades y órdenes
-dificultad: media
-peso_examen: 3
 tipo: Demostración formal / refutación
 fuente: CP2, ejercicio 2
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP2, ejercicio 2: Propiedades de la relación cercano a

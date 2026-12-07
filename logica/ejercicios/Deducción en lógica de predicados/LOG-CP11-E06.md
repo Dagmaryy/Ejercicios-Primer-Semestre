@@ -3,17 +3,8 @@ id: LOG-CP11-E06
 asignatura: Lógica
 tema: Deducción en lógica de predicados
 subtema: Formalización, demostración e interpretación
-dificultad: alta
-peso_examen: 3
-en_examen_martes: si
 tipo: Formalización, demostración e interpretación
 fuente: CP11, ejercicio 6
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP11, ejercicio 6: Cadenas y reverso: palíndromos

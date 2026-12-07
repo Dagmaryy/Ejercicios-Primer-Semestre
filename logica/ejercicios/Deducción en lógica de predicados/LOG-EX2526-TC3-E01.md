@@ -3,17 +3,8 @@ id: LOG-EX2526-TC3-E01
 asignatura: Lógica
 tema: Deducción en lógica de predicados
 subtema: Formalizar y deducir en predicados
-dificultad: alta
-peso_examen: 3
 tipo: Formalización y demostración
 fuente: Examen TC3 2025-2026, pregunta 1
-en_examen_martes: si
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen TC3 2025-2026, pregunta 1: Encuesta: imaginación, arte y cine; demostrar dos consecuencias

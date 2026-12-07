@@ -3,17 +3,8 @@ id: LOG-EX1718-EF-E01
 asignatura: Lógica
 tema: Relaciones de equivalencia y funciones
 subtema: "Equivalencias y particiones: demostraciones"
-dificultad: alta
-peso_examen: 3
 tipo: Demostración formal y refutación
 fuente: Examen EF 2017-2018, pregunta 1
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen EF 2017-2018, pregunta 1: Eliminar pares de una equivalencia y que el resto sea orden parcial

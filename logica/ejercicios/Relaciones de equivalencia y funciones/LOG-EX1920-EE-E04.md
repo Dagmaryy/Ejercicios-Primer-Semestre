@@ -3,17 +3,8 @@ id: LOG-EX1920-EE-E04
 asignatura: Lógica
 tema: Relaciones de equivalencia y funciones
 subtema: "Funciones: inyectividad, sobreyectividad y composición"
-dificultad: alta
-peso_examen: 3
 tipo: Demostración formal
 fuente: Examen EE 2019-2020, pregunta 4
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen EE 2019-2020, pregunta 4: Función sobreyectiva de R en O: valores mínimo y máximo de |f|

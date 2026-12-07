@@ -3,17 +3,8 @@ id: LOG-COMP-CONJ-E23
 asignatura: Lógica
 tema: Relaciones y propiedades
 subtema: Demostraciones sobre propiedades y órdenes
-dificultad: media
-peso_examen: 2
 tipo: Demostración formal
 fuente: Compendio, ejercicio 23 (Conjuntos, relaciones y funciones)
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Compendio, ejercicio 23 (Conjuntos, relaciones y funciones): Si R es transitiva y reflexiva, entonces R es asimétrica

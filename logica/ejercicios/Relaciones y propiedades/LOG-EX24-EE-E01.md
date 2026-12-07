@@ -3,17 +3,8 @@ id: LOG-EX24-EE-E01
 asignatura: Lógica
 tema: Relaciones y propiedades
 subtema: Demostraciones sobre propiedades y órdenes
-dificultad: alta
-peso_examen: 3
 tipo: Demostración formal
 fuente: Examen EE 2024, pregunta 1
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen EE 2024, pregunta 1: Orden parcial y total sobre subconjuntos: la relación de inclusión restringida

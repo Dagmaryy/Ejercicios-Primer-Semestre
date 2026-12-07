@@ -3,17 +3,8 @@ id: LOG-COMP-CIRC-E12
 asignatura: Lógica
 tema: Circuitos lógicos
 subtema: Formalizar un enunciado y diseñar el circuito
-dificultad: alta
-peso_examen: 3
 tipo: Formalización y diseño
 fuente: Compendio, ejercicio 12 (Circuitos)
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Compendio, ejercicio 12 (Circuitos): Tren Mariel-La Habana balanceado: circuito con costo menor a 240$

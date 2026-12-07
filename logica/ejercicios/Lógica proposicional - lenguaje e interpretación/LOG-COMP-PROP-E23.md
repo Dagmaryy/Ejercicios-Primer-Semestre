@@ -3,17 +3,8 @@ id: LOG-COMP-PROP-E23
 asignatura: Lógica
 tema: "Lógica proposicional: lenguaje e interpretación"
 subtema: Formalización de enunciados
-dificultad: alta
-peso_examen: 2
 tipo: Formalización
 fuente: Compendio, ejercicio 23 (Lógica proposicional)
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Compendio, ejercicio 23 (Lógica proposicional): Formalizar: crimen en la isla, hechos H1 a H4 y declaraciones

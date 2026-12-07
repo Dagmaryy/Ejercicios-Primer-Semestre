@@ -3,17 +3,8 @@ id: LOG-CP2-E05
 asignatura: Lógica
 tema: Relaciones y propiedades
 subtema: Análisis de propiedades de una relación
-dificultad: media
-peso_examen: 2
 tipo: Análisis de propiedades
 fuente: CP2, ejercicio 5
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP2, ejercicio 5: Propiedades de divisor, múltiplo y su composición

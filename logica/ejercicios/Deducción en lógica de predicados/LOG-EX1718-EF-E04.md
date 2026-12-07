@@ -3,17 +3,8 @@ id: LOG-EX1718-EF-E04
 asignatura: Lógica
 tema: Deducción en lógica de predicados
 subtema: Formalizar y deducir en predicados
-dificultad: alta
-peso_examen: 3
 tipo: Formalización, demostración e interpretación
 fuente: Examen EF 2017-2018, pregunta 4
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen EF 2017-2018, pregunta 4: Encuesta: personas que escriben, pintan y aman el arte

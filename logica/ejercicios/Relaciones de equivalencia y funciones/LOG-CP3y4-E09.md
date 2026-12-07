@@ -3,17 +3,8 @@ id: LOG-CP3y4-E09
 asignatura: Lógica
 tema: Relaciones de equivalencia y funciones
 subtema: "Equivalencias y particiones: demostraciones"
-dificultad: alta
-peso_examen: 2
 tipo: Demostración formal
 fuente: CP3y4, ejercicio 9
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP3y4, ejercicio 9: Biyección entre equivalencias y particiones

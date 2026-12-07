@@ -3,17 +3,8 @@ id: LOG-SMU-E47
 asignatura: Lógica
 tema: "Lógica proposicional: lenguaje e interpretación"
 subtema: Los cofres de Porcia y de Bellini y Cellini
-dificultad: alta
-peso_examen: 1
 tipo: Razonamiento proposicional
 fuente: Raymond Smullyan, ¿Cómo se llama este libro? (1978), cap. 5, problema 69C
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Smullyan, cap. 5, problema 69C: Porcia III, tercera prueba: el retrato y el autor de cada cofre

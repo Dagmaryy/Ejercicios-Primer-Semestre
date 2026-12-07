@@ -3,17 +3,8 @@ id: LOG-COMP-CONJ-E33
 asignatura: Lógica
 tema: Relaciones de equivalencia y funciones
 subtema: Clasificar y analizar relaciones
-dificultad: baja
-peso_examen: 1
 tipo: Análisis de propiedades
 fuente: Compendio, ejercicio 33 (Conjuntos, relaciones y funciones)
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Compendio, ejercicio 33 (Conjuntos, relaciones y funciones): R sobre 2^A con tres pares: ¿equivalencia? ¿funcional?

@@ -3,17 +3,8 @@ id: LOG-CP11-E02
 asignatura: Lógica
 tema: Deducción en lógica de predicados
 subtema: Formalizar y deducir en predicados
-dificultad: media
-peso_examen: 3
-en_examen_martes: si
 tipo: Formalización y demostración
 fuente: CP11, ejercicio 2
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP11, ejercicio 2: Truhanes y caballeros en predicados

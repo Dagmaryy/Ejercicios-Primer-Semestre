@@ -3,17 +3,8 @@ id: LOG-SMU-E06
 asignatura: Lógica
 tema: "Lógica proposicional: lenguaje e interpretación"
 subtema: Caballeros y escuderos
-dificultad: media
-peso_examen: 1
 tipo: Razonamiento proposicional
 fuente: Raymond Smullyan, ¿Cómo se llama este libro? (1978), cap. 3, problema 32
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Smullyan, cap. 3, problema 32: ¿Puede determinarse lo que es B? ¿Puede determinarse lo que es C?

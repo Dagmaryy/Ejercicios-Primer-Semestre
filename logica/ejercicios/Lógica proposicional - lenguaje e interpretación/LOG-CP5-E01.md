@@ -3,17 +3,8 @@ id: LOG-CP5-E01
 asignatura: Lógica
 tema: "Lógica proposicional: lenguaje e interpretación"
 subtema: Análisis sintáctico de fórmulas
-dificultad: baja
-peso_examen: 2
 tipo: Análisis sintáctico
 fuente: CP5, ejercicio 1
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP5, ejercicio 1: Análisis bottom-up y top-down: ¿es fórmula?

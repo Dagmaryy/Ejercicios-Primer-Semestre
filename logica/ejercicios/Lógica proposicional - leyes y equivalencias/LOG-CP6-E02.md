@@ -3,17 +3,8 @@ id: LOG-CP6-E02
 asignatura: Lógica
 tema: "Lógica proposicional: leyes y equivalencias"
 subtema: Identificar la ley que justifica
-dificultad: media
-peso_examen: 3
 tipo: Identificación de leyes
 fuente: CP6, ejercicio 2
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP6, ejercicio 2: Qué ley justifica cada tautología (6 incisos)

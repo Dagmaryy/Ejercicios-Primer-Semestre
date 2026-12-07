@@ -3,17 +3,8 @@ id: LOG-EX2021-EF-E01
 asignatura: Lógica
 tema: Relaciones de equivalencia y funciones
 subtema: "Equivalencias y particiones: demostraciones"
-dificultad: alta
-peso_examen: 3
 tipo: Demostración formal
 fuente: Examen EF 2020-2021, pregunta 1
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen EF 2020-2021, pregunta 1: Equivalencia construida con A, B y C = D − (A ∪ B): clases de un solo elemento

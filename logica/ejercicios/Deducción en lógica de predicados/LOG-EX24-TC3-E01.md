@@ -3,17 +3,8 @@ id: LOG-EX24-TC3-E01
 asignatura: Lógica
 tema: Deducción en lógica de predicados
 subtema: Formalización, demostración e interpretación
-dificultad: alta
-peso_examen: 3
 tipo: Formalización, demostración e interpretación
 fuente: Examen TC3 2024, pregunta 1
-en_examen_martes: si
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen TC3 2024, pregunta 1: Escuela de música: piano, guitarra y quién canta Reparto

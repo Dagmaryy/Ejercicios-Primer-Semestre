@@ -3,17 +3,8 @@ id: LOG-SMU-E58
 asignatura: Lógica
 tema: Deducción proposicional
 subtema: Casos del inspector Craig
-dificultad: alta
-peso_examen: 1
 tipo: Razonamiento proposicional
 fuente: Raymond Smullyan, ¿Cómo se llama este libro? (1978), cap. 6, problema 81
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Smullyan, cap. 6, problema 81: Cuatro acusados y cuatro hechos

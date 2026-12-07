@@ -3,17 +3,8 @@ id: LOG-EXORD-E02
 asignatura: Lógica
 tema: Circuitos lógicos
 subtema: Codificación y diseño
-dificultad: alta
-peso_examen: 3
 tipo: Codificación y diseño
 fuente: Ordinario 2025-2026, pregunta 2
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Ordinario 2025-2026, pregunta 2: Diseño de circuito: horno digital con 27 recetas

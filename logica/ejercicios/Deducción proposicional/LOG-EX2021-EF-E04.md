@@ -3,17 +3,8 @@ id: LOG-EX2021-EF-E04
 asignatura: Lógica
 tema: Deducción proposicional
 subtema: Truhanes y caballeros
-dificultad: alta
-peso_examen: 3
 tipo: Formalización y demostración
 fuente: Examen EF 2020-2021, pregunta 4
-en_examen_martes: si
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen EF 2020-2021, pregunta 4: El diploma tras una de cuatro puertas: formalizar y determinar la puerta

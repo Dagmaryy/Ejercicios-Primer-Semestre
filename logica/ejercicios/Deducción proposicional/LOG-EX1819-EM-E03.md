@@ -3,17 +3,8 @@ id: LOG-EX1819-EM-E03
 asignatura: Lógica
 tema: Deducción proposicional
 subtema: Casos del Inspector Craig
-dificultad: alta
-peso_examen: 3
 tipo: Formalización y demostración
 fuente: Examen EM 2018-2019, pregunta 3
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen EM 2018-2019, pregunta 3: El impostor entre los tres sacerdotes: puertas de Oro, Mármol y Madera

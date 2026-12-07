@@ -3,17 +3,8 @@ id: LOG-CP10-E02
 asignatura: Lógica
 tema: "Lógica de predicados: lenguaje e interpretación"
 subtema: Formalización en lenguaje de predicados
-dificultad: alta
-peso_examen: 3
-en_examen_martes: si
 tipo: Formalización
 fuente: CP10, ejercicio 2
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP10, ejercicio 2: Formalizar en los naturales: máximo común divisor

@@ -3,17 +3,8 @@ id: LOG-EXORD-E04
 asignatura: Lógica
 tema: Deducción en lógica de predicados
 subtema: Axiomas de Peano
-dificultad: alta
-peso_examen: 3
 tipo: Formalización y demostración
 fuente: Ordinario 2025-2026, pregunta 4
-en_examen_martes: si
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Ordinario 2025-2026, pregunta 4: Peano: neutro de la multiplicación y n ≠ sucesor del sucesor

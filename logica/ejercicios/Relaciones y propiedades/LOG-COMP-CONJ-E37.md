@@ -3,17 +3,8 @@ id: LOG-COMP-CONJ-E37
 asignatura: Lógica
 tema: Relaciones y propiedades
 subtema: Análisis de propiedades de una relación
-dificultad: alta
-peso_examen: 3
 tipo: Análisis de propiedades
 fuente: Compendio, ejercicio 37 (Conjuntos, relaciones y funciones)
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Compendio, ejercicio 37 (Conjuntos, relaciones y funciones): Relaciones Rs, Rc y Ri en los naturales: propiedades

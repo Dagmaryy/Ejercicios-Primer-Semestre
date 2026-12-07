@@ -3,17 +3,8 @@ id: LOG-EX2425-TC1-E01
 asignatura: Lógica
 tema: Relaciones de equivalencia y funciones
 subtema: "Clases de equivalencia: cálculo y conteo"
-dificultad: alta
-peso_examen: 3
 tipo: Demostración formal y refutación
 fuente: Examen TC1 2024-2025, pregunta 1
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen TC1 2024-2025, pregunta 1: Relación R_a por resto de la división en N

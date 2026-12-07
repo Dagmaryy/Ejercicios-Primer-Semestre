@@ -3,17 +3,8 @@ id: LOG-SMU-E88
 asignatura: Lógica
 tema: "Lógica proposicional: lenguaje e interpretación"
 subtema: Enunciados condicionales: caballeros y escuderos
-dificultad: baja
-peso_examen: 1
 tipo: Razonamiento proposicional
 fuente: Raymond Smullyan, ¿Cómo se llama este libro? (1978), cap. 8, problema 111
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Smullyan, cap. 8, problema 111: «Si yo soy caballero, entonces dos más dos es igual a cuatro»

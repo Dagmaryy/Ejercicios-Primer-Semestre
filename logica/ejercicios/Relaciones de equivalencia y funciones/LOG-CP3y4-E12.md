@@ -3,17 +3,8 @@ id: LOG-CP3y4-E12
 asignatura: Lógica
 tema: Relaciones de equivalencia y funciones
 subtema: "Clases de equivalencia: cálculo y conteo"
-dificultad: alta
-peso_examen: 2
 tipo: Demostración formal (conteo)
 fuente: CP3y4, ejercicio 12
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP3y4, ejercicio 12: Conteo de clases de tamaño 2: |S| = |2^A| − 2

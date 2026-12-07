@@ -3,17 +3,8 @@ id: LOG-EX0708-TC4-E01
 asignatura: Lógica
 tema: Lógica de predicados: lenguaje e interpretación
 subtema: Interpretación y modelos
-dificultad: media
-peso_examen: 2
 tipo: Interpretación
 fuente: Control Parcial 4 2007-2008, ejercicio 4.1
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Control Parcial 4 2007-2008, ejercicio 4.1: Interpretar una fórmula con D = {1, 2, 3}, f y r dadas

@@ -3,17 +3,8 @@ id: LOG-COMP-CIRC-E6
 asignatura: Lógica
 tema: Circuitos lógicos
 subtema: Formalizar un enunciado y diseñar el circuito
-dificultad: media
-peso_examen: 2
 tipo: Formalización y diseño
 fuente: Compendio, ejercicio 6 (Circuitos)
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Compendio, ejercicio 6 (Circuitos): Teleaudiencia de la Serie Nacional: fórmula y circuito con no más de 3 componentes

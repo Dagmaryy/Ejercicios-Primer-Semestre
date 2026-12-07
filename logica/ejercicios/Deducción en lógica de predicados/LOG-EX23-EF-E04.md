@@ -3,17 +3,8 @@ id: LOG-EX23-EF-E04
 asignatura: Lógica
 tema: Deducción en lógica de predicados
 subtema: Formalización, demostración e interpretación
-dificultad: alta
-peso_examen: 3
 tipo: Formalización, demostración e interpretación
 fuente: Examen EF 2023, pregunta 4
-en_examen_martes: si
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen EF 2023, pregunta 4: CC y CD: si Fiad y Fuilan se aman y se casan, ambos desaprueban

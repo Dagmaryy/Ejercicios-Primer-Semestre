@@ -3,17 +3,8 @@ id: LOG-SMU-E85
 asignatura: Lógica
 tema: "Lógica proposicional: lenguaje e interpretación"
 subtema: Diseñar enunciados: convencer al rey
-dificultad: alta
-peso_examen: 1
 tipo: Formalización
 fuente: Raymond Smullyan, ¿Cómo se llama este libro? (1978), cap. 7, problema 108
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Smullyan, cap. 7, problema 108: Un enunciado que prueba que eres normal sin revelar si es verdadero o falso

@@ -3,17 +3,8 @@ id: LOG-EX1718-EM-E05
 asignatura: Lógica
 tema: Deducción proposicional
 subtema: Deducción desde hechos dados
-dificultad: media
-peso_examen: 3
 tipo: Formalización y demostración
 fuente: Examen EM 2017-2018, pregunta 5
-en_examen_martes: si
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen EM 2017-2018, pregunta 5: Tres princesas: formalizar y determinar a cuántas ama el príncipe

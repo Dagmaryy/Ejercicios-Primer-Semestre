@@ -3,17 +3,8 @@ id: LOG-EX2021-EF-E03
 asignatura: Lógica
 tema: Deducción en lógica de predicados
 subtema: Formalizar y deducir en predicados
-dificultad: alta
-peso_examen: 3
 tipo: Formalización y demostración
 fuente: Examen EF 2020-2021, pregunta 3
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen EF 2020-2021, pregunta 3: Manada de lobos: existe uno y solo un lobo alfa

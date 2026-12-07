@@ -3,17 +3,8 @@ id: LOG-CP3y4-E03
 asignatura: Lógica
 tema: Relaciones de equivalencia y funciones
 subtema: "Equivalencias y particiones: demostraciones"
-dificultad: media
-peso_examen: 2
 tipo: Demostración formal / refutación
 fuente: CP3y4, ejercicio 3
-en_examen_martes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # CP3y4, ejercicio 3: Operaciones entre relaciones de equivalencia
