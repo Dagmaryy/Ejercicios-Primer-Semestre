@@ -3,17 +3,8 @@ id: ANA-COM-E67
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Composición de funciones continuas
-dificultad: media
-peso_examen: 1
 tipo: Pregunta de comprobación
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo V, pregunta de comprobación 4 (pág. 310)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Capítulo V: La composición de funciones continuas es continua

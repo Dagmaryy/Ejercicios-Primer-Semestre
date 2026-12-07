@@ -3,17 +3,8 @@ id: ANA-TOM1-E38
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Números irracionales y valores racionales
-dificultad: alta
-peso_examen: 1
 tipo: Búsqueda de valores racionales
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § I.2 «Ampliación del campo de los números racionales», ejercicio 4 (pág. 53)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § I.2 Ampliación del campo de los racionales: Valores racionales de x con √(x² + |x| + 1) racional

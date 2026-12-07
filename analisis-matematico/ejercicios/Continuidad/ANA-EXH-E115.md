@@ -3,17 +3,8 @@ id: ANA-EXH-E115
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Teoremas de Weierstrass y valores extremos
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Extraordinario de Análisis Matemático II, curso 2008-2009 (colección «Pruebas diana»)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Extraordinario 2008-2009, ejercicio 2: Teoremas de Weierstrass y extremos de $y = \arctan \frac{1 - x}{1 + x}$ en cuatro intervalos

@@ -3,17 +3,8 @@ id: ANA-CON-E07
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad con parámetros
-dificultad: media
-peso_examen: 1
 tipo: Análisis de continuidad
 fuente: Clase 7 de ejercicios, ejercicio 7
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 7, ejercicio 7: Valor de a para que f sea continua en R

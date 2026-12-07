@@ -3,17 +3,8 @@ id: ANA-REC-E28
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Derivabilidad por apriete entre dos funciones
-dificultad: alta
-peso_examen: 3
 tipo: Demostración
 fuente: Examen Final de Análisis Matemático I (Curso 2022, según el encabezado de la foto), ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Final, Curso 2022, ejercicio 3: Si f ≤ g ≤ h y f'(x₀) = h'(x₀), entonces g es derivable en x₀

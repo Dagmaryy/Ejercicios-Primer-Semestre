@@ -3,17 +3,8 @@ id: ANA-EXJ-E108
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Serie geométrica $\sum 2\left(\frac{1-x}{1+x}\right)^n$: convergencia absoluta, suma y divergencia
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Final de Análisis Matemático I, curso 2002-2003 (colección «de Jaime»), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Final 2002-2003, ej. 2: Valores de $x$ para los que converge la serie $\sum 2\left(\frac{1-x}{1+x}\right)^n$

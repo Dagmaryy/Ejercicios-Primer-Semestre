@@ -3,17 +3,8 @@ id: ANA-LIM-E22
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Límite fundamental (raíz n-ésima)
-dificultad: alta
-peso_examen: 1
 tipo: Demostración
 fuente: Clases prácticas Tema 1, clase práctica 6, ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase práctica 6, ejercicio 3: La raíz n-ésima de una suma de potencias tiende al máximo

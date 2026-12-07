@@ -3,17 +3,8 @@ id: ANA-TOM2-E64
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Series numéricas
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo III, Ejercicios y problemas complementarios, ejercicio 8 (pág. 185)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Complementarios Cap. III: Subsucesiones de series absolutamente convergentes

@@ -3,17 +3,8 @@ id: ANA-LIM-E48
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Comparación de funciones: equivalencia y notación o pequeña
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Clase 9 de ejercicios, ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 9, ejercicio 2: Equivalencia de dos funciones en el infinito

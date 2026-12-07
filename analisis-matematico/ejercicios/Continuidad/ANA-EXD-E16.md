@@ -3,17 +3,8 @@ id: ANA-EXD-E16
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Propiedades de las funciones continuas (verdadero o falso)
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Trabajo de Control de Análisis Matemático I, Tema II (curso 2009-2010), Batería B, ejercicio 3 (colección de exámenes históricos)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # TCC Tema II 2009-2010, Batería B, ejercicio 3: Verdadero o falso sobre extremos y continuidad

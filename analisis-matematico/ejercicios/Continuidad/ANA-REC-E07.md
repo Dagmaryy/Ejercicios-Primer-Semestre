@@ -3,17 +3,8 @@ id: ANA-REC-E07
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad de una función a trozos en un intervalo
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Final de Análisis Matemático I (Curso 2021, según el encabezado de la foto), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Final, Curso 2021, ejercicio 2: Continuidad, acotación y ceros de una función a trozos de cuatro ramas

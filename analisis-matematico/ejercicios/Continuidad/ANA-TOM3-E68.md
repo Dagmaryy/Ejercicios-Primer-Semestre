@@ -3,17 +3,8 @@ id: ANA-TOM3-E68
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Teorema de Weierstrass
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § V.8 «Teorema de Weierstrass», ejercicios para el trabajo independiente, ejercicio 2 (pág. 302)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § V.8: Todo polinomio alcanza el mínimo de $|P(x)|$

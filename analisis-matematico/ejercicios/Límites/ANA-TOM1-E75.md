@@ -3,17 +3,8 @@ id: ANA-TOM1-E75
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Propiedades de las sucesiones infinitesimales
-dificultad: media
-peso_examen: 1
 tipo: Investigación de infinitesimales
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § II.3 «Propiedades fundamentales de las sucesiones infinitesimales», ejercicio 1 (pág. 97)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § II.3 Propiedades de las infinitesimales: ¿Son infinitesimales? Tres sucesiones

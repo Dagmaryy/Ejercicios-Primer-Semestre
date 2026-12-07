@@ -3,17 +3,8 @@ id: ANA-TOM1-E30
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Lógica formal (complementarios)
-dificultad: alta
-peso_examen: 1
 tipo: Análisis lógico de proposiciones
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Preliminares, «Ejercicios y problemas complementarios», ejercicio 12 (pág. 36)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Preliminares, complementarios: ¿Cuántas proposiciones sobre n² + 1 pueden ser verdaderas a la vez?

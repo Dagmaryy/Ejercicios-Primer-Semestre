@@ -3,17 +3,8 @@ id: ANA-TOM3-E98
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Módulo de continuidad
-dificultad: media
-peso_examen: 1
 tipo: Cálculo
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo V «Continuidad», ejercicios y problemas complementarios, ejercicio 22 (pág. 317)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Cap. V, complementarios: Acotar $W_f(\delta) \leqslant C\delta^\alpha$

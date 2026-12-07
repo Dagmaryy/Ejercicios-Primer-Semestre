@@ -3,17 +3,8 @@ id: ANA-TOM3-E12
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Límites al infinito
-dificultad: media
-peso_examen: 1
 tipo: Cálculo
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § IV.4 «Límites laterales y al infinito», ejercicios para el trabajo independiente, ejercicio 2 (pág. 227)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § IV.4: Ocho límites al infinito

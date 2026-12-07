@@ -3,17 +3,8 @@ id: ANA-TOM1-E01
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Teoría de conjuntos: representación intensiva y extensiva
-dificultad: baja
-peso_examen: 1
 tipo: Representación de conjuntos
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § P.1 «Nociones y notaciones de la teoría de conjuntos», ejercicio 1 (pág. 16)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § P.1 Conjuntos: Representar conjuntos en forma intensiva y extensiva

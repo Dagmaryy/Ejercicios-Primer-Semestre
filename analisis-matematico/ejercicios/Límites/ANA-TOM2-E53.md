@@ -3,17 +3,8 @@ id: ANA-TOM2-E53
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Series numéricas
-dificultad: alta
-peso_examen: 1
 tipo: Demostración (criterios del cociente y de la raíz)
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo III, epígrafe §III.3 «Series de términos positivos», ejercicio 3 (pág. 172)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, §III.3: Si existe $\lim \frac{a_{n+1}}{a_n} = q$, entonces existe $\lim \sqrt[n]{a_n} = q$

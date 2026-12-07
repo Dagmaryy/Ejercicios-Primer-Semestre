@@ -3,17 +3,8 @@ id: ANA-EXD-E44
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad de funciones pegadas
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Final de Análisis Matemático I (curso 2013-2014), ejercicio 2 (colección de exámenes históricos)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Final 2013-2014, ejercicio 2: Continuidad de una función formada pegando $g$ y $h$

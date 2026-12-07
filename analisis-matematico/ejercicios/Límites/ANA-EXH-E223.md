@@ -3,17 +3,8 @@ id: ANA-EXH-E223
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Verdadero o falso: funciones, equivalencias, puntos de acumulación y series
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Primer Trabajo de Control (1er Parcial) de Análisis Matemático II, curso 2012-2013 (colección «Pruebas diana»)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen 1er Parcial 2012-2013, ejercicio 2: Batería verdadero/falso sobre inyectividad, equivalencia de funciones, puntos de acumulación y una serie

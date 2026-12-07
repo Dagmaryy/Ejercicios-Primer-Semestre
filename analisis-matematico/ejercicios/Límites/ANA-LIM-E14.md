@@ -3,17 +3,8 @@ id: ANA-LIM-E14
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Límite fundamental algebraico (número e)
-dificultad: media
-peso_examen: 1
 tipo: Cálculo de límite
 fuente: Clases prácticas Tema 1, clase práctica 4, ejercicio 5
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase práctica 4, ejercicio 5: Límites que conducen al número e

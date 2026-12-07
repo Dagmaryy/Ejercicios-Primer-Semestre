@@ -3,17 +3,8 @@ id: ANA-TOM1-E16
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Lógica formal: teoremas recíproco, contrario y contrarrecíproco
-dificultad: media
-peso_examen: 1
 tipo: Análisis lógico de un teorema
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § P.3 «Exposición informal de elementos de lógica formal», ejercicio 1 (pág. 33)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § P.3 Lógica formal: Teorema sobre números de la forma 2^m + 1

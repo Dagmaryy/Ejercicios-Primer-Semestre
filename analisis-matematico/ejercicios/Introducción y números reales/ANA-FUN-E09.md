@@ -3,17 +3,8 @@ id: ANA-FUN-E09
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Los números racionales
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Curso FUNCIONES (MSc. Valentina Badía Albanés, MATCOM, Universidad de La Habana), Tema I «Conjuntos numéricos», epígrafe I.2 «Los números racionales», ejercicios de la clase, ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Curso FUNCIONES, ep. I.2 (clase), ejercicio 1: Demuestre que si a>b y c>d entonces a+c>b+d

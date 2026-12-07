@@ -3,17 +3,8 @@ id: ANA-EXH-E215
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Verdadero o falso: continuidad y sucesiones
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Segundo Examen Parcial de Análisis Matemático II, curso 2010-2011 (colección «Pruebas diana»)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Segundo Parcial 2010-2011, ejercicio único: Batería verdadero/falso sobre continuidad, sucesiones y continuidad uniforme

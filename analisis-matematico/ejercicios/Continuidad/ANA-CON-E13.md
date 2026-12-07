@@ -3,17 +3,8 @@ id: ANA-CON-E13
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad de funciones definidas a trozos (pegado de funciones)
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Clase 7 de ejercicios, estudio independiente, ejercicio 6
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 7, estudio independiente, ejercicio 6: Pegado de funciones continuas

@@ -3,17 +3,8 @@ id: ANA-CON-E22
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Propiedades locales de las funciones continuas
-dificultad: baja
-peso_examen: 1
 tipo: Demostración
 fuente: Clase 8 de ejercicios, estudio independiente, ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 8, estudio independiente, ejercicio 2: Una vecindad donde −x² + 5 > 9/10

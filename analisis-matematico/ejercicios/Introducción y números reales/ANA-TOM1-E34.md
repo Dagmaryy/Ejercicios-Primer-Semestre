@@ -3,17 +3,8 @@ id: ANA-TOM1-E34
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Ecuaciones con valor absoluto
-dificultad: media
-peso_examen: 1
 tipo: Resolución de ecuaciones
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § I.1 «Propiedades de los números racionales», ejercicio 3 (pág. 46)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § I.1 Propiedades de los números racionales: ¿Para qué valores de x son ciertas estas ecuaciones?

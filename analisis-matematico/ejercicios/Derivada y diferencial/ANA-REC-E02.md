@@ -3,17 +3,8 @@ id: ANA-REC-E02
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Unicidad de la recta tangente
-dificultad: alta
-peso_examen: 3
 tipo: Demostración
 fuente: Examen Extraordinario de Análisis Matemático I (Curso 2023, según el encabezado de la foto), ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Extraordinario, Curso 2023, ejercicio 3: La recta tangente es la única función lineal con límite del cociente 0

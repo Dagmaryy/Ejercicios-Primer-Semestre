@@ -3,17 +3,8 @@ id: ANA-COM-E09
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Métodos de prueba
-dificultad: media
-peso_examen: 1
 tipo: Pregunta de comprobación
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Preliminares, pregunta de comprobación 9 (pág. 34)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Preliminares: Describa tres métodos de prueba y ejemplifique

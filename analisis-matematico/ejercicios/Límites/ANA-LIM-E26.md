@@ -3,17 +3,8 @@ id: ANA-LIM-E26
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Inexistencia de límites de funciones
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Clase 5 de ejercicios, ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 5, ejercicio 2: Demostrar que un límite no existe

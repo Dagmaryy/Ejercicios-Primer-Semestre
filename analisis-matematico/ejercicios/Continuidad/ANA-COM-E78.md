@@ -3,17 +3,8 @@ id: ANA-COM-E78
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad uniforme
-dificultad: media
-peso_examen: 1
 tipo: Pregunta de comprobación
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo V, pregunta de comprobación 15 (pág. 311)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Capítulo V: Defina continuidad uniforme; teorema de Cantor

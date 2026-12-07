@@ -3,17 +3,8 @@ id: ANA-EXH-E208
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Teorema de Lagrange: desigualdades
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Extraordinario II (Mundial) de Análisis Matemático II, curso 2009-2010 (colección «Pruebas diana»)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Extraordinario II 2009-2010, ejercicio 2: |sen x − sen y| ≤ |x−y| y funciones con |f(x)−f(y)| ≤ |x−y|ⁿ constantes

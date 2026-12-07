@@ -3,17 +3,8 @@ id: ANA-LIM-E25
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Límites de funciones: propiedades aritméticas y cambio de variable
-dificultad: media
-peso_examen: 1
 tipo: Cálculo de límite
 fuente: Clase 5 de ejercicios, ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 5, ejercicio 1: Cálculo de límites con propiedades aritméticas y cambio de variable

@@ -3,17 +3,8 @@ id: ANA-EXD-E29
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad con parámetros
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: TCC 2 de Análisis Matemático I (curso 2012-2013), Batería B, ejercicio 1 (colección de exámenes históricos)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # TCC 2 2012-2013, Batería B, ejercicio 1: Continuidad en $1$ y discontinuidad esencial de segunda especie

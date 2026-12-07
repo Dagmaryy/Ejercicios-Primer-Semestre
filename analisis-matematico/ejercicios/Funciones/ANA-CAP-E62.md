@@ -3,17 +3,8 @@ id: ANA-CAP-E62
 asignatura: Análisis Matemático
 tema: Funciones
 subtema: Definición y operaciones con funciones
-dificultad: baja
-peso_examen: 1
 tipo: Cálculo
 fuente: Colección de ejercicios del Capítulo 2 «Funciones y sus límites. Continuidad de funciones de una variable» (1ro de abril de 2022), epígrafe 2.1 «Definición de función. Operaciones con funciones», ejercicio 15
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Capítulo 2, ep. 2.1, ejercicio 15: Determinar el mayor intervalo en el cual la función $f(x) = x + |2 - x|$

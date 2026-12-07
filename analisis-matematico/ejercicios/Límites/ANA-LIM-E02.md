@@ -3,17 +3,8 @@ id: ANA-LIM-E02
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Acotación de sucesiones
-dificultad: media
-peso_examen: 1
 tipo: Análisis de sucesiones
 fuente: Clases prácticas Tema 1, clase práctica 2, ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase práctica 2, ejercicio 2: Acotación, ínfimo y supremo de dos sucesiones

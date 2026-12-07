@@ -3,17 +3,8 @@ id: ANA-EXA-E05
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Estudio completo de una función
-dificultad: alta
-peso_examen: 3
 tipo: Estudio de función
 fuente: Examen Extraordinario de Análisis Matemático I (curso 2024-2025), ejercicio 5
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Extraordinario 2024-2025, ejercicio 5: Estudio completo de $y = (x-1)\sqrt{\frac{x-2}{x}}$

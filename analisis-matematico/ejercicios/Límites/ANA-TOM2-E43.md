@@ -3,17 +3,8 @@ id: ANA-TOM2-E43
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Series numéricas
-dificultad: baja
-peso_examen: 1
 tipo: Término general de una serie
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo III, epígrafe §III.1 «Concepto serie numérica. Ejemplos», ejercicio 1 (pág. 150)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, §III.1: Escriba el término general de las series

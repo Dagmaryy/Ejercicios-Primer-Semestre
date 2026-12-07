@@ -3,17 +3,8 @@ id: ANA-TOM2-E33
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesiones monótonas
-dificultad: media
-peso_examen: 1
 tipo: Convergencia y cálculo de límites
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo II, Ejercicios y problemas complementarios, ejercicio 7 (pág. 139)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Complementarios Cap. II: Pruebe que convergen y halle sus límites

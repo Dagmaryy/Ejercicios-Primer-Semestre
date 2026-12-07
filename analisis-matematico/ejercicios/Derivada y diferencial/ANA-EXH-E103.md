@@ -3,17 +3,8 @@ id: ANA-EXH-E103
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Teorema de Cauchy del valor medio
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Final de Análisis Matemático II, curso 2004-2005 (colección «Pruebas diana»)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Final 2004-2005, ejercicio 4: Existe $c$ con $rac{1}{a-b}(a f(b) - b f(a)) = f(c) - c f'(c)$ (pregunta optativa)

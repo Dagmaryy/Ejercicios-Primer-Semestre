@@ -3,17 +3,8 @@ id: ANA-TOM3-E47
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Construcción de funciones discontinuas
-dificultad: media
-peso_examen: 1
 tipo: Análisis
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § V.2 «Propiedades elementales de las funciones continuas y continuidad de las funciones elementales», ejercicios para el trabajo independiente, ejercicio 5 (pág. 261)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § V.2: Discontinua en todo $\mathbb{R}$ con cuadrado continuo

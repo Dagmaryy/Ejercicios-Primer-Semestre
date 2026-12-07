@@ -3,17 +3,8 @@ id: ANA-TOM3-E86
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Descomposición de continuas
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo V «Continuidad», ejercicios y problemas complementarios, ejercicio 10 (pág. 315)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Cap. V, complementarios: Toda continua es $f = g - h$ con $g, h$ positivas

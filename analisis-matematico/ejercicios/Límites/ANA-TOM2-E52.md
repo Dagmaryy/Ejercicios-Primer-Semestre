@@ -3,17 +3,8 @@ id: ANA-TOM2-E52
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Series numéricas
-dificultad: alta
-peso_examen: 1
 tipo: Demostración
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo III, epígrafe §III.3 «Series de términos positivos», ejercicio 2 (pág. 171)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, §III.3: Si $\sum a_n$ converge y $\{a_n\}$ es decreciente, entonces $\lim n a_n = 0$

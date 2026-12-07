@@ -3,17 +3,8 @@ id: ANA-EXJ-E309
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Teorema de Rolle y valores extremos
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen extraordinario de Análisis Matemático I, curso 2009-2010 (colección «de Jaime»), ejercicio 4
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Extraordinario (2009-2010), ej. 4: Existencia de puntos con derivada de signos opuestos

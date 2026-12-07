@@ -3,17 +3,8 @@ id: ANA-FUN-E45
 asignatura: Análisis Matemático
 tema: Funciones
 subtema: Funciones irracionales. Función módulo, parte entera, signo
-dificultad: baja
-peso_examen: 1
 tipo: Representación gráfica
 fuente: Curso FUNCIONES (MSc. Valentina Badía Albanés, MATCOM, Universidad de La Habana), Tema II «Funciones», epígrafe II.5 «Funciones irracionales. Función módulo, parte entera, signo», ejercicios de estudio independiente, ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Curso FUNCIONES, ep. II.5 (estudio independiente), ejercicio 2: Represente gráficamente la función f ( x ) = x 3

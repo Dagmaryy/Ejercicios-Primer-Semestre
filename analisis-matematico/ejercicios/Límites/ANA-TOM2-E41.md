@@ -3,17 +3,8 @@ id: ANA-TOM2-E41
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Variación acotada
-dificultad: alta
-peso_examen: 1
 tipo: Demostración
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo II, Ejercicios y problemas complementarios, ejercicio 15 (pág. 140)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Complementarios Cap. II: Sucesiones de variación acotada

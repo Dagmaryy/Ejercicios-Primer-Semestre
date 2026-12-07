@@ -3,17 +3,8 @@ id: ANA-COM-E57
 asignatura: Análisis Matemático
 tema: Funciones
 subtema: Funciones trigonométricas
-dificultad: media
-peso_examen: 1
 tipo: Pregunta de comprobación
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo IV, pregunta de comprobación 4 (pág. 237)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Capítulo IV: Propiedades esenciales de las funciones trigonométricas

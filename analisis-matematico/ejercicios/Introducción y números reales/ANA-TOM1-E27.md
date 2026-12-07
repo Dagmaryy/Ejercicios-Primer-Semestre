@@ -3,17 +3,8 @@ id: ANA-TOM1-E27
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Inducción matemática (complementarios)
-dificultad: media
-peso_examen: 1
 tipo: Hallar una fórmula y demostrarla por inducción
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Preliminares, «Ejercicios y problemas complementarios», ejercicio 9 (pág. 35)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Preliminares, complementarios: Fórmula para un producto de factores (1 − 4/(2n−1)²)

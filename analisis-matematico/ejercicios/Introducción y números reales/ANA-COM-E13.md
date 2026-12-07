@@ -3,17 +3,8 @@ id: ANA-COM-E13
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Módulo y desigualdad triangular
-dificultad: media
-peso_examen: 1
 tipo: Pregunta de comprobación
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo I, pregunta de comprobación 3 (pág. 74)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Capítulo I: Defina módulo y demuestre la desigualdad triangular

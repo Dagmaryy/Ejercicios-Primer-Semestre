@@ -3,17 +3,8 @@ id: ANA-EXD-E21
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Propiedades de las funciones continuas (verdadero o falso)
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: TCC 2 de Análisis Matemático I (curso 2010-2011), Batería A, ejercicio 2 (colección de exámenes históricos)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # TCC 2 2010-2011, Batería A, ejercicio 2: Verdadero o falso: inyectividad y funciones equivalentes

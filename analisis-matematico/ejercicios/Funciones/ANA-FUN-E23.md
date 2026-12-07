@@ -3,17 +3,8 @@ id: ANA-FUN-E23
 asignatura: Análisis Matemático
 tema: Funciones
 subtema: Definición de función
-dificultad: baja
-peso_examen: 1
 tipo: Representación gráfica
 fuente: Curso FUNCIONES (MSc. Valentina Badía Albanés, MATCOM, Universidad de La Habana), Tema II «Funciones», epígrafe II.1 «Definición de función», ejercicios de estudio independiente, ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Curso FUNCIONES, ep. II.1 (estudio independiente), ejercicio 2: Determina si las gráficas siguientes representan o no una

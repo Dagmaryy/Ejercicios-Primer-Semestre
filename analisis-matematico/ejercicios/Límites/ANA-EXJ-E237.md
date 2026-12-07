@@ -3,17 +3,8 @@ id: ANA-EXJ-E237
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Cálculo de límites de sucesiones
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen de Control en Clases, Tema II (2do turno) de Análisis Matemático I, curso 2005-2006 (carpeta Otros) (colección «de Jaime»), ejercicio 1 (2do turno)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # TCC Tema II, 2do turno, ejercicio 1: Dos límites de sucesiones

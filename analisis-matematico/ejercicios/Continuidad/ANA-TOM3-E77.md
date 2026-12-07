@@ -3,17 +3,8 @@ id: ANA-TOM3-E77
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Clasificación de discontinuidades
-dificultad: alta
-peso_examen: 1
 tipo: Análisis
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo V «Continuidad», ejercicios y problemas complementarios, ejercicio 1 (pág. 311)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Cap. V, complementarios: Continuidad en $\mathbb{R}$ de once funciones

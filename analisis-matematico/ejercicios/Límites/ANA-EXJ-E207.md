@@ -3,17 +3,8 @@ id: ANA-EXJ-E207
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesión recurrente con raíz cúbica
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Extraordinario de agosto de Análisis Matemático I, curso 2006-2007 (colección «de Jaime»), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Extraordinario de agosto 2006-2007, ejercicio 1: Sucesión $x_{n+1} = \sqrt[3]{5x_n}$

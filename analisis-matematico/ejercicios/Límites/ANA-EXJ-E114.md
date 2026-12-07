@@ -3,17 +3,8 @@ id: ANA-EXJ-E114
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesión recurrente $x_n = \frac{x_{n-1}}{a + x_{n-1}}$: convergencia y límite
-dificultad: alta
-peso_examen: 2
 tipo: Ejercicio de examen
 fuente: Examen Intrasemestral (1er TCC) de Análisis Matemático I, curso 2003-2004 (colección «de Jaime»), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # 1er TCC 2003-2004, ej. 1: Convergencia de la sucesión recurrente $x_n = \dfrac{x_{n-1}}{a + x_{n-1}}$

@@ -3,17 +3,8 @@ id: ANA-CAP-E113
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad de funciones
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Colección de ejercicios del Capítulo 2 «Funciones y sus límites. Continuidad de funciones de una variable» (1ro de abril de 2022), epígrafe 2.3 «Continuidad de funciones de variable real», ejercicio 42
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Capítulo 2, ep. 2.3, ejercicio 42: Sea $g: (-3, +\infty) \to \mathbb{R}$ continua tal que $\lim_{x \to -3^+} g(x) = \lim_{x \to +\infty} g(x) = -\infty$

@@ -3,17 +3,8 @@ id: ANA-TOM3-E75
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad uniforme
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § V.9 «Concepto continuidad uniforme», ejercicios para el trabajo independiente, ejercicio 6 (pág. 310)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § V.9: La condición de Lipschitz implica continuidad uniforme

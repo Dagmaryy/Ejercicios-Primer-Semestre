@@ -3,17 +3,8 @@ id: ANA-FUN-E27
 asignatura: Análisis Matemático
 tema: Funciones
 subtema: Operaciones con funciones. Funciones monótonas
-dificultad: media
-peso_examen: 1
 tipo: Ejercicio teórico-práctico
 fuente: Curso FUNCIONES (MSc. Valentina Badía Albanés, MATCOM, Universidad de La Habana), Tema II «Funciones», epígrafe II.2 «Operaciones con funciones. Funciones monótonas», ejercicios de la clase, ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Curso FUNCIONES, ep. II.2 (clase), ejercicio 3: Diga si las siguientes funciones son pares o impares

@@ -3,17 +3,8 @@ id: ANA-TOM2-E67
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Series numéricas
-dificultad: media
-peso_examen: 1
 tipo: Criterios de convergencia
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo III, Ejercicios y problemas complementarios, ejercicio 11 (pág. 185)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Complementarios Cap. III: Analice las series utilizando los criterios del ejercicio 10

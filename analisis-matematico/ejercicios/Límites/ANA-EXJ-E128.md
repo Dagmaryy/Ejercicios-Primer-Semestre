@@ -3,17 +3,8 @@ id: ANA-EXJ-E128
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Verdadero o falso: una sucesión con $(-1)^n$, el límite de $n!/n^n$, una serie con $\operatorname{sen} n$ y el cociente $a_{n+1}/a_n$ en series alternadas
-dificultad: alta
-peso_examen: 2
 tipo: Ejercicio de examen
 fuente: Examen Intrasemestral de Análisis Matemático I, curso 2004-2005 (colección «de Jaime»), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Intrasemestral 2004-2005, ej. 1: Verdadero o falso (sucesiones y series)

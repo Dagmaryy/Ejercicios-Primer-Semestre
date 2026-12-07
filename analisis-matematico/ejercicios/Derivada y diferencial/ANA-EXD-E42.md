@@ -3,17 +3,8 @@ id: ANA-EXD-E42
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Trazado del gráfico de una función
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Final de Análisis Matemático (curso 2010-2011), ejercicio 2 (colección de exámenes históricos)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Final 2010-2011, ejercicio 2: Trazar el gráfico de $y = \frac{e^x}{x + 1}$

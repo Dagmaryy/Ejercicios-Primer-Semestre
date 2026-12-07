@@ -3,17 +3,8 @@ id: ANA-TOM2-E12
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesiones monótonas
-dificultad: alta
-peso_examen: 1
 tipo: Sucesión recurrente
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo II, epígrafe §II.6 «Sucesiones monótonas. El número e», ejercicio 5 (pág. 124)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, §II.6: La sucesión recurrente $x_{n+1} = x_n (2 - x_n)$

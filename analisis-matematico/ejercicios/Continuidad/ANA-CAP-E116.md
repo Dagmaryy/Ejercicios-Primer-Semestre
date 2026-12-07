@@ -3,17 +3,8 @@ id: ANA-CAP-E116
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad de funciones
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Colección de ejercicios del Capítulo 2 «Funciones y sus límites. Continuidad de funciones de una variable» (1ro de abril de 2022), epígrafe 2.3 «Continuidad de funciones de variable real», ejercicio 45
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Capítulo 2, ep. 2.3, ejercicio 45: Si $p(x) = a_n x^n + a_{n-1} x^{n-1} + \cdots + a_2 x^2 + a_1 x$ y $m \in \mathbb{N}$, demuestra que $\sqrt[m]{1 + p(x)} - 1 \sim \frac{a_1}{m} x$

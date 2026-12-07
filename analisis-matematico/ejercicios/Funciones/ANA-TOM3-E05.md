@@ -3,17 +3,8 @@ id: ANA-TOM3-E05
 asignatura: Análisis Matemático
 tema: Funciones
 subtema: Funciones racionales
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § IV.2 «Funciones elementales y su clasificación», ejercicios para el trabajo independiente, ejercicio 5 (pág. 213)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § IV.2: Funciones racionales $f(x) = \frac{ax + b}{cx + d}$ con condiciones

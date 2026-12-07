@@ -3,17 +3,8 @@ id: ANA-DER-E97
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Reglas de cálculo de derivadas
-dificultad: media
-peso_examen: 1
 tipo: Cálculo
 fuente: Clase 12 de ejercicios resueltos, ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 12 (respuestas), ejercicio 2: Calcula la derivada de ocho funciones compuestas

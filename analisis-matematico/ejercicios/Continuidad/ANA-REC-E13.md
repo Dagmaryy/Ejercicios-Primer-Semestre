@@ -3,17 +3,8 @@ id: ANA-REC-E13
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad y derivada lateral de una función a trozos
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Final de Análisis Matemático I (curso 2024-2025), ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Final 2024-2025, ejercicio 3: Continuidad en (−∞, 1+π] y f'₋(0) de una función a trozos

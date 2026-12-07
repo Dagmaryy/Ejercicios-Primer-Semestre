@@ -3,17 +3,8 @@ id: ANA-EXJ-E121
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Teorema de Lagrange y ceros de $f'$ para $f(x) = x \operatorname{sen}(\pi/x)$
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Extraordinario de Análisis Matemático, curso 2003-2004 (colección «de Jaime»), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Extraordinario 2003-2004, ej. 2: Teorema de Lagrange y los infinitos ceros de $f'$ en $(0,1)$

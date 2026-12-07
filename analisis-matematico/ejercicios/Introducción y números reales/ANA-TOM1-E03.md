@@ -3,17 +3,8 @@ id: ANA-TOM1-E03
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Teoría de conjuntos: leyes de las operaciones
-dificultad: media
-peso_examen: 1
 tipo: Demostración de identidades conjuntuales
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § P.1 «Nociones y notaciones de la teoría de conjuntos», ejercicio 3 (pág. 16)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § P.1 Conjuntos: Demostrar las leyes fundamentales de las operaciones conjuntuales

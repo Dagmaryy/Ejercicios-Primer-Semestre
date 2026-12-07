@@ -3,17 +3,8 @@ id: ANA-EXJ-E024
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Batería Verdadero/Falso mixta (series, límites y derivada)
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Final de Análisis Matemático I, curso 2000-2001 (colección «de Jaime»), ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Final 2000-2001, ej. 3: Verdadero o falso (batería mixta)

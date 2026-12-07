@@ -3,17 +3,8 @@ id: ANA-TOM1-E07
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Inducción matemática: fórmulas para sumas
-dificultad: media
-peso_examen: 1
 tipo: Hallar una fórmula y demostrarla
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § P.2 «El método deductivo de la inducción matemática», ejercicio 2 (pág. 24)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § P.2 Inducción matemática: Encontrar fórmulas cerradas para cinco sumas

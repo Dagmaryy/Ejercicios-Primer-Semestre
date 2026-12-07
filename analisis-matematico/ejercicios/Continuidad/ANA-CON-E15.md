@@ -3,17 +3,8 @@ id: ANA-CON-E15
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Comportamiento local y límites laterales a partir de gráficos
-dificultad: media
-peso_examen: 1
 tipo: Análisis gráfico
 fuente: Clase 7 de ejercicios, ejercicio complementario EC 8
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 7, ejercicio complementario EC 8: Comportamiento cerca de 0 a partir de gráficos (EC 8)

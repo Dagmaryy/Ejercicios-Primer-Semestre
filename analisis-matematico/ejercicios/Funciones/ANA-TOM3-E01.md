@@ -3,17 +3,8 @@ id: ANA-TOM3-E01
 asignatura: Análisis Matemático
 tema: Funciones
 subtema: Valor de una función
-dificultad: baja
-peso_examen: 1
 tipo: Cálculo
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § IV.2 «Funciones elementales y su clasificación», ejercicios para el trabajo independiente, ejercicio 1 (pág. 212)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § IV.2: Valores de la función $f(t) = t a^t$

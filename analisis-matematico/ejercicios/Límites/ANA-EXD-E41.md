@@ -3,17 +3,8 @@ id: ANA-EXD-E41
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Verdadero o falso: sucesiones y límites
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Final de Análisis Matemático (curso 2010-2011), ejercicio 1 (incisos a, b y c) (colección de exámenes históricos)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Final 2010-2011, ejercicio 1 (a, b, c): Verdadero o falso

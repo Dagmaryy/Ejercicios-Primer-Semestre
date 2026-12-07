@@ -3,17 +3,8 @@ id: ANA-DER-E88
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Trazado del gráfico de una función
-dificultad: media
-peso_examen: 1
 tipo: Proyecto computacional
 fuente: Colección de ejercicios del Capítulo 3 «Derivada y diferencial» (18 de marzo de 2022), epígrafe 3.4 «Trazado del gráfico de una función», proyecto computacional 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Capítulo 3, ep. 3.4, proyecto computacional 1: Trabajo a realizar por equipo de hasta 4 estudiantes

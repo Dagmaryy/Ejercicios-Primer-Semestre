@@ -3,17 +3,8 @@ id: ANA-EXJ-E101
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Verdadero o falso: sucesiones divergentes, monotonía, acotación e infinitesimales (Batería B)
-dificultad: media
-peso_examen: 2
 tipo: Ejercicio de examen
 fuente: Examen Parcial (1er TCC, Batería B) de Análisis Matemático I, curso 2002-2003 (colección «de Jaime»), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # 1er TCC 2002-2003, Batería B: Verdadero o falso (producto de divergentes, monotonía, acotación, infinitesimales y puntos de acumulación)

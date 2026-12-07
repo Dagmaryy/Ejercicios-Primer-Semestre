@@ -3,17 +3,8 @@ id: ANA-TOM2-E39
 asignatura: Análisis Matemático
 tema: Límites
 subtema: El número e
-dificultad: alta
-peso_examen: 1
 tipo: Demostración
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo II, Ejercicios y problemas complementarios, ejercicio 13 (pág. 140)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Complementarios Cap. II: $\lim \left( 1 + 1 + \frac{1}{2!} + \dots + \frac{1}{n!} \right) = e$

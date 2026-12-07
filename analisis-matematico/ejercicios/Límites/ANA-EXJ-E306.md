@@ -3,17 +3,8 @@ id: ANA-EXJ-E306
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Series numéricas
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen extraordinario de Análisis Matemático I, curso 2009-2010 (colección «de Jaime»), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Extraordinario (2009-2010), ej. 1: Suma de una serie, carácter de otra serie y coeficiente binomial

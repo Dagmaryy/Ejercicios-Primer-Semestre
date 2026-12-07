@@ -3,17 +3,8 @@ id: ANA-TOM2-E01
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Cálculo de límites de sucesiones
-dificultad: media
-peso_examen: 1
 tipo: Cálculo de límites
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo II, epígrafe §II.5, ejercicio 1 (pág. 115)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, §II.5: Calcule los límites siguientes (11 incisos)

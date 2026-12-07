@@ -3,17 +3,8 @@ id: ANA-CAP-E117
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad de funciones
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Colección de ejercicios del Capítulo 2 «Funciones y sus límites. Continuidad de funciones de una variable» (1ro de abril de 2022), epígrafe 2.3 «Continuidad de funciones de variable real», ejercicio 46
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Capítulo 2, ep. 2.3, ejercicio 46: Sea $f$ una función continua en $x = 0$, tal que $f(x + y) = f(x) + f(y)$. Demuestra que $f(x) = cx$

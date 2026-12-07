@@ -3,17 +3,8 @@ id: ANA-TOM1-E29
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Inducción matemática (complementarios)
-dificultad: alta
-peso_examen: 1
 tipo: Demostración por inducción
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Preliminares, «Ejercicios y problemas complementarios», ejercicio 11 (pág. 36)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Preliminares, complementarios: Pequeño teorema de Fermat

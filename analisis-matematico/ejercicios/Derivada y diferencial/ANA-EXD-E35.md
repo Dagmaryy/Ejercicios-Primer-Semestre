@@ -3,17 +3,8 @@ id: ANA-EXD-E35
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Continuidad y derivabilidad de funciones a trozos
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: TCC 3 de Análisis Matemático I (curso 2011-2012), Batería A, ejercicio 1 (colección de exámenes históricos)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # TCC 3 2011-2012, Batería A, ejercicio 1: Continuidad, derivabilidad, tangente y extremos de una función a trozos

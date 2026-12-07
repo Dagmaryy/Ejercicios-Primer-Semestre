@@ -3,17 +3,8 @@ id: ANA-TOM3-E18
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Criterio de Bolzano-Cauchy
-dificultad: media
-peso_examen: 1
 tipo: Análisis
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § IV.6 «Criterio de convergencia de Bolzano-Cauchy para funciones reales», ejercicios para el trabajo independiente, ejercicio 1 (pág. 236)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § IV.6: ¿Satisface la función la condición (B–C) en el punto indicado?

@@ -3,17 +3,8 @@ id: ANA-EXJ-E314
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesiones definidas por diferencias
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen mundial (Extraordinario II) de Análisis Matemático I, curso 2009-2010 (colección «de Jaime»), ejercicio III
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Mundial (2009-2010), ej. III: Polinomio a partir de sus diferencias

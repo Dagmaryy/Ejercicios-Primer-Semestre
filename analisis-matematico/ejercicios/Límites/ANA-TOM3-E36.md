@@ -3,17 +3,8 @@ id: ANA-TOM3-E36
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Funciones infinitamente grandes
-dificultad: alta
-peso_examen: 1
 tipo: Demostración
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo IV «Funciones y sus límites», ejercicios y problemas complementarios, ejercicio 17 (pág. 241)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Cap. IV, complementarios: Funciones infinitamente grandes en un punto

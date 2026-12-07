@@ -3,17 +3,8 @@ id: ANA-EXJ-E021
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Estudio y construcción de gráficas
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Extraordinario de Análisis Matemático I, curso 2000-2001 (colección «de Jaime»), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Extraordinario 2000-2001, ej. 1: Gráfico de $y = x / \sqrt[3]{x^2 - 1}$

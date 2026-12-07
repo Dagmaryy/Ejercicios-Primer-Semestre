@@ -3,17 +3,8 @@ id: ANA-REC-E04
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad y derivabilidad en un punto de una función a trozos con parámetros
-dificultad: media
-peso_examen: 2
 tipo: Ejercicio de examen
 fuente: TC 2 de Análisis Matemático I (curso 2024-2025), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # TC 2, 2024-2025, ejercicio 1: Continuidad y derivabilidad en 0 de una función a trozos con parámetros

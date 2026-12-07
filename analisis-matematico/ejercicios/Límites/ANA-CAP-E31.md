@@ -3,17 +3,8 @@ id: ANA-CAP-E31
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesiones numéricas
-dificultad: baja
-peso_examen: 1
 tipo: Cálculo de límites
 fuente: Colección de ejercicios del Capítulo 1 «Introducción al Análisis Matemático» (1ro de abril de 2022), epígrafe 1.2 «Sucesiones numéricas», ejercicio 24
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Capítulo 1, ep. 1.2, ejercicio 24: Sea $x_n$ tal que $0 < x_n < 1$, $\forall n \in \mathbb{N}$ y

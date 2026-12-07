@@ -3,17 +3,8 @@ id: ANA-TOM1-E48
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Conjuntos acotados: supremo e ínfimo
-dificultad: media
-peso_examen: 1
 tipo: Cálculo de supremo e ínfimo
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § I.5 «Conjuntos acotados de números reales», ejercicio 1 (pág. 69)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § I.5 Conjuntos acotados: Supremo e ínfimo de cinco conjuntos

@@ -3,17 +3,8 @@ id: ANA-TOM3-E90
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Punto fijo
-dificultad: baja
-peso_examen: 1
 tipo: Demostración
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo V «Continuidad», ejercicios y problemas complementarios, ejercicio 14 (pág. 315)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Cap. V, complementarios: Punto fijo si $f(a) \leqslant a$ y $f(b) \geqslant b$

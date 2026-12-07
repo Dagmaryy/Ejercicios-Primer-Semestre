@@ -3,17 +3,8 @@ id: ANA-CON-E28
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Propiedades locales y acotación
-dificultad: media
-peso_examen: 1
 tipo: Análisis de función
 fuente: Clase 9 de ejercicios, ejercicio 5
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 9, ejercicio 5: Vecindad, límite en el infinito y acotación

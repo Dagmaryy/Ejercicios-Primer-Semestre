@@ -3,17 +3,8 @@ id: ANA-CON-E19
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad en R y clasificación de discontinuidades
-dificultad: alta
-peso_examen: 1
 tipo: Análisis de continuidad
 fuente: Clase 8 de ejercicios, ejercicio 5
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 8, ejercicio 5: Continuidad de una función a trozos en todo R

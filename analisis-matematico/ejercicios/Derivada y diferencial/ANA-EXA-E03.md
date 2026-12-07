@@ -3,17 +3,8 @@ id: ANA-EXA-E03
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Derivada continua según parámetros
-dificultad: alta
-peso_examen: 3
 tipo: Análisis teórico con parámetros
 fuente: Examen Extraordinario de Análisis Matemático I (curso 2024-2025), ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Extraordinario 2024-2025, ejercicio 3: Valores de $\alpha$ y $\beta$ para que $x^\alpha \cos(1/x^\beta)$ tenga derivada continua en $0$

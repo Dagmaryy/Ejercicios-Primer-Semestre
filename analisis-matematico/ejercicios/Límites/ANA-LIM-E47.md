@@ -3,17 +3,8 @@ id: ANA-LIM-E47
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Infinitésimos equivalentes
-dificultad: media
-peso_examen: 1
 tipo: Cálculo de límite
 fuente: Clase 9 de ejercicios, ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 9, ejercicio 1: Límites con infinitésimos equivalentes

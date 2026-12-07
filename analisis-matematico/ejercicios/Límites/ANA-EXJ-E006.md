@@ -3,17 +3,8 @@ id: ANA-EXJ-E006
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Series numéricas: comparación de caracteres
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Intrasemestral (2ª) de Análisis Matemático I, curso 1999-2000 (colección «de Jaime»), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # 2ª Intrasemestral 1999-2000, ej. 2: Las series de $a_n$ y de $a_n/(1+a_n)$ tienen el mismo carácter

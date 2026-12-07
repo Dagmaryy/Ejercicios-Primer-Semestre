@@ -3,17 +3,8 @@ id: ANA-CAP-E99
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad de funciones
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Colección de ejercicios del Capítulo 2 «Funciones y sus límites. Continuidad de funciones de una variable» (1ro de abril de 2022), epígrafe 2.3 «Continuidad de funciones de variable real», ejercicio 28
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Capítulo 2, ep. 2.3, ejercicio 28: a) Demuestre que existe algún número real $x_a$ tal que $x^{179} + \frac{163}{1 + x^2 + \operatorname{sen}^2 x} = 119$

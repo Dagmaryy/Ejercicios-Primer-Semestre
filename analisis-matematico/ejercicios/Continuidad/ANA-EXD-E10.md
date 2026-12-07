@@ -3,17 +3,8 @@ id: ANA-EXD-E10
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Dominio y discontinuidades
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Trabajo de Control de Análisis Matemático I, Tema II (curso 2009-2010), Batería A, ejercicio 1 (colección de exámenes históricos)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # TCC Tema II 2009-2010, Batería A, ejercicio 1: Dominio y discontinuidades de $(1 + x)\arctan\frac{1}{1 - x^2}$

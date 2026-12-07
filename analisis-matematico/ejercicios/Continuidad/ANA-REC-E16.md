@@ -3,17 +3,8 @@ id: ANA-REC-E16
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Límite en un punto, asíntotas y esbozo de una función con valor absoluto
-dificultad: media
-peso_examen: 2
 tipo: Ejercicio de examen
 fuente: Examen Intrasemestral de Análisis Matemático I (curso 2021), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Intrasemestral 2021, ejercicio 2: Límite, asíntotas y esbozo de (√(x²+4) − 2)/|x|

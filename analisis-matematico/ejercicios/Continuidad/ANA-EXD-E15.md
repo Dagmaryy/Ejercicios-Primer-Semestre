@@ -3,17 +3,8 @@ id: ANA-EXD-E15
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Existencia de raíces (teorema de Bolzano)
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Trabajo de Control de Análisis Matemático I, Tema II (curso 2009-2010), Batería B, ejercicio 2 (colección de exámenes históricos)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # TCC Tema II 2009-2010, Batería B, ejercicio 2: La ecuación $\tan x = x^n$ tiene solución en cada intervalo $\left(\frac{(2n - 1)\pi}{2}, \frac{(2n + 1)\pi}{2}\right)$

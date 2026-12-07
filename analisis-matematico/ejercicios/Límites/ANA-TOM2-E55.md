@@ -3,17 +3,8 @@ id: ANA-TOM2-E55
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Series numéricas
-dificultad: media
-peso_examen: 1
 tipo: Estimación del resto (series alternadas)
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo III, epígrafe §III.4 «Series de términos con signo arbitrario», ejercicio 1 (pág. 181)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, §III.4: Estime el error al aproximar la suma de una serie alternada

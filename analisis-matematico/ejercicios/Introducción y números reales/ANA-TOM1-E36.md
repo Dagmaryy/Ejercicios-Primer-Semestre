@@ -3,17 +3,8 @@ id: ANA-TOM1-E36
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Intervalos encajados y números irracionales: verdadero o falso
-dificultad: media
-peso_examen: 1
 tipo: Análisis de proposiciones
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § I.2 «Ampliación del campo de los números racionales», ejercicio 2 (pág. 53)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § I.2 Ampliación del campo de los racionales: Siete proposiciones sobre intervalos encajados e irracionales

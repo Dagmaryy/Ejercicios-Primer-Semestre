@@ -3,17 +3,8 @@ id: ANA-TOM2-E14
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Subsucesiones y puntos de acumulación
-dificultad: media
-peso_examen: 1
 tipo: Subsucesiones
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo II, epígrafe §II.7 «Puntos de acumulación y sucesiones», ejercicio 2 (pág. 129)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, §II.7: Halle dos subsucesiones convergentes a diferentes límites

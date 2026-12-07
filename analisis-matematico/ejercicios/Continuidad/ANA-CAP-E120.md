@@ -3,17 +3,8 @@ id: ANA-CAP-E120
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad de funciones
-dificultad: media
-peso_examen: 1
 tipo: Ejercicio con asistente computacional
 fuente: Colección de ejercicios del Capítulo 2 «Funciones y sus límites. Continuidad de funciones de una variable» (1ro de abril de 2022), epígrafe 2.3 «Continuidad de funciones de variable real», ejercicio 49
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Capítulo 2, ep. 2.3, ejercicio 49: Para todo $n$ natural no nulo se construye la ecuación $x^n + x^{n-1} + \cdots + x^2 + x - 1 = 0$

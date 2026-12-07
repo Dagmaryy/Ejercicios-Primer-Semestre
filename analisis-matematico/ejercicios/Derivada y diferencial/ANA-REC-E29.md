@@ -3,17 +3,8 @@ id: ANA-REC-E29
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Primera y segunda derivada [enunciado incompleto en la foto]
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Final de Análisis Matemático I (Curso 2022, según el encabezado de la foto), ejercicio 5 [parcial]
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Final, Curso 2022, ejercicio 5: Función y expresiones de su primera y segunda derivada [enunciado cortado en la foto]

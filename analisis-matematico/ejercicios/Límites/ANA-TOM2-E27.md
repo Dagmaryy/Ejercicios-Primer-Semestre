@@ -3,17 +3,8 @@ id: ANA-TOM2-E27
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Definición de límite de una sucesión
-dificultad: baja
-peso_examen: 1
 tipo: Demostración (definición)
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo II, Ejercicios y problemas complementarios, ejercicio 1 (pág. 137)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Complementarios Cap. II: $x_n = \frac{n - 1}{n + 1}$ tiende a 1

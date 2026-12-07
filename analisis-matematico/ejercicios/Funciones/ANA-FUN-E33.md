@@ -3,17 +3,8 @@ id: ANA-FUN-E33
 asignatura: Análisis Matemático
 tema: Funciones
 subtema: Clasificación de las funciones. Funciones polinómicas
-dificultad: media
-peso_examen: 1
 tipo: Representación gráfica
 fuente: Curso FUNCIONES (MSc. Valentina Badía Albanés, MATCOM, Universidad de La Habana), Tema II «Funciones», epígrafe II.3 «Clasificación de las funciones. Funciones polinómicas», ejercicios de la clase, ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Curso FUNCIONES, ep. II.3 (clase), ejercicio 1: Represente gráficamente las funciones

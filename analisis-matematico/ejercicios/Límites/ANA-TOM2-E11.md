@@ -3,17 +3,8 @@ id: ANA-TOM2-E11
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesiones monótonas
-dificultad: media
-peso_examen: 1
 tipo: Sucesión recurrente (raíces encajadas)
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo II, epígrafe §II.6 «Sucesiones monótonas. El número e», ejercicio 4 (pág. 124)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, §II.6: La sucesión de las raíces encajadas de 2

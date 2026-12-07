@@ -3,17 +3,8 @@ id: ANA-REC-E19
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Verdadero o falso sobre sucesiones
-dificultad: media
-peso_examen: 2
 tipo: Verdadero o falso
 fuente: Examen Intrasemestral 1 de Análisis Matemático I (curso 2025-26), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Intrasemestral 1, 2025-26, ejercicio 1: Verdadero o falso sobre sucesiones

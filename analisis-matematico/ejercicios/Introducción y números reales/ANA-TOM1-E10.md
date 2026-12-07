@@ -3,17 +3,8 @@ id: ANA-TOM1-E10
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Inducción matemática: demostraciones erróneas
-dificultad: media
-peso_examen: 1
 tipo: Análisis de una demostración errónea
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § P.2 «El método deductivo de la inducción matemática», ejercicio 5 (pág. 25)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § P.2 Inducción matemática: El error en la «demostración» de las niñas rubias (Pólya)

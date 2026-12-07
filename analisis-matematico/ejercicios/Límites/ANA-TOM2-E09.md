@@ -3,17 +3,8 @@ id: ANA-TOM2-E09
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesiones monótonas
-dificultad: media
-peso_examen: 1
 tipo: Recurrencia y convergencia
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo II, epígrafe §II.6 «Sucesiones monótonas. El número e», ejercicio 2 (pág. 124)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, §II.6: La sucesión $x_n = \frac{c^n}{n!}$ con $c > 0$

@@ -3,17 +3,8 @@ id: ANA-EXH-E213
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Verdadero o falso: derivadas y extremos
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Segundo Examen Parcial (2do TCC) de Análisis Matemático I, curso 2010-2011 (colección «Pruebas diana»)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen 2do TCC 2010-2011, ejercicio 1: Batería verdadero/falso sobre extremos y desigualdades

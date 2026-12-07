@@ -3,17 +3,8 @@ id: ANA-TOM3-E21
 asignatura: Análisis Matemático
 tema: Funciones
 subtema: Función exponencial
-dificultad: baja
-peso_examen: 1
 tipo: Demostración
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo IV «Funciones y sus límites», ejercicios y problemas complementarios, ejercicio 2 (pág. 237)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Cap. IV, complementarios: Propiedades de $f(x) = a^x$

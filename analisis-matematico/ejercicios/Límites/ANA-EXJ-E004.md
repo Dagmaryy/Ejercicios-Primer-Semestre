@@ -3,17 +3,8 @@ id: ANA-EXJ-E004
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesiones y series: batería Verdadero/Falso
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Intrasemestral (1ª) de Análisis Matemático I, curso 1999-2000 (colección «de Jaime»), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Intrasemestral 1999-2000, ej. 1: Verdadero o falso (sucesiones y series)

@@ -3,17 +3,8 @@ id: ANA-LIM-E27
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Límites laterales
-dificultad: media
-peso_examen: 1
 tipo: Análisis de límites laterales
 fuente: Clase 5 de ejercicios, ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 5, ejercicio 3: Límites laterales en los puntos indicados

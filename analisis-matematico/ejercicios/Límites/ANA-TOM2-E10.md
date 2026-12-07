@@ -3,17 +3,8 @@ id: ANA-TOM2-E10
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesiones monótonas
-dificultad: media
-peso_examen: 1
 tipo: Demostración de convergencia
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo II, epígrafe §II.6 «Sucesiones monótonas. El número e», ejercicio 3 (pág. 124)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, §II.6: Convergencia de la sucesión $x_n = \frac{1}{3 + 1} + \dots + \frac{1}{3^n + n}$

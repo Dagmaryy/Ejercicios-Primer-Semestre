@@ -3,17 +3,8 @@ id: ANA-EXJ-E134
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Serie alternada con $\operatorname{tg} \frac{1}{2\sqrt{n}}$ y estimación del error con tres términos
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Final de Análisis Matemático I (Ciencia de la Computación), curso 2004-2005 (colección «de Jaime»), ejercicio II
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Final Comp 2004-2005, ej. II: Carácter de $\sum (-1)^{n-1} \operatorname{tg} \frac{1}{2\sqrt{n}}$ y error de aproximación

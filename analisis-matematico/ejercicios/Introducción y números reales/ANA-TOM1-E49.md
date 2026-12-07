@@ -3,17 +3,8 @@ id: ANA-TOM1-E49
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Conjuntos acotados: suma de conjuntos
-dificultad: alta
-peso_examen: 1
 tipo: Demostración sobre supremos
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § I.5 «Conjuntos acotados de números reales», ejercicio 2 (pág. 69)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § I.5 Conjuntos acotados: Supremo de la suma de dos conjuntos

@@ -3,17 +3,8 @@ id: ANA-CON-E08
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad de funciones definidas a trozos
-dificultad: media
-peso_examen: 1
 tipo: Análisis de continuidad
 fuente: Clase 7 de ejercicios, estudio independiente, ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 7, estudio independiente, ejercicio 1: Continuidad de dos funciones a trozos (estudio independiente)

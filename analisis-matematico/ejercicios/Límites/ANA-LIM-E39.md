@@ -3,17 +3,8 @@ id: ANA-LIM-E39
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Límite fundamental algebraico y propiedades locales
-dificultad: alta
-peso_examen: 1
 tipo: Análisis de función
 fuente: Clase 6 de ejercicios, ejercicio 7
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 6, ejercicio 7: Dominio, gráfico y una cota local para una función potencial-exponencial

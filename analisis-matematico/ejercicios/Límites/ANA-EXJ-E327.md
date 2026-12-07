@@ -3,17 +3,8 @@ id: ANA-EXJ-E327
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesiones: verdadero o falso
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Trabajo de Control (TCC 1, Batería A) de Análisis Matemático I, curso 2010-2011 (colección «de Jaime»), ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # TCC 1 (2010-2011) Bat. A, ej. 3: Verdadero o falso sobre puntos de acumulación de sucesiones

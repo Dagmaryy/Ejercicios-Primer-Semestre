@@ -3,17 +3,8 @@ id: ANA-TOM2-E28
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Definición de límite de una sucesión
-dificultad: baja
-peso_examen: 1
 tipo: Demostración (definición)
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo II, Ejercicios y problemas complementarios, ejercicio 2 (pág. 137)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Complementarios Cap. II: $\lim x_n = 1$ si $x_n = \frac{\sqrt{n^2 + a^2}}{n}$

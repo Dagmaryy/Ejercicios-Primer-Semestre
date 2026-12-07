@@ -3,17 +3,8 @@ id: ANA-EXJ-E328
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Conjuntos: acotación, supremo e ínfimo
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Trabajo de Control (TCC 1, Batería B) de Análisis Matemático I, curso 2010-2011 (colección «de Jaime»), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # TCC 1 (2010-2011) Bat. B, ej. 1: Acotación del conjunto B definido con valores absolutos

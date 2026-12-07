@@ -3,17 +3,8 @@ id: ANA-TOM3-E27
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Definición de límite
-dificultad: media
-peso_examen: 1
 tipo: Análisis
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo IV «Funciones y sus límites», ejercicios y problemas complementarios, ejercicio 8 (pág. 238)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Cap. IV, complementarios: Cinco definiciones equivalentes del límite

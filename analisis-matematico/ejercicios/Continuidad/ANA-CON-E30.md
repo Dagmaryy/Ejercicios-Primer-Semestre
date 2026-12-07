@@ -3,17 +3,8 @@ id: ANA-CON-E30
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Discontinuidad en un punto determinado por un límite
-dificultad: alta
-peso_examen: 1
 tipo: Análisis de continuidad
 fuente: Clase 9 de ejercicios, estudio independiente, ejercicio 5
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 9, estudio independiente, ejercicio 5: Valor de a para una discontinuidad en x0

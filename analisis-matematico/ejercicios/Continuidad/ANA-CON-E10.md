@@ -3,17 +3,8 @@ id: ANA-CON-E10
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad con parámetros
-dificultad: alta
-peso_examen: 1
 tipo: Análisis de continuidad
 fuente: Clase 7 de ejercicios, estudio independiente, ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 7, estudio independiente, ejercicio 3: Parámetros α y β para continuidad en los puntos indicados

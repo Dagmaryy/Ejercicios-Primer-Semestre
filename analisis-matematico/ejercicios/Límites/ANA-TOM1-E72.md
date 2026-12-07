@@ -3,17 +3,8 @@ id: ANA-TOM1-E72
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Operaciones con sucesiones
-dificultad: media
-peso_examen: 1
 tipo: Suma, diferencia, producto y cociente de sucesiones
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § II.1 «Sucesiones numéricas», ejercicio 4 (pág. 87)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § II.1 Sucesiones numéricas: Operaciones con dos sucesiones dadas a trozos

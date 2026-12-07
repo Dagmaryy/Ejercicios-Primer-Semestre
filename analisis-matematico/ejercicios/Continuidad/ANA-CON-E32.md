@@ -3,17 +3,8 @@ id: ANA-CON-E32
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Teorema de los valores intermedios
-dificultad: media
-peso_examen: 1
 tipo: Análisis de valores intermedios
 fuente: Clase 10 de ejercicios, ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 10, ejercicio 2: ¿Toma f el valor 2/3 en [-2, 2]?

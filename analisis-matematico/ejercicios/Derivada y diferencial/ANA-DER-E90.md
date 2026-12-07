@@ -3,17 +3,8 @@ id: ANA-DER-E90
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Recta tangente común a dos curvas
-dificultad: media
-peso_examen: 1
 tipo: Cálculo de parámetros
 fuente: Clase 11 de ejercicios, ejercicio 7 (estudio independiente)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 11 de ejercicios, ej. 7 de estudio independiente: Dos curvas que se cortan con la misma tangente

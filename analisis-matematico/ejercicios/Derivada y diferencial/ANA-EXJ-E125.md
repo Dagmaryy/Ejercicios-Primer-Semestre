@@ -3,17 +3,8 @@ id: ANA-EXJ-E125
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Desigualdad $e^x \ge 1 + \ln(1 + x)$ para $x > -1$
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Final de Análisis Matemático I, curso 2003-2004 (colección «de Jaime»), ejercicio 3, inciso a)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Final 2003-2004, ej. 3 a): $e^x \ge 1 + \ln(1 + x)$ para toda $x > -1$

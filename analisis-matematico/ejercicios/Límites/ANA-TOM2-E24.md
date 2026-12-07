@@ -3,17 +3,8 @@ id: ANA-TOM2-E24
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Criterio de Bolzano-Cauchy
-dificultad: media
-peso_examen: 1
 tipo: Demostración de convergencia
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo II, epígrafe §II.8 «Criterio de convergencia de Bolzano-Cauchy», ejercicio 2 (pág. 135)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, §II.8: Convergencia de $x_n = a_0 + a_1 q + \dots + a_n q^n$

@@ -3,17 +3,8 @@ id: ANA-TOM2-E57
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Series numéricas
-dificultad: media
-peso_examen: 1
 tipo: Convergencia absoluta y condicional
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo III, Ejercicios y problemas complementarios, ejercicio 1 (pág. 183)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Complementarios Cap. III: ¿Absolutamente convergente, condicionalmente convergente o divergente? (10 incisos)

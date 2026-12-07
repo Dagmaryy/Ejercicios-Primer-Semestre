@@ -3,17 +3,8 @@ id: ANA-EXJ-E122
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Dos límites: $(\operatorname{sen} x / x)^{1/x}$ y un cociente de potencias $(x+a)^{x+a}(x+b)^{x+b}/(x+a+b)^{2x+a+b}$
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Extraordinario de Análisis Matemático, curso 2003-2004 (colección «de Jaime»), ejercicio 4, incisos b) y c)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Extraordinario 2003-2004, ej. 4 b) y c): Dos límites

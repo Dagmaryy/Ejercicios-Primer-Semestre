@@ -3,17 +3,8 @@ id: ANA-TOM2-E69
 asignatura: Análisis Matemático
 tema: Funciones
 subtema: Composición de funciones
-dificultad: media
-peso_examen: 1
 tipo: Composición de funciones
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo IV, epígrafe §IV.1 «Concepto función. Distintas formas de expresar una función», ejercicio 2 (pág. 200)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, §IV.1: Halle $f(f(x))$, $g(g(x))$, $f(g(x))$ y $g(f(x))$

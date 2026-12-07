@@ -3,17 +3,8 @@ id: ANA-EXJ-E015
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Teoremas del valor medio: signo de la derivada
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Intrasemestral (1er TCC), Batería B de Análisis Matemático I, curso 2000-2001 (colección «de Jaime»), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # 1er TCC 2000-2001 (Bat. B), ej. 1: Existen $c, d$ con $f'(c) f'(d) < 0$

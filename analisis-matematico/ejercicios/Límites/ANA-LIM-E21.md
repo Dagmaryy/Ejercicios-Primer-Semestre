@@ -3,17 +3,8 @@ id: ANA-LIM-E21
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Cálculo de límites de sucesiones
-dificultad: media
-peso_examen: 1
 tipo: Cálculo de límite
 fuente: Clases prácticas Tema 1, clase práctica 6, ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase práctica 6, ejercicio 2: Límite de un cociente de sumas geométricas

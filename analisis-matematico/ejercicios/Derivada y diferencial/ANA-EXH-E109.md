@@ -3,17 +3,8 @@ id: ANA-EXH-E109
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Teorema de Lagrange y sus consecuencias
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Extraordinario de Análisis Matemático II, curso 2006-2007 (colección «Pruebas diana»)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Extraordinario 2006-2007, ejercicio 1: Teorema de Lagrange, interpretación geométrica y anulación de $f''$

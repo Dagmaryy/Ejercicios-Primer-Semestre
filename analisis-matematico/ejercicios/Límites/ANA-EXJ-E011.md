@@ -3,17 +3,8 @@ id: ANA-EXJ-E011
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Series numéricas: aproximación de la suma con error dado
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen de Premio de Análisis Matemático I, curso 1999-2000 (colección «de Jaime»), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Premio 1999-2000, ej. 2: Hallar $N_{\epsilon}$ para la suma de $\sum k e^{-k^2} \operatorname{sen} k$

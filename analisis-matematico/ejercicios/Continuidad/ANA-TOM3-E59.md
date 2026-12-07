@@ -3,17 +3,8 @@ id: ANA-TOM3-E59
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Valores intermedios
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § V.6 «Teoremas de Bolzano y algunas aplicaciones algebraicas», ejercicios para el estudio independiente, ejercicio 6 (pág. 285)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § V.6: Función continua con valores solo racionales

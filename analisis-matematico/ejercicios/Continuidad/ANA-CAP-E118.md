@@ -3,17 +3,8 @@ id: ANA-CAP-E118
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad de funciones
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Colección de ejercicios del Capítulo 2 «Funciones y sus límites. Continuidad de funciones de una variable» (1ro de abril de 2022), epígrafe 2.3 «Continuidad de funciones de variable real», ejercicio 47
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Capítulo 2, ep. 2.3, ejercicio 47: Demuestra que si $f$ es una función continua y estrictamente monótona en el intervalo $(a, b)$, existe $\xi \in [x_1, x_n]$ tal que $f(\xi) = \frac{1}{n} \left(f(x_1) + f(x_2) + \cdots + f(x_n)\right)$

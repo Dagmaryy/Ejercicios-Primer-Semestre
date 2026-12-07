@@ -3,17 +3,8 @@ id: ANA-REC-E26
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad en un punto de una función a trozos con parámetros
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Extraordinario de Análisis Matemático I (Curso 2022, según el encabezado de la foto), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Extraordinario, Curso 2022, ejercicio 2: Continuidad en x = π/2 de una función a trozos con parámetros α y β

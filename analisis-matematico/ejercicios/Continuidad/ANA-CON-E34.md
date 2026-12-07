@@ -3,17 +3,8 @@ id: ANA-CON-E34
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Teoremas de Weierstrass: acotación y extremos
-dificultad: alta
-peso_examen: 1
 tipo: Análisis de acotación y extremos
 fuente: Clase 10 de ejercicios, ejercicio 4
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 10, ejercicio 4: Acotación y extremos en un intervalo

@@ -3,17 +3,8 @@ id: ANA-EXJ-E426
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Convergencia de una sucesión dada como producto
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Final de Análisis Matemático I, curso 2015-2016 (colección «de Jaime»), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Final 2015-2016, ejercicio 1: Convergencia de la sucesión producto (1−1/2)(1−1/4)…(1−1/n)

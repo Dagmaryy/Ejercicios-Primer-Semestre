@@ -3,17 +3,8 @@ id: ANA-EXJ-E229
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad de una función a trozos en $\mathbb{R}$
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Mundial de Análisis Matemático I, curso 2008-2009 (colección «de Jaime»), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Mundial 2008-2009, ejercicio 1: Continuidad de una función a trozos en cuatro ramas

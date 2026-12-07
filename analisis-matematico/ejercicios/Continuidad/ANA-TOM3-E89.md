@@ -3,17 +3,8 @@ id: ANA-TOM3-E89
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Punto fijo de Brouwer
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo V «Continuidad», ejercicios y problemas complementarios, ejercicio 13 (pág. 315)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Cap. V, complementarios: Teorema del punto fijo de Brouwer en $[0, 1]$

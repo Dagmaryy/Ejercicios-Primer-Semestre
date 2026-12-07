@@ -3,17 +3,8 @@ id: ANA-TOM3-E41
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Construcción de funciones discontinuas
-dificultad: alta
-peso_examen: 1
 tipo: Análisis
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § V.1 «Concepto de continuidad», ejercicios para el trabajo independiente, ejercicio 4 (pág. 253)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § V.1: Funciones continuas en un solo punto y discontinuas en $1, \frac{1}{2}, \frac{1}{3}, \ldots$

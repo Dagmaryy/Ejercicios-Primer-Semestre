@@ -3,17 +3,8 @@ id: ANA-CAP-E56
 asignatura: Análisis Matemático
 tema: Funciones
 subtema: Definición y operaciones con funciones
-dificultad: media
-peso_examen: 1
 tipo: Representación gráfica
 fuente: Colección de ejercicios del Capítulo 2 «Funciones y sus límites. Continuidad de funciones de una variable» (1ro de abril de 2022), epígrafe 2.1 «Definición de función. Operaciones con funciones», ejercicio 9
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Capítulo 2, ep. 2.1, ejercicio 9: Dibuja el gráfico de la función $f: \mathbb{R} \to \mathbb{R}: y = ax + \operatorname{sg}(x)$

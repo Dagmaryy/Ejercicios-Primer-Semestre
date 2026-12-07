@@ -3,17 +3,8 @@ id: ANA-LIM-E16
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Series numéricas: serie geométrica
-dificultad: baja
-peso_examen: 1
 tipo: Demostración
 fuente: Clases prácticas Tema 1, clase práctica 5, ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase práctica 5, ejercicio 1: 0,999… = 1 como serie geométrica

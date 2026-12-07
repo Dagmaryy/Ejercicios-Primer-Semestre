@@ -3,17 +3,8 @@ id: ANA-TOM3-E108
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad uniforme
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo V «Continuidad», ejercicios y problemas complementarios, ejercicio 32 (pág. 318)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Cap. V, complementarios: Suma y producto de uniformemente continuas

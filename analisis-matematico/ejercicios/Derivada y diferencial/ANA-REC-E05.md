@@ -3,17 +3,8 @@ id: ANA-REC-E05
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Ángulo de corte con el eje de abscisas y recta tangente
-dificultad: media
-peso_examen: 2
 tipo: Ejercicio de examen
 fuente: TC 2 de Análisis Matemático I (curso 2024-2025), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # TC 2, 2024-2025, ejercicio 2: Ángulo de corte y recta tangente de f(x) = cos x

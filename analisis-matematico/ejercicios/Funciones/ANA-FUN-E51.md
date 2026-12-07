@@ -3,17 +3,8 @@ id: ANA-FUN-E51
 asignatura: Análisis Matemático
 tema: Funciones
 subtema: Funciones trascendentes. Funciones inversas
-dificultad: media
-peso_examen: 1
 tipo: Análisis de propiedades
 fuente: Curso FUNCIONES (MSc. Valentina Badía Albanés, MATCOM, Universidad de La Habana), Tema II «Funciones», epígrafe II.6 «Funciones trascendentes. Funciones inversas», ejercicios de estudio independiente, ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Curso FUNCIONES, ep. II.6 (estudio independiente), ejercicio 3: Analice si existe la función inversa de las siguientes

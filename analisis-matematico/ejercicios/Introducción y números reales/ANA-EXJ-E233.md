@@ -3,17 +3,8 @@ id: ANA-EXJ-E233
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Análisis de un conjunto definido por una desigualdad con valor absoluto
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen de Control en Clases, Tema I (2do turno) de Análisis Matemático I, curso 2005-2006 (carpeta Otros) (colección «de Jaime»), ejercicio 1 (2do turno)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # TCC Tema I, 2do turno: Conjunto $E$ (Bat A: $|x^2 - 6x + 8| \le 4 - x$; Bat B: $|x^2 - 5x| \le 6$)

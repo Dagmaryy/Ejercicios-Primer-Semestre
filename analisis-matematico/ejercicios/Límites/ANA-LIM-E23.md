@@ -3,17 +3,8 @@ id: ANA-LIM-E23
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Condición de Bolzano-Cauchy
-dificultad: alta
-peso_examen: 1
 tipo: Demostración
 fuente: Clases prácticas Tema 1, clase práctica 6, ejercicio 4
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase práctica 6, ejercicio 4: Bolzano-Cauchy para una sucesión de cosenos factoriales

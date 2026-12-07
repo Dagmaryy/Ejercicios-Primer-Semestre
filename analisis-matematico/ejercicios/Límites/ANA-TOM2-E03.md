@@ -3,17 +3,8 @@ id: ANA-TOM2-E03
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Paso al límite en desigualdades
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo II, epígrafe §II.5, ejercicio 3 (pág. 116)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, §II.5: Si $x_n \leq y_n$ y $\lim x_n = +\infty$, entonces $\lim y_n = +\infty$

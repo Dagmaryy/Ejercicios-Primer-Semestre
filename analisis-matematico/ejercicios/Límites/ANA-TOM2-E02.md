@@ -3,17 +3,8 @@ id: ANA-TOM2-E02
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Límite de la raíz de una sucesión
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo II, epígrafe §II.5, ejercicio 2 (pág. 116)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, §II.5: Si $\lim a_n = 0$ y $a_n \geq 0$, entonces $\lim \sqrt[k]{a_n} = 0$

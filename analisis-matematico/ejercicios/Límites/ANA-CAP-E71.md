@@ -3,17 +3,8 @@ id: ANA-CAP-E71
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Límite de una función
-dificultad: media
-peso_examen: 1
 tipo: Representación gráfica
 fuente: Colección de ejercicios del Capítulo 2 «Funciones y sus límites. Continuidad de funciones de una variable» (1ro de abril de 2022), epígrafe 2.2 «Definición de límite de una función», ejercicio 9
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Capítulo 2, ep. 2.2, ejercicio 9: Dada $f(x) = (\cos x)^{\operatorname{ctg}^2 x} (1 + \operatorname{tg} x)^{\operatorname{ctg} x}$

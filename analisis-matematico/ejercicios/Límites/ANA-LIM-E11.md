@@ -3,17 +3,8 @@ id: ANA-LIM-E11
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesiones recurrentes
-dificultad: media
-peso_examen: 1
 tipo: Análisis de convergencia
 fuente: Clases prácticas Tema 1, clase práctica 4, ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase práctica 4, ejercicio 2: Sucesión recurrente de raíces anidadas

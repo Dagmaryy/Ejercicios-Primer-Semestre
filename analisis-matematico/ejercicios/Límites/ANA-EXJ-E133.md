@@ -3,17 +3,8 @@ id: ANA-EXJ-E133
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesión recurrente $x_{n+1} = \frac{1}{3}\left(2x_n + \frac{125}{x_n^2}\right)$: cota, monotonía, límite, ínfimo y la serie $\sum x_n$
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Final de Análisis Matemático I (Ciencia de la Computación), curso 2004-2005 (colección «de Jaime»), ejercicio I
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Final Comp 2004-2005, ej. I: Sucesión recurrente que converge a 5

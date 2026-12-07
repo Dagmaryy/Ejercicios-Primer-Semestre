@@ -3,17 +3,8 @@ id: ANA-EXD-E22
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad de funciones definidas a trozos
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: TCC 2 de Análisis Matemático I (curso 2010-2011), Batería B, ejercicio 1 (colección de exámenes históricos)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # TCC 2 2010-2011, Batería B, ejercicio 1: Discontinuidades, asíntota oblicua y ecuación $f^3(x) + f(x) e^{f(x)} = 0$

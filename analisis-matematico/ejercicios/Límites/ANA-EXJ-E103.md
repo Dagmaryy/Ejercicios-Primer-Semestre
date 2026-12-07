@@ -3,17 +3,8 @@ id: ANA-EXJ-E103
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Carácter de una serie con arcsen y logaritmos
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Extraordinario de Análisis Matemático I, curso 2002-2003 (colección «de Jaime»), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Extraordinario 2002-2003, ej. 2: Carácter de la serie $\sum \frac{\arcsen \frac{1}{n}}{\ln(n+1) - \ln n}$

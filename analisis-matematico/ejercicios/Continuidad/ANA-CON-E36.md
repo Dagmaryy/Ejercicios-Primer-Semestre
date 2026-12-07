@@ -3,17 +3,8 @@ id: ANA-CON-E36
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Acotación de funciones en intervalos
-dificultad: alta
-peso_examen: 1
 tipo: Análisis de acotación
 fuente: Clase 10 de ejercicios, ejercicio 6
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 10, ejercicio 6: Acotación de una función a trozos en tres intervalos

@@ -3,17 +3,8 @@ id: ANA-EXJ-E118
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Verdadero o falso: derivada continua, $f(x)/x$ frente a $f'(x)$, una serie con logaritmos, teorema del valor intermedio y dos raíces
-dificultad: alta
-peso_examen: 2
 tipo: Ejercicio de examen
 fuente: Examen Intrasemestral (2do TCC) de Análisis Matemático I, curso 2003-2004 (colección «de Jaime»), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # 2do TCC 2003-2004, ej. 2: Verdadero o falso (derivadas, límites, series y raíces)

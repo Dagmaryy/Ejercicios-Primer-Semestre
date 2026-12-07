@@ -3,17 +3,8 @@ id: ANA-FUN-E19
 asignatura: Análisis Matemático
 tema: Funciones
 subtema: Definición de función
-dificultad: media
-peso_examen: 1
 tipo: Ejercicio teórico-práctico
 fuente: Curso FUNCIONES (MSc. Valentina Badía Albanés, MATCOM, Universidad de La Habana), Tema II «Funciones», epígrafe II.1 «Definición de función», ejercicios de la clase, ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Curso FUNCIONES, ep. II.1 (clase), ejercicio 1: Diga si las siguientes relaciones son funciones y justifique

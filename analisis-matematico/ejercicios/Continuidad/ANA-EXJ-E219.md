@@ -3,17 +3,8 @@ id: ANA-EXJ-E219
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad de una función a trozos en $\mathbb{R}$
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Final de Análisis Matemático I, curso 2007-2008 (colección «de Jaime»), ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Final 2007-2008, ejercicio 3: Continuidad de una función a trozos con exponenciales

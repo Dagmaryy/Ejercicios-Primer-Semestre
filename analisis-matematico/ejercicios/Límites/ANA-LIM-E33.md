@@ -3,17 +3,8 @@ id: ANA-LIM-E33
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Definición de límite de una función según Cauchy
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Clase 6 de ejercicios, ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 6, ejercicio 1: Probar límites con la definición de Cauchy

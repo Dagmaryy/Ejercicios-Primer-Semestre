@@ -3,17 +3,8 @@ id: ANA-COM-E05
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Inducción matemática
-dificultad: media
-peso_examen: 1
 tipo: Pregunta de comprobación
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Preliminares, pregunta de comprobación 5 (pág. 34)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Preliminares: ¿Por qué la inducción matemática es un método deductivo?

@@ -3,17 +3,8 @@ id: ANA-CAP-E01
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Teoría de conjuntos
-dificultad: baja
-peso_examen: 1
 tipo: Selección
 fuente: Colección de ejercicios del Capítulo 1 «Introducción al Análisis Matemático» (1ro de abril de 2022), epígrafe 1.2 «Teoría de Conjuntos», ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Capítulo 1, ep. 1.2, ejercicio 1: Dados los conjuntos

@@ -3,17 +3,8 @@ id: ANA-LIM-E20
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Subsucesiones y convergencia
-dificultad: alta
-peso_examen: 1
 tipo: Demostración
 fuente: Clases prácticas Tema 1, clase práctica 6, ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase práctica 6, ejercicio 1: Convergencia a partir de subsucesiones

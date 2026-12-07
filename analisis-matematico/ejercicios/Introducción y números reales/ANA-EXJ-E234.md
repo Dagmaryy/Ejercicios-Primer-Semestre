@@ -3,17 +3,8 @@ id: ANA-EXJ-E234
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Análisis de un conjunto definido por una desigualdad racional con valor absoluto
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen de Control en Clases, Tema I (3er turno) de Análisis Matemático I, curso 2005-2006 (carpeta Otros) (colección «de Jaime»), ejercicio 1 (3er turno)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # TCC Tema I, 3er turno: Conjunto $E$ (Bat A: $rac{4x-1}{|x-1|} \ge |x+1|$; Bat B: $rac{4}{|x+1|-2} \ge |x-1|$)

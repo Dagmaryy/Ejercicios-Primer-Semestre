@@ -3,17 +3,8 @@ id: ANA-TOM1-E25
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Inducción y divisibilidad (complementarios)
-dificultad: media
-peso_examen: 1
 tipo: Demostración de divisibilidad
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Preliminares, «Ejercicios y problemas complementarios», ejercicio 7 (pág. 35)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Preliminares, complementarios: La suma de los cubos de tres naturales consecutivos es divisible por 9

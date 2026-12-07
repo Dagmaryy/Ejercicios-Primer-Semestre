@@ -3,17 +3,8 @@ id: ANA-TOM2-E08
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesiones monótonas
-dificultad: media
-peso_examen: 1
 tipo: Monotonía
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo II, epígrafe §II.6 «Sucesiones monótonas. El número e», ejercicio 1 (pág. 123)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, §II.6: Determine la monotonía de las sucesiones siguientes

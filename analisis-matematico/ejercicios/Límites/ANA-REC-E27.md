@@ -3,17 +3,8 @@ id: ANA-REC-E27
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Verdadero o falso sobre sucesiones y derivadas
-dificultad: media
-peso_examen: 3
 tipo: Verdadero o falso
 fuente: Examen Final de Análisis Matemático I (Curso 2022, según el encabezado de la foto), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Final, Curso 2022, ejercicio 1: Verdadero o falso (sucesiones, puntos de acumulación, derivada de función impar)

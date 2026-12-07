@@ -3,17 +3,8 @@ id: ANA-COM-E14
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Intervalos encajados
-dificultad: media
-peso_examen: 1
 tipo: Pregunta de comprobación
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo I, pregunta de comprobación 4 (pág. 74)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Capítulo I: Enuncie y demuestre el principio de los intervalos encajados

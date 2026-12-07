@@ -3,17 +3,8 @@ id: ANA-PRE-E04
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Densidad de los reales
-dificultad: baja
-peso_examen: 1
 tipo: Demostración
 fuente: Clases prácticas Tema 1, clase práctica 1, ejercicio 4
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase práctica 1, ejercicio 4: Entre dos reales siempre hay otro real

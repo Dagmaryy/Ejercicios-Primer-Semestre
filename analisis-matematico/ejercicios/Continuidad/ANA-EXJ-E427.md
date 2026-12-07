@@ -3,17 +3,8 @@ id: ANA-EXJ-E427
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Dominio, continuidad y derivabilidad de f(x) = 1/ln|x−2|
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Final de Análisis Matemático I, curso 2015-2016 (colección «de Jaime»), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Final 2015-2016, ejercicio 2: Continuidad y derivabilidad de f(x) = 1/ln|x−2|

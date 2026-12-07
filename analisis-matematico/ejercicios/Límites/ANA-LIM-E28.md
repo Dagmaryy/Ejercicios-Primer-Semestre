@@ -3,17 +3,8 @@ id: ANA-LIM-E28
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Límites en el infinito
-dificultad: media
-peso_examen: 1
 tipo: Cálculo de límite
 fuente: Clase 5 de ejercicios, ejercicio 4
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 5, ejercicio 4: Límites en el infinito

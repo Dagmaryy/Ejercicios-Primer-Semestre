@@ -3,17 +3,8 @@ id: ANA-PRE-E08
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Conjuntos abiertos y cerrados
-dificultad: media
-peso_examen: 1
 tipo: Análisis de conjuntos
 fuente: Clases prácticas Tema 1, clase práctica 1, ejercicio 8
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase práctica 1, ejercicio 8: ¿Abiertos, cerrados o ninguna de las dos?

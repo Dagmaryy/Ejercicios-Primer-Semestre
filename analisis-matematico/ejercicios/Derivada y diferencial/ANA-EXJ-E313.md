@@ -3,17 +3,8 @@ id: ANA-EXJ-E313
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Demostración de identidades y desigualdades
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen mundial (Extraordinario II) de Análisis Matemático I, curso 2009-2010 (colección «de Jaime»), ejercicio II
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Mundial (2009-2010), ej. II: Probar una identidad y dos desigualdades

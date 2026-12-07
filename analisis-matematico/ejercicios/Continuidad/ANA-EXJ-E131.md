@@ -3,17 +3,8 @@ id: ANA-EXJ-E131
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad de una función definida a trozos, acotación, ínfimo, supremo y mínimo en $(-1, 2]$
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Extraordinario de Análisis Matemático I (Ciencia de la Computación), curso 2004-2005 (colección «de Jaime»), ejercicio III
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Extraordinario Comp 2004-2005, ej. III: Continuidad y extremos de una función definida a trozos

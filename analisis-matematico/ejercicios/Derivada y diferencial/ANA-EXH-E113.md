@@ -3,17 +3,8 @@ id: ANA-EXH-E113
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Optimización: rectángulo inscrito entre dos parábolas
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Final de Análisis Matemático II, curso 2008-2009 (colección «Pruebas diana»)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Final 2008-2009, ejercicio I: Área del mayor rectángulo inscrito entre las parábolas $3y = 12 - x^2$ y $6y = x^2 - 12$

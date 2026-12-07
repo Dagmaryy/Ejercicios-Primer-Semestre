@@ -3,17 +3,8 @@ id: ANA-DER-E95
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Interpretación geométrica de la derivada: recta tangente
-dificultad: baja
-peso_examen: 1
 tipo: Cálculo
 fuente: Clase 11 de ejercicios resueltos, ejercicio 4
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 11 (respuestas), ejercicio 4: Recta tangente a $y = x^2 - x + 1$ en $x = 1$

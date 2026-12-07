@@ -3,17 +3,8 @@ id: ANA-TOM3-E50
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Series numéricas
-dificultad: media
-peso_examen: 1
 tipo: Análisis
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § V.3 «Comparación de funciones y cálculo de límites por equivalentes», ejercicios para el trabajo independiente, ejercicio 2 (pág. 267)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § V.3: Carácter de cinco series

@@ -3,17 +3,8 @@ id: ANA-REC-E25
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Verdadero o falso sobre sucesiones y segunda derivada
-dificultad: media
-peso_examen: 3
 tipo: Verdadero o falso
 fuente: Examen Extraordinario de Análisis Matemático I (Curso 2022, según el encabezado de la foto), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Extraordinario, Curso 2022, ejercicio 1: Verdadero o falso (cocientes de sucesiones, Cauchy, segunda derivada)

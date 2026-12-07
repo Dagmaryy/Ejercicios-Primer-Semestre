@@ -3,17 +3,8 @@ id: ANA-FUN-E08
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Inducción matemática
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Curso FUNCIONES (MSc. Valentina Badía Albanés, MATCOM, Universidad de La Habana), Tema I «Conjuntos numéricos», epígrafe I.1 «Inducción matemática», ejercicios de estudio independiente, ejercicio 4
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Curso FUNCIONES, ep. I.1 (estudio independiente), ejercicio 4: Pruebe que para todo n natural se cumple que 2 2 n + 5 .3 n + 1 es

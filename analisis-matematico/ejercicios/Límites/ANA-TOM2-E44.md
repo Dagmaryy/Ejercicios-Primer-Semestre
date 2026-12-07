@@ -3,17 +3,8 @@ id: ANA-TOM2-E44
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Series numéricas
-dificultad: media
-peso_examen: 1
 tipo: Convergencia y suma de series
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo III, epígrafe §III.1 «Concepto serie numérica. Ejemplos», ejercicio 2 (pág. 150)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, §III.1: Analice la convergencia y calcule la suma (8 incisos)

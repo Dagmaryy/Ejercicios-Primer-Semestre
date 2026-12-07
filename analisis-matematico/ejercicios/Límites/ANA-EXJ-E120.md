@@ -3,17 +3,8 @@ id: ANA-EXJ-E120
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Límites parciales: construcción, caracterización de la convergencia y límites superior e inferior
-dificultad: alta
-peso_examen: 2
 tipo: Ejercicio de examen
 fuente: Trabajo de Control (TCC AMI) de Análisis Matemático I, curso 2003-2004 (colección «de Jaime»), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # TCC AMI 2003-2004, ej. 2: Límites parciales de una sucesión

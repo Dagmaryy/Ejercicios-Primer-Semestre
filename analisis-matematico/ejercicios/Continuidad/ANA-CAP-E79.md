@@ -3,17 +3,8 @@ id: ANA-CAP-E79
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad de funciones
-dificultad: baja
-peso_examen: 1
 tipo: Ejercicio con asistente computacional
 fuente: Colección de ejercicios del Capítulo 2 «Funciones y sus límites. Continuidad de funciones de una variable» (1ro de abril de 2022), epígrafe 2.3 «Continuidad de funciones de variable real», ejercicio 8
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Capítulo 2, ep. 2.3, ejercicio 8: Analiza la existencia de ceros del polinomio $p(x) = x^{3} + 5x + 10$ en el intervalo $[-2, 1]$

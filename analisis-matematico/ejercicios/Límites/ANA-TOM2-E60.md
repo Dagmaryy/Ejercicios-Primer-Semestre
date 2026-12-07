@@ -3,17 +3,8 @@ id: ANA-TOM2-E60
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Series numéricas
-dificultad: alta
-peso_examen: 1
 tipo: Criterio de Leibniz (no aplicabilidad)
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo III, Ejercicios y problemas complementarios, ejercicio 4 (pág. 184)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Complementarios Cap. III: Series donde el criterio de Leibniz no es aplicable

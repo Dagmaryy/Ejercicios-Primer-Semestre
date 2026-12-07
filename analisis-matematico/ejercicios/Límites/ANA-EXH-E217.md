@@ -3,17 +3,8 @@ id: ANA-EXH-E217
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Teorema de Bolzano-Cauchy para sucesiones, series y funciones
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Extraordinario de Análisis Matemático II, curso 2010-2011 (colección «Pruebas diana»)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Extraordinario 2010-2011, ejercicio 2: Teorema de Bolzano-Cauchy para sucesiones y para funciones

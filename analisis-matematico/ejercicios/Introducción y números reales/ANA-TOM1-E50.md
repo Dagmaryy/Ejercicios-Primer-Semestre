@@ -3,17 +3,8 @@ id: ANA-TOM1-E50
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Conjuntos acotados: unión e intersección
-dificultad: alta
-peso_examen: 1
 tipo: Demostración sobre supremos e ínfimos
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § I.5 «Conjuntos acotados de números reales», ejercicio 3 (pág. 69)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § I.5 Conjuntos acotados: Supremo e ínfimo de A ∪ B y de A ∩ B

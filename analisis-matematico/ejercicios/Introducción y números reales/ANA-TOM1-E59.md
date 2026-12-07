@@ -3,17 +3,8 @@ id: ANA-TOM1-E59
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Ejercicios complementarios del Capítulo I
-dificultad: alta
-peso_examen: 1
 tipo: Demostración sobre cotas en Q
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo I, «Ejercicios y problemas complementarios», ejercicio 6 (pág. 75)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Capítulo I, complementarios: Conjuntos de racionales sin supremo ni ínfimo en Q

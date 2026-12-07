@@ -3,17 +3,8 @@ id: ANA-EXH-E205
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Desigualdad diferencial y convexidad
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Mundial (Extraordinario) de Análisis Matemático II, curso 2009-2010 (colección «Pruebas diana»)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Mundial 2009-2010, ejercicio 3: Si f''+2f'+f ≥ 0 y f(0)=f(1)=0, entonces f ≤ 0

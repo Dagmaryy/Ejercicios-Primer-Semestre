@@ -3,17 +3,8 @@ id: ANA-EXH-E105
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Criterio de Bolzano-Cauchy para sucesiones y series
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Final de Análisis Matemático II, curso 2006-2007 (colección «Pruebas diana»)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Final 2006-2007, ejercicio 1: Criterio de Bolzano-Cauchy y sucesión con contracción

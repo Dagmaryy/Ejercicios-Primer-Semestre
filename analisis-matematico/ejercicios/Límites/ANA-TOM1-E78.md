@@ -3,17 +3,8 @@ id: ANA-TOM1-E78
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesiones convergentes: cálculo de límites
-dificultad: media
-peso_examen: 1
 tipo: Demostración de convergencia
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § II.4 «Concepto sucesión convergente», ejercicio 1 (pág. 102)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § II.4 Sucesión convergente: Demostrar la convergencia a los valores indicados

@@ -3,17 +3,8 @@ id: ANA-EXJ-E017
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesiones complejas: convergencia y un límite
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Intrasemestral (2do TCC), Batería A de Análisis Matemático I, curso 2000-2001 (colección «de Jaime»), ejercicio 1 (a y b)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # 2do TCC 2000-2001 (Bat. A), ej. 1: Convergencia de sucesiones complejas

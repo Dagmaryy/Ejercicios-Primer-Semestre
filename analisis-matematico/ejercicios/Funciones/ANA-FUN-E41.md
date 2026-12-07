@@ -3,17 +3,8 @@ id: ANA-FUN-E41
 asignatura: Análisis Matemático
 tema: Funciones
 subtema: Funciones irracionales. Función módulo, parte entera, signo
-dificultad: media
-peso_examen: 1
 tipo: Cálculo
 fuente: Curso FUNCIONES (MSc. Valentina Badía Albanés, MATCOM, Universidad de La Habana), Tema II «Funciones», epígrafe II.5 «Funciones irracionales. Función módulo, parte entera, signo», ejercicios de la clase, ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Curso FUNCIONES, ep. II.5 (clase), ejercicio 1: Determine el dominio natural de definición de las funciones

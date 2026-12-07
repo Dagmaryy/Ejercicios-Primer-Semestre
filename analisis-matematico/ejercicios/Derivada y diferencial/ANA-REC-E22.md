@@ -3,17 +3,8 @@ id: ANA-REC-E22
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Estudio completo de una función racional
-dificultad: media
-peso_examen: 3
 tipo: Estudio de función
 fuente: Examen Extraordinario de Análisis Matemático I (Curso 2024, según el encabezado de la foto), ejercicio 4
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Extraordinario, Curso 2024, ejercicio 4: Estudio completo de y = (x² − 5x + 4)/(x² − x)

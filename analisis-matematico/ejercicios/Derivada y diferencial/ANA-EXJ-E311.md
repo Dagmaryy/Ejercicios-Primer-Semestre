@@ -3,17 +3,8 @@ id: ANA-EXJ-E311
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Verdadero o falso: identidades, series y teorema de Rolle
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen final de Análisis Matemático I, curso 2009-2010 (colección «de Jaime»), ejercicio III
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Final (2009-2010), ej. III: Verdadero o falso (identidad con arctan, igualdad de series, desigualdad del coseno y raíces)

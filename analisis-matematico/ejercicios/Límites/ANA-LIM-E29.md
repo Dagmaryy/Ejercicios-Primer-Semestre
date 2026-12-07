@@ -3,17 +3,8 @@ id: ANA-LIM-E29
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Asíntotas
-dificultad: media
-peso_examen: 1
 tipo: Análisis de asíntotas
 fuente: Clase 5 de ejercicios, ejercicio 5
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 5, ejercicio 5: Asíntotas de dos curvas

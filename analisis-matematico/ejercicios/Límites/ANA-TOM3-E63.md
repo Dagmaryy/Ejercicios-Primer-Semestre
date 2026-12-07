@@ -3,17 +3,8 @@ id: ANA-TOM3-E63
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Límites con funciones trigonométricas inversas
-dificultad: media
-peso_examen: 1
 tipo: Cálculo
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § V.7 «Funciones inversas», ejercicios para el trabajo independiente, ejercicio 2 (pág. 294)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § V.7: Cuatro límites con $\operatorname{arcsen}$ y $\operatorname{arctg}$

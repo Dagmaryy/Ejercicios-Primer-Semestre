@@ -3,17 +3,8 @@ id: ANA-EXH-E001
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Teorema de Weierstrass
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Extraordinario de Análisis Matemático II, curso 1999-2000 (colección «Pruebas diana»)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Extraordinario 1999-2000, ejercicio 1: Enunciado y demostración del Teorema de Weierstrass

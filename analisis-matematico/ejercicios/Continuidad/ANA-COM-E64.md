@@ -3,17 +3,8 @@ id: ANA-COM-E64
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Función continua en un punto
-dificultad: baja
-peso_examen: 1
 tipo: Pregunta de comprobación
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo V, pregunta de comprobación 1 (pág. 310)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Capítulo V: Defina función continua en un punto de tres maneras

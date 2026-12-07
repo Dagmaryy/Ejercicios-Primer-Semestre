@@ -3,17 +3,8 @@ id: ANA-EXD-E39
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Verdadero o falso: sucesiones, tangente y monotonía
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Extraordinario de Análisis Matemático (curso 2010-2011), ejercicio 1 (incisos a, b y d) (colección de exámenes históricos)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Extraordinario 2010-2011, ejercicio 1 (a, b, d): Verdadero o falso

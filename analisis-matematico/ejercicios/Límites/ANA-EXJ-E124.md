@@ -3,17 +3,8 @@ id: ANA-EXJ-E124
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Si todas las subsucesiones propias convergen, la sucesión converge
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Final de Análisis Matemático I, curso 2003-2004 (colección «de Jaime»), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Final 2003-2004, ej. 2: Convergencia de todas las subsucesiones propias

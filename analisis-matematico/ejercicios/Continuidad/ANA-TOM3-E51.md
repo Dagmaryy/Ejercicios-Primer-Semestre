@@ -3,17 +3,8 @@ id: ANA-TOM3-E51
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Clasificación de discontinuidades
-dificultad: alta
-peso_examen: 1
 tipo: Análisis
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § V.4 «Clasificación de los puntos de discontinuidad», ejercicios para el trabajo independiente, ejercicio 1 (pág. 274)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § V.4: Continuidad y carácter de las discontinuidades de nueve funciones

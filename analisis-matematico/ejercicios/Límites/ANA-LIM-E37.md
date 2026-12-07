@@ -3,17 +3,8 @@ id: ANA-LIM-E37
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Lectura de gráficos: dominio, imagen y límites
-dificultad: media
-peso_examen: 1
 tipo: Análisis de gráfico
 fuente: Clase 6 de ejercicios, ejercicio 5
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 6, ejercicio 5: Lectura completa de un gráfico

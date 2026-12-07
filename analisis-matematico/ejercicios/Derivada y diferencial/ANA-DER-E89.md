@@ -3,17 +3,8 @@ id: ANA-DER-E89
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Interpretación geométrica de la derivada: recta tangente
-dificultad: baja
-peso_examen: 1
 tipo: Cálculo de parámetros
 fuente: Clase 11 de ejercicios, ejercicio 6 (ejercicios de la clase)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 11 de ejercicios, ej. 6 de la clase: Parámetros para que una recta sea tangente a la parábola

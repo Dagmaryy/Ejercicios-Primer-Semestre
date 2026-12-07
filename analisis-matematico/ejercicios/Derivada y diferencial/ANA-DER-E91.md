@@ -3,17 +3,8 @@ id: ANA-DER-E91
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Continuidad y derivabilidad según parámetros
-dificultad: alta
-peso_examen: 1
 tipo: Análisis teórico con parámetros
 fuente: Clase 11 de ejercicios, ejercicio 8 (estudio independiente)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 11 de ejercicios, ej. 8 de estudio independiente: Condiciones sobre p y q para que x^p sin(1/x^q) sea continua y derivable

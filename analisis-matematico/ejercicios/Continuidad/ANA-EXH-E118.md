@@ -3,17 +3,8 @@ id: ANA-EXH-E118
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Teoremas de Weierstrass y existencia de máximo global
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Extraordinario II de Análisis Matemático II, curso 2008-2009 (colección «Pruebas diana»)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Extraordinario II 2008-2009, ejercicio 1: Teoremas de Weierstrass, conjunto imagen y máximo global de una función positiva que tiende a $0$

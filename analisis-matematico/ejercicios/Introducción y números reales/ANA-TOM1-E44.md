@@ -3,17 +3,8 @@ id: ANA-TOM1-E44
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Conjuntos numerables
-dificultad: media
-peso_examen: 1
 tipo: Demostración sobre numerabilidad
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § I.4 «Acerca de la “cantidad” de números racionales y reales», ejercicio 1 (pág. 63)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § I.4 Cantidad de racionales y reales: Todo subconjunto infinito de un numerable es numerable

@@ -3,17 +3,8 @@ id: ANA-EXH-E107
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Límites indeterminados de la forma $1^{\infty}$
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Mundial de Análisis Matemático II, curso 2006-2007 (colección «Pruebas diana»)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Mundial 2006-2007, ejercicio 2: Límite $\lim_{x	o 1} \left(e^{\operatorname{sen}(x-1)} - \ln x

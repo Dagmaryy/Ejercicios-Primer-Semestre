@@ -3,17 +3,8 @@ id: ANA-EXJ-E200
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesión recurrente: monotonía, convergencia y serie asociada
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Final (Ciencia de la Computación) de Análisis Matemático I, curso 2005-2006 (colección «de Jaime»), ejercicio I
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Final Computación 2005-2006, ejercicio I: Sucesión $x_{n+1} = rac{4}{3}x_n - x_n^2$

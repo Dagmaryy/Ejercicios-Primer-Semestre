@@ -3,17 +3,8 @@ id: ANA-REC-E24
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Verdadero o falso sobre sucesiones
-dificultad: media
-peso_examen: 2
 tipo: Verdadero o falso
 fuente: TC 1 de Análisis Matemático I (curso 2024-2025), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # TC 1, 2024-2025, ejercicio 1: Verdadero o falso sobre sucesiones

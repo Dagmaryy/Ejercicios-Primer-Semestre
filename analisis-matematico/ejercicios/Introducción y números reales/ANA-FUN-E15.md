@@ -3,17 +3,8 @@ id: ANA-FUN-E15
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Los números reales
-dificultad: media
-peso_examen: 1
 tipo: Verdadero o falso
 fuente: Curso FUNCIONES (MSc. Valentina Badía Albanés, MATCOM, Universidad de La Habana), Tema I «Conjuntos numéricos», epígrafe I.3 «Los números reales», ejercicios de estudio independiente, ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Curso FUNCIONES, ep. I.3 (estudio independiente), ejercicio 1: Responda verdadero o falso según corresponda. Justifique su

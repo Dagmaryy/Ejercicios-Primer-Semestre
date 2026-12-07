@@ -3,17 +3,8 @@ id: ANA-TOM2-E20
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Límites notables (número e)
-dificultad: media
-peso_examen: 1
 tipo: Cálculo de límites
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo II, epígrafe §II.7 «Puntos de acumulación y sucesiones», ejercicio 8 (pág. 129)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, §II.7: Calcule los límites siguientes (tipo $1^\infty$)

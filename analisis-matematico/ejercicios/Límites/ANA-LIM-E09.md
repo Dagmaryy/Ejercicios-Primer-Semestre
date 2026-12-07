@@ -3,17 +3,8 @@ id: ANA-LIM-E09
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Cálculo de límites de sucesiones
-dificultad: media
-peso_examen: 1
 tipo: Cálculo de límite
 fuente: Clases prácticas Tema 1, clase práctica 3, ejercicio 5
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase práctica 3, ejercicio 5: Cálculo de límites de sucesiones

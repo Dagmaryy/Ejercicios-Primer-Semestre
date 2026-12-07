@@ -3,17 +3,8 @@ id: ANA-TOM1-E80
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesiones infinitamente grandes: notación
-dificultad: baja
-peso_examen: 1
 tipo: Expresión simbólica de definiciones
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § II.4 «Concepto sucesión convergente», ejercicio 3 (pág. 102)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § II.4 Sucesión convergente: Las simbologías de límite infinito según la definición 4.1'

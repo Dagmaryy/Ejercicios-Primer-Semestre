@@ -3,17 +3,8 @@ id: ANA-TOM3-E83
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Mínimo y máximo de continuas
-dificultad: baja
-peso_examen: 1
 tipo: Demostración
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo V «Continuidad», ejercicios y problemas complementarios, ejercicio 7 (pág. 314)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Cap. V, complementarios: $\min[f, g]$ y $\max[f, g]$ son continuas

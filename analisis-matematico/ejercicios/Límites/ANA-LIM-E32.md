@@ -3,17 +3,8 @@ id: ANA-LIM-E32
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Cálculo de límites (repaso)
-dificultad: alta
-peso_examen: 1
 tipo: Cálculo de límite
 fuente: Clase 5 de ejercicios, trabajo independiente, ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 5, trabajo independiente, ejercicio 1: Nueve límites para el trabajo independiente

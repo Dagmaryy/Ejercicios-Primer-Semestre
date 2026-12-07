@@ -3,17 +3,8 @@ id: ANA-REC-E09
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Función a trozos con parámetros: continuidad y derivabilidad en todo el dominio
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Extraordinario de Análisis Matemático I (Curso 2021, según el encabezado de la foto), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Extraordinario, Curso 2021, ejercicio 2: Valores de α y β para que una función a trozos sea derivable y continua

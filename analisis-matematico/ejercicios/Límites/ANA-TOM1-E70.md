@@ -3,17 +3,8 @@ id: ANA-TOM1-E70
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesiones recurrentes
-dificultad: baja
-peso_examen: 1
 tipo: Cálculo de términos de una recurrencia
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § II.1 «Sucesiones numéricas», ejercicio 2 (pág. 87)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § II.1 Sucesiones numéricas: Cinco primeros términos de dos sucesiones recurrentes

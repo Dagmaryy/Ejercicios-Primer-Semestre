@@ -3,17 +3,8 @@ id: ANA-EXH-E206
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Teorema de Lagrange y comparación de funciones
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Mundial (Extraordinario) de Análisis Matemático II, curso 2009-2010 (colección «Pruebas diana»)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Mundial 2009-2010, ejercicio 6: Si f' > g' y f(a) = g(a), comparación de f y g

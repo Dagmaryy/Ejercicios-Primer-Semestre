@@ -3,17 +3,8 @@ id: ANA-CON-E06
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad en un intervalo
-dificultad: alta
-peso_examen: 1
 tipo: Análisis de continuidad
 fuente: Clase 7 de ejercicios, ejercicio 6
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 7, ejercicio 6: Continuidad de una función a trozos en [-2, 5]

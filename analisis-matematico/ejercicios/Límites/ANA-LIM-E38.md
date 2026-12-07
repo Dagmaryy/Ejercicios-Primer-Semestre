@@ -3,17 +3,8 @@ id: ANA-LIM-E38
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Límite fundamental algebraico y asíntota oblicua
-dificultad: alta
-peso_examen: 1
 tipo: Cálculo de límite
 fuente: Clase 6 de ejercicios, ejercicio 6
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 6, ejercicio 6: Parámetros para que un límite valga 0, q ≠ 0 o ∞

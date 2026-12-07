@@ -3,17 +3,8 @@ id: ANA-EXJ-E115
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Verdadero o falso: composición de límites, imagen de un abierto, una desigualdad con coseno y subsucesión de $\operatorname{sen} n_k$
-dificultad: alta
-peso_examen: 2
 tipo: Ejercicio de examen
 fuente: Examen Intrasemestral (1er TCC) de Análisis Matemático I, curso 2003-2004 (colección «de Jaime»), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # 1er TCC 2003-2004, ej. 2: Verdadero o falso (composición de límites, abiertos, desigualdad y $\operatorname{sen} n_k$)

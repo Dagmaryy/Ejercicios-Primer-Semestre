@@ -3,17 +3,8 @@ id: ANA-TOM1-E73
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesiones acotadas, infinitesimales e infinitamente grandes
-dificultad: media
-peso_examen: 1
 tipo: Clasificación de sucesiones
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § II.2 «Sucesiones acotadas, no acotadas, infinitesimales e infinitamente grandes», ejercicio 1 (pág. 92)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § II.2 Sucesiones acotadas e infinitesimales: ¿Infinitamente grande, infinitesimal, acotada o no acotada?

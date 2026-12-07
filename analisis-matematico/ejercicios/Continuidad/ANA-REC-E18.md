@@ -3,17 +3,8 @@ id: ANA-REC-E18
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad y derivabilidad de una función a trozos
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Tercera Convocatoria de Análisis Matemático I (curso 2024-2025), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tercera Convocatoria 2024-2025, ejercicio 2: Continuidad y derivabilidad de una función a trozos

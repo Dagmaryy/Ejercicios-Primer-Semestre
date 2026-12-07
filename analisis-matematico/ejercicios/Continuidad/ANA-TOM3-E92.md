@@ -3,17 +3,8 @@ id: ANA-TOM3-E92
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Teorema del valor medio
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo V «Continuidad», ejercicios y problemas complementarios, ejercicio 16 (pág. 315)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Cap. V, complementarios: $f(\xi) = \frac{1}{n}(f(x_1) + \ldots + f(x_n))$

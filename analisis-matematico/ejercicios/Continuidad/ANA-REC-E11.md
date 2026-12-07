@@ -3,17 +3,8 @@ id: ANA-REC-E11
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad, clasificación de discontinuidades, asíntotas y esbozo de una función a trozos
-dificultad: alta
-peso_examen: 2
 tipo: Ejercicio de examen
 fuente: Examen Intrasemestral 1 de Análisis Matemático I (Curso 2022, Variante A, según el encabezado de la foto), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Intrasemestral 1, Curso 2022, Variante A, ejercicio 2: Continuidad y esbozo de una función a trozos

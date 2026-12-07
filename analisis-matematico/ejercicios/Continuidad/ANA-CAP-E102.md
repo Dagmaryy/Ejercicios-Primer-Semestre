@@ -3,17 +3,8 @@ id: ANA-CAP-E102
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad de funciones
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Colección de ejercicios del Capítulo 2 «Funciones y sus límites. Continuidad de funciones de una variable» (1ro de abril de 2022), epígrafe 2.3 «Continuidad de funciones de variable real», ejercicio 31
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Capítulo 2, ep. 2.3, ejercicio 31: Sean $n$ un número natural par y $P(x) = x^n + a_1 x^{n-1} + \cdots + a_{n-1} x + a_n$ con $a_n < 0$. Demuestra que $P(x) = 0$ tiene al menos dos raíces reales

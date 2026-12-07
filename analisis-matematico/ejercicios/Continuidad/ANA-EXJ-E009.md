@@ -3,17 +3,8 @@ id: ANA-EXJ-E009
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Límite de una función por sucesiones
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Final de Análisis Matemático I, curso 1999-2000 (colección «de Jaime»), ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Final 1999-2000, ej. 3: Existencia del límite por la vía sucesional

@@ -3,17 +3,8 @@ id: ANA-COM-E27
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesiones infinitamente grandes
-dificultad: media
-peso_examen: 1
 tipo: Pregunta de comprobación
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo II, pregunta de comprobación 7 (pág. 136)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Capítulo II: Toda sucesión infinitamente grande no es convergente

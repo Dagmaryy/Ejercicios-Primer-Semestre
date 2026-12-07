@@ -3,17 +3,8 @@ id: ANA-EXJ-E002
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesiones: límite de una potencia $n$-ésima
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Parcial (1er TCC) de Análisis Matemático I, curso 1999-2000 (colección «de Jaime»), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Parcial 1999-2000, ej. 2: Límite de $\left(\frac{2n+3}{2n+1}\right)^n$

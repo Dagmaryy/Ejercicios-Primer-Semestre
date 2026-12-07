@@ -3,17 +3,8 @@ id: ANA-TOM1-E60
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Ejercicios complementarios del Capítulo I
-dificultad: alta
-peso_examen: 1
 tipo: Cálculo de supremo e ínfimo
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo I, «Ejercicios y problemas complementarios», ejercicio 7 (pág. 75)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Capítulo I, complementarios: Supremo e ínfimo de dieciocho conjuntos

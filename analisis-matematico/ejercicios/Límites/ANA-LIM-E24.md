@@ -3,17 +3,8 @@ id: ANA-LIM-E24
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Repaso del Tema I
-dificultad: alta
-peso_examen: 1
 tipo: Verdadero o falso
 fuente: Clases prácticas Tema 1, clase práctica 6, ejercicio 5
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase práctica 6, ejercicio 5: Verdadero o falso: repaso del Tema I

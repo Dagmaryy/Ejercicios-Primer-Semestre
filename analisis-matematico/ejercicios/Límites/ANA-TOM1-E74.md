@@ -3,17 +3,8 @@ id: ANA-TOM1-E74
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesiones infinitesimales: la definición con ε y N
-dificultad: baja
-peso_examen: 1
 tipo: Aplicación de la definición de infinitesimal
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § II.2 «Sucesiones acotadas, no acotadas, infinitesimales e infinitamente grandes», ejercicio 2 (pág. 92)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § II.2 Sucesiones acotadas e infinitesimales: Tabla de N para cada ε en dos infinitesimales

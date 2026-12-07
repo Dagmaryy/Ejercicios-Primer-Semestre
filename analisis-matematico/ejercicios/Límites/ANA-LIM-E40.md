@@ -3,17 +3,8 @@ id: ANA-LIM-E40
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Definición de límite de una función según Cauchy
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Clase 6 de ejercicios, trabajo independiente, ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 6, trabajo independiente, ejercicio 1: Más límites por la definición de Cauchy

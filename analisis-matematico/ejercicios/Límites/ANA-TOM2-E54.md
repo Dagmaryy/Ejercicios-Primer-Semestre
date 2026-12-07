@@ -3,17 +3,8 @@ id: ANA-TOM2-E54
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Series numéricas
-dificultad: alta
-peso_examen: 1
 tipo: Demostración
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo III, epígrafe §III.3 «Series de términos positivos», ejercicio 4 (pág. 172)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, §III.3: La sucesión definida por $2a_{n+1} = a_n + \sqrt{a_n^2 + \epsilon_n}$

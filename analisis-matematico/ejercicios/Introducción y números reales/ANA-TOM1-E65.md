@@ -3,17 +3,8 @@ id: ANA-TOM1-E65
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Ejercicios complementarios del Capítulo I
-dificultad: alta
-peso_examen: 1
 tipo: Potencia del continuo y puntos de acumulación
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo I, «Ejercicios y problemas complementarios», ejercicio 12 (pág. 76)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Capítulo I, complementarios: Decimales con cifras 0 o 1: la potencia de R

@@ -3,17 +3,8 @@ id: ANA-TOM1-E67
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Ejercicios complementarios del Capítulo I
-dificultad: alta
-peso_examen: 1
 tipo: Conjuntos cerrados y abiertos
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo I, «Ejercicios y problemas complementarios», ejercicio 14 (pág. 76)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Capítulo I, complementarios: ¿Cerrados, abiertos o ninguna de las dos cosas?

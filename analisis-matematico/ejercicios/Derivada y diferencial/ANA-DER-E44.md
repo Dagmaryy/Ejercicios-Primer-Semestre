@@ -3,17 +3,8 @@ id: ANA-DER-E44
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Teoremas básicos del cálculo diferencial
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Colección de ejercicios del Capítulo 3 «Derivada y diferencial» (18 de marzo de 2022), epígrafe 3.3 «Teoremas básicos del Cálculo Diferencial», ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Capítulo 3, ep. 3.3, ejercicio 3: Dada la ecuación 𝑥 3𝑥 = 1

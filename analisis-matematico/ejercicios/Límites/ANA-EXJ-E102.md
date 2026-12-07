@@ -3,17 +3,8 @@ id: ANA-EXJ-E102
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesión recurrente $x_{n+1} = x_n(1 - x_n)$: monotonía, acotación y límite
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Extraordinario de Análisis Matemático I, curso 2002-2003 (colección «de Jaime»), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Extraordinario 2002-2003, ej. 1: Sucesión recurrente $x_{n+1} = x_n(1 - x_n)$

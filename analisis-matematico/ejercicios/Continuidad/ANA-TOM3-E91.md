@@ -3,17 +3,8 @@ id: ANA-TOM3-E91
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Propiedad de los valores intermedios
-dificultad: media
-peso_examen: 1
 tipo: Análisis
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo V «Continuidad», ejercicios y problemas complementarios, ejercicio 15 (pág. 315)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Cap. V, complementarios: Una discontinua que toma todos los valores intermedios

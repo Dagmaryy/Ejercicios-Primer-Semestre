@@ -3,17 +3,8 @@ id: ANA-DER-E79
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Trazado del gráfico de una función
-dificultad: media
-peso_examen: 1
 tipo: Representación gráfica
 fuente: Colección de ejercicios del Capítulo 3 «Derivada y diferencial» (18 de marzo de 2022), epígrafe 3.4 «Trazado del gráfico de una función», ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Capítulo 3, ep. 3.4, ejercicio 1: Represente gráficamente las siguientes funciones

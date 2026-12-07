@@ -3,17 +3,8 @@ id: ANA-COM-E60
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Límites laterales y al infinito
-dificultad: media
-peso_examen: 1
 tipo: Pregunta de comprobación
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo IV, pregunta de comprobación 7 (pág. 237)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Capítulo IV: Límites laterales y límites al infinito

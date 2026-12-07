@@ -3,17 +3,8 @@ id: ANA-EXJ-E203
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Límites en el infinito y existencia de un cero
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Final (Ciencia de la Computación) de Análisis Matemático I, curso 2005-2006 (colección «de Jaime»), ejercicio IV
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Final Computación 2005-2006, ejercicio IV: $f(x) = x^5 + g(x)$ con $g(x)/x^5 	o 0$

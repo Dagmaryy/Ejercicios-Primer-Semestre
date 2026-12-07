@@ -3,17 +3,8 @@ id: ANA-TOM2-E18
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Subsucesiones
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo II, epígrafe §II.7 «Puntos de acumulación y sucesiones», ejercicio 6 (pág. 129)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, §II.7: Convergencia a partir de dos subsucesiones

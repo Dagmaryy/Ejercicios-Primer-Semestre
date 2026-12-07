@@ -3,17 +3,8 @@ id: ANA-COM-E61
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Límite de una función según Cauchy
-dificultad: media
-peso_examen: 1
 tipo: Pregunta de comprobación
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo IV, pregunta de comprobación 8 (pág. 237)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Capítulo IV: Definición de límite según Cauchy y equivalencia con Heine

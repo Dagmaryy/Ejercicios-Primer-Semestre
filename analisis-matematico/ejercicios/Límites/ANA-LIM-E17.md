@@ -3,17 +3,8 @@ id: ANA-LIM-E17
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Suma de series numéricas
-dificultad: media
-peso_examen: 1
 tipo: Cálculo de suma de serie
 fuente: Clases prácticas Tema 1, clase práctica 5, ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase práctica 5, ejercicio 2: Suma de dos series

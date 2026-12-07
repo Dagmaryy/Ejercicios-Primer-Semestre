@@ -3,17 +3,8 @@ id: ANA-DER-E31
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Concepto de derivada
-dificultad: baja
-peso_examen: 1
 tipo: Ejercicio con asistente computacional
 fuente: Colección de ejercicios del Capítulo 3 «Derivada y diferencial» (18 de marzo de 2022), epígrafe 3.1 «Concepto de derivada de una función de variable real. Propiedades», ejercicio 31
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Capítulo 3, ep. 3.1, ejercicio 31: Halla 𝑓 2020 0 si 𝑓 𝑥 = , 0<𝑥<1

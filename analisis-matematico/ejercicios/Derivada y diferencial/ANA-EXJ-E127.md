@@ -3,17 +3,8 @@ id: ANA-EXJ-E127
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Función derivable en $(a,b)$ con límites iguales en los extremos: existe $x_0$ con $f'(x_0) = 0$
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Final de Análisis Matemático I, curso 2003-2004 (colección «de Jaime»), ejercicio 4
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Final 2003-2004, ej. 4: Si $\lim_{x\to a^+} f(x) = \lim_{x\to b^-} f(x) = l$, existe $x_0$ con $f'(x_0) = 0$

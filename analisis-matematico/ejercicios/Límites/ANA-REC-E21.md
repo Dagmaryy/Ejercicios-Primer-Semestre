@@ -3,17 +3,8 @@ id: ANA-REC-E21
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesión recurrente con un parámetro
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Extraordinario de Análisis Matemático I (Curso 2024, según el encabezado de la foto), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Extraordinario, Curso 2024, ejercicio 1: Límite de la sucesión recurrente xₙ₊₁ = xₙ(1 + h(1 − xₙ))

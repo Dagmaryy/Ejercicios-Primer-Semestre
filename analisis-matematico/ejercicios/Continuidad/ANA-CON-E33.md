@@ -3,17 +3,8 @@ id: ANA-CON-E33
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Teorema de Bolzano
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Clase 10 de ejercicios, ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 10, ejercicio 3: Existencia de un cero con un límite en −∞

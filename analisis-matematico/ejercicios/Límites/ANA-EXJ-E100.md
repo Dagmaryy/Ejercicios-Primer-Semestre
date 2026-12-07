@@ -3,17 +3,8 @@ id: ANA-EXJ-E100
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Verdadero o falso: números reales, sucesiones y puntos de acumulación (Batería A)
-dificultad: media
-peso_examen: 2
 tipo: Ejercicio de examen
 fuente: Examen Parcial (1er TCC, Batería A) de Análisis Matemático I, curso 2002-2003 (colección «de Jaime»), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # 1er TCC 2002-2003, Batería A: Verdadero o falso (racional+irracional, monotonía, sucesión infinitamente grande, puntos de acumulación e intervalos encajados)

@@ -3,17 +3,8 @@ id: ANA-TOM3-E74
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad uniforme
-dificultad: alta
-peso_examen: 1
 tipo: Demostración
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § V.9 «Concepto continuidad uniforme», ejercicios para el trabajo independiente, ejercicio 5 (pág. 310)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § V.9: Extensión continua a $[a, b]$ y continuidad uniforme

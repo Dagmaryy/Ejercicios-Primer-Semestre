@@ -3,17 +3,8 @@ id: ANA-LIM-E12
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesiones monótonas y criterio del cociente
-dificultad: media
-peso_examen: 1
 tipo: Análisis de convergencia
 fuente: Clases prácticas Tema 1, clase práctica 4, ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase práctica 4, ejercicio 3: Convergencia de 5^n/(n+5)!

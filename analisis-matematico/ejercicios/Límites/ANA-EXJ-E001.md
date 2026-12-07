@@ -3,17 +3,8 @@ id: ANA-EXJ-E001
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesiones: convergencia de una sucesión con coseno
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Parcial (1er TCC) de Análisis Matemático I, curso 1999-2000 (colección «de Jaime»), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Parcial 1999-2000, ej. 1: Convergencia de $x_n$ con $\cos n\pi$

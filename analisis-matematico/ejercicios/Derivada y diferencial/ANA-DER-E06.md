@@ -3,17 +3,8 @@ id: ANA-DER-E06
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Concepto de derivada
-dificultad: alta
-peso_examen: 1
 tipo: Cálculo
 fuente: Colección de ejercicios del Capítulo 3 «Derivada y diferencial» (18 de marzo de 2022), epígrafe 3.1 «Concepto de derivada de una función de variable real. Propiedades», ejercicio 6
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Capítulo 3, ep. 3.1, ejercicio 6: Calcula la primera derivada de las siguientes funciones

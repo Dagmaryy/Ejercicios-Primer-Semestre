@@ -3,17 +3,8 @@ id: ANA-TOM3-E08
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Cálculo de límites
-dificultad: media
-peso_examen: 1
 tipo: Cálculo
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § IV.3 «Definición de límite de una función según Heine», ejercicios para el trabajo independiente, ejercicio 1 (pág. 219)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § IV.3: Doce límites por propiedades aritméticas o cambio de variable

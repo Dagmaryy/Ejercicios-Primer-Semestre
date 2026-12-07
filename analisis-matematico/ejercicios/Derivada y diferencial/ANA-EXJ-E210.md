@@ -3,17 +3,8 @@ id: ANA-EXJ-E210
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Optimización: círculo y cuadrado con 4 m de alambre (área máxima)
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Final de Análisis Matemático I, curso 2006-2007 (colección «de Jaime»), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Final 2006-2007 (segundo examen), ejercicio 1: Círculo y cuadrado con 4 metros de alambre, área total máxima

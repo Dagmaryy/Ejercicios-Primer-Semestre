@@ -3,17 +3,8 @@ id: ANA-CON-E01
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad en un punto y continuidad lateral
-dificultad: media
-peso_examen: 1
 tipo: Análisis de continuidad
 fuente: Clase 7 de ejercicios, ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 7, ejercicio 1: Continuidad y continuidad lateral en los puntos indicados

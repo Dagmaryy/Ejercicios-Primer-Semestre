@@ -3,17 +3,8 @@ id: ANA-TOM2-E50
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Series numéricas
-dificultad: alta
-peso_examen: 1
 tipo: Análisis de una demostración
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo III, epígrafe §III.2 «Propiedades generales de las series numéricas», ejercicio 2 (pág. 158)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, §III.2: Encuentre el error en la «demostración» de que toda serie converge a cualquier $S$

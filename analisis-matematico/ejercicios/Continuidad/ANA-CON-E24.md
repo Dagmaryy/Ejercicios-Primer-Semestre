@@ -3,17 +3,8 @@ id: ANA-CON-E24
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Discontinuidades esenciales y conservación del signo
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Clase 8 de ejercicios, estudio independiente, ejercicio 4
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 8, estudio independiente, ejercicio 4: Discontinuidad esencial y conservación del signo

@@ -3,17 +3,8 @@ id: ANA-LIM-E01
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesiones infinitesimales, infinitamente grandes y acotadas
-dificultad: media
-peso_examen: 1
 tipo: Clasificación de sucesiones
 fuente: Clases prácticas Tema 1, clase práctica 2, ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase práctica 2, ejercicio 1: ¿Infinitamente grande, infinitesimal, acotada o no acotada?

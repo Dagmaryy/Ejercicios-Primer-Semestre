@@ -3,17 +3,8 @@ id: ANA-LIM-E42
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Esbozo de gráfico a partir de valores y límites
-dificultad: media
-peso_examen: 1
 tipo: Esbozo de gráfico
 fuente: Clase 6 de ejercicios, trabajo independiente, ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 6, trabajo independiente, ejercicio 3: Esbozo de gráfico (trabajo independiente)

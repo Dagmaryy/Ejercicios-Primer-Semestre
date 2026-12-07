@@ -3,17 +3,8 @@ id: ANA-EXA-E01
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesiones monótonas y acotadas (método de Herón)
-dificultad: alta
-peso_examen: 3
 tipo: Demostración
 fuente: Examen Extraordinario de Análisis Matemático I (curso 2024-2025), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Extraordinario 2024-2025, ejercicio 1: Sucesión de Herón para $\sqrt{2}$

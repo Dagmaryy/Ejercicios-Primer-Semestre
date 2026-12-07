@@ -3,17 +3,8 @@ id: ANA-CON-E20
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Dominio y puntos de discontinuidad
-dificultad: media
-peso_examen: 1
 tipo: Análisis de continuidad
 fuente: Clase 8 de ejercicios, ejercicio 6
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 8, ejercicio 6: Dominio y discontinuidades de 1/ln|x − 2|

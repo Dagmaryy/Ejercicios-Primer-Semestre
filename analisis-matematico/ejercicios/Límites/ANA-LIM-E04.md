@@ -3,17 +3,8 @@ id: ANA-LIM-E04
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Monotonía de sucesiones
-dificultad: baja
-peso_examen: 1
 tipo: Análisis de sucesiones
 fuente: Clases prácticas Tema 1, clase práctica 2, ejercicio 4
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase práctica 2, ejercicio 4: Monotonía de tres sucesiones

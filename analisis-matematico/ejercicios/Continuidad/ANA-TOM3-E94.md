@@ -3,17 +3,8 @@ id: ANA-TOM3-E94
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Punto más próximo al gráfico
-dificultad: alta
-peso_examen: 1
 tipo: Demostración
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo V «Continuidad», ejercicios y problemas complementarios, ejercicio 18 (pág. 316)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Cap. V, complementarios: El punto del gráfico más próximo a $P(x, 0)$

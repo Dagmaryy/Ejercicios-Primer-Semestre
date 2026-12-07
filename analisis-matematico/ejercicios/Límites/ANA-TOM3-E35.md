@@ -3,17 +3,8 @@ id: ANA-TOM3-E35
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Función de Dirichlet
-dificultad: alta
-peso_examen: 1
 tipo: Demostración
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo IV «Funciones y sus límites», ejercicios y problemas complementarios, ejercicio 16 (pág. 241)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Cap. IV, complementarios: La función de Dirichlet como límite iterado

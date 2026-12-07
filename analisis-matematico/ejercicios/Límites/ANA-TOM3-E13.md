@@ -3,17 +3,8 @@ id: ANA-TOM3-E13
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Definición de Cauchy (ε–δ)
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § IV.5 «Definición de límite de una función según Cauchy», ejercicios para el trabajo independiente, ejercicio 1 (pág. 232)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § IV.5: Cuatro límites probados con la definición de Cauchy

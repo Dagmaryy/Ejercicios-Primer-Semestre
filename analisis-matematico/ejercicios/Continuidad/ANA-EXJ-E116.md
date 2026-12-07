@@ -3,17 +3,8 @@ id: ANA-EXJ-E116
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Funciones continuas con el mismo supremo: igualdad de $f^5 - 3f^3 + 7f$ y $g^5 - 3g^3 + 7g$ en un punto
-dificultad: alta
-peso_examen: 2
 tipo: Ejercicio de examen
 fuente: Examen Intrasemestral (1er TCC) de Análisis Matemático I, curso 2003-2004 (colección «de Jaime»), ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # 1er TCC 2003-2004, ej. 3: Si $\sup f = \sup g$, existe $t$ con $f^5(t) - 3f^3(t) + 7f(t) = g^5(t) - 3g^3(t) + 7g(t)$

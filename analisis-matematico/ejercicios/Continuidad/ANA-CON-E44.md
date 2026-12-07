@@ -3,17 +3,8 @@ id: ANA-CON-E44
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Teoremas de Weierstrass: acotación y extremos
-dificultad: media
-peso_examen: 1
 tipo: Análisis de acotación y extremos
 fuente: Clase 10 de ejercicios, estudio independiente, ejercicio 6
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 10, estudio independiente, ejercicio 6: Acotación y extremos: x² y la parte entera

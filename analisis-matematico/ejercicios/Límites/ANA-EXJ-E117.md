@@ -3,17 +3,8 @@ id: ANA-EXJ-E117
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Cálculo de tres límites: cociente con senos, $(\cos\sqrt{x})^{1/x}$ y $1/x^2 - \cot^2 x$
-dificultad: media
-peso_examen: 2
 tipo: Ejercicio de examen
 fuente: Examen Intrasemestral (2do TCC) de Análisis Matemático I, curso 2003-2004 (colección «de Jaime»), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # 2do TCC 2003-2004, ej. 1: Calcule tres límites

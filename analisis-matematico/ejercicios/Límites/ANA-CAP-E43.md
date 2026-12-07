@@ -3,17 +3,8 @@ id: ANA-CAP-E43
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesiones numéricas
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Colección de ejercicios del Capítulo 1 «Introducción al Análisis Matemático» (1ro de abril de 2022), epígrafe 1.2 «Sucesiones numéricas», ejercicio 36
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Capítulo 1, ep. 1.2, ejercicio 36: Sea $\{x_n\}$ y supongamos que existen $\rho \in (0,1)$ y $N_0 \in \mathbb{N}$, tales que $\forall n \geq N_0$ se cumple que $|x_{n+1}| \leq \rho\,|x_n|$

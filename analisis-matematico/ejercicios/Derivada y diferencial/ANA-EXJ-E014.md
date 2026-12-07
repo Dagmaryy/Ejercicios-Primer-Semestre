@@ -3,17 +3,8 @@ id: ANA-EXJ-E014
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Aplicaciones de la derivada: distancia mínima a una parábola
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Intrasemestral (1er TCC), Batería A de Análisis Matemático I, curso 2000-2001 (colección «de Jaime»), ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # 1er TCC 2000-2001 (Bat. A), ej. 3: Puntos de $y = 4 - x^2$ más cercanos a $(0, 2)$

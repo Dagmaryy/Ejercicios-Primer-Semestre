@@ -3,17 +3,8 @@ id: ANA-TOM1-E69
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesiones numéricas: término general
-dificultad: baja
-peso_examen: 1
 tipo: Hallar el término general
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § II.1 «Sucesiones numéricas», ejercicio 1 (pág. 87)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § II.1 Sucesiones numéricas: Término general a partir de los primeros términos

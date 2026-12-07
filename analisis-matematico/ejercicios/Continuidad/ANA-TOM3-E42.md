@@ -3,17 +3,8 @@ id: ANA-TOM3-E42
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Aplicación: error de medición
-dificultad: media
-peso_examen: 1
 tipo: Aplicación
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § V.1 «Concepto de continuidad», ejercicios para el trabajo independiente, ejercicio 5 (pág. 253)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § V.1: Error al medir la arista de un cubo

@@ -3,17 +3,8 @@ id: ANA-EXJ-E010
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Teoremas del valor medio: anulación de la derivada
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Final de Análisis Matemático I, curso 1999-2000 (colección «de Jaime»), ejercicio 6
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Final 1999-2000, ej. 6: La derivada se anula en algún punto de $(1, 4)$

@@ -3,17 +3,8 @@ id: ANA-REC-E10
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Convergencia de la sucesión n!/n^n
-dificultad: media
-peso_examen: 2
 tipo: Ejercicio de examen
 fuente: Examen Intrasemestral 1 de Análisis Matemático I (Curso 2022, Variante A, según el encabezado de la foto), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Intrasemestral 1, Curso 2022, Variante A, ejercicio 1: Convergencia y límite de n!/n^n

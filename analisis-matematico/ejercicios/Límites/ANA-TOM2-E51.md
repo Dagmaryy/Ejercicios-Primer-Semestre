@@ -3,17 +3,8 @@ id: ANA-TOM2-E51
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Series numéricas
-dificultad: media
-peso_examen: 1
 tipo: Criterios de convergencia
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo III, epígrafe §III.3 «Series de términos positivos», ejercicio 1 (pág. 171)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, §III.3: Determine si las series son o no convergentes (19 incisos)

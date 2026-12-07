@@ -3,17 +3,8 @@ id: ANA-LIM-E44
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Existencia de límites potencial-exponenciales
-dificultad: alta
-peso_examen: 1
 tipo: Cálculo de límite
 fuente: Clase 8 de ejercicios, ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 8, ejercicio 1: Existencia de límites potencial-exponenciales

@@ -3,17 +3,8 @@ id: ANA-REC-E14
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Teorema de Bolzano: intersección de una curva continua con una recta
-dificultad: media
-peso_examen: 3
 tipo: Demostración
 fuente: Examen Final de Análisis Matemático I (curso 2024-2025), ejercicio 4
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Final 2024-2025, ejercicio 4: Una curva continua intersecta a la recta por dos puntos en semiplanos opuestos

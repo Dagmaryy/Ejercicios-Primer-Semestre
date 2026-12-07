@@ -3,17 +3,8 @@ id: ANA-TOM2-E34
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Límites parciales
-dificultad: alta
-peso_examen: 1
 tipo: Construcción de ejemplos
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo II, Ejercicios y problemas complementarios, ejercicio 8 (pág. 139)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Complementarios Cap. II: Construya sucesiones con límites parciales dados

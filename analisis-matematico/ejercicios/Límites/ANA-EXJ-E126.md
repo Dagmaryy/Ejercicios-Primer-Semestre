@@ -3,17 +3,8 @@ id: ANA-EXJ-E126
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Carácter de la serie $\sum n F(1/n)$ con $F$ definida por una integral
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Final de Análisis Matemático I, curso 2003-2004 (colección «de Jaime»), ejercicio 3, inciso c)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Final 2003-2004, ej. 3 c): Carácter de la serie $\sum n F\left(\frac{1}{n}\right)$

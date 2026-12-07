@@ -3,17 +3,8 @@ id: ANA-TOM1-E24
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Diferencia simétrica (complementarios)
-dificultad: alta
-peso_examen: 1
 tipo: Demostración de identidades conjuntuales
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Preliminares, «Ejercicios y problemas complementarios», ejercicio 6 (pág. 35)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Preliminares, complementarios: Propiedades de la diferencia simétrica

@@ -3,17 +3,8 @@ id: ANA-EXJ-E417
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Conjunto definido por una desigualdad con valor absoluto: supremo, ínfimo y puntos de acumulación
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen TCC 1 de Análisis Matemático I, curso 2012-2013 (colección «de Jaime»), BAT B, ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # TCC 1 2012-2013 BAT B, ejercicio 1: Análisis del conjunto B = {x : |(x−2)/(x+4)| ≥ 2}

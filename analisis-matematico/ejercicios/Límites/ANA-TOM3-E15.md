@@ -3,17 +3,8 @@ id: ANA-TOM3-E15
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Conservación del signo
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § IV.5 «Definición de límite de una función según Cauchy», ejercicios para el trabajo independiente, ejercicio 3 (pág. 233)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § IV.5: Conservación del signo y paso al límite en desigualdades

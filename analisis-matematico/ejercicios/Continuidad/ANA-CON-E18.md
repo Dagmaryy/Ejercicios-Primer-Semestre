@@ -3,17 +3,8 @@ id: ANA-CON-E18
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad lateral y acotación local
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Clase 8 de ejercicios, ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 8, ejercicio 3: Continuidad lateral implica acotación local

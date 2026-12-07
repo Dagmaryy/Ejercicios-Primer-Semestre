@@ -3,17 +3,8 @@ id: ANA-TOM3-E10
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Paso al límite en desigualdades
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § IV.3 «Definición de límite de una función según Heine», ejercicios para el trabajo independiente, ejercicio 3 (pág. 220)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § IV.3: Si $f(x) \leqslant g(x)$, entonces $l \leqslant l'$

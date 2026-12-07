@@ -3,17 +3,8 @@ id: ANA-EXJ-E018
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Series numéricas: batería Verdadero/Falso
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Intrasemestral (2do TCC), Batería A de Análisis Matemático I, curso 2000-2001 (colección «de Jaime»), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # 2do TCC 2000-2001 (Bat. A), ej. 2: Verdadero o falso sobre series

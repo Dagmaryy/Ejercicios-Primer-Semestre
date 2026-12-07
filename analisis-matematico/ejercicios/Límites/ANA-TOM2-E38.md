@@ -3,17 +3,8 @@ id: ANA-TOM2-E38
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Límite superior e inferior
-dificultad: alta
-peso_examen: 1
 tipo: Demostración y cálculo
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo II, Ejercicios y problemas complementarios, ejercicio 12 (pág. 139)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Complementarios Cap. II: Límite superior y límite inferior de una sucesión acotada

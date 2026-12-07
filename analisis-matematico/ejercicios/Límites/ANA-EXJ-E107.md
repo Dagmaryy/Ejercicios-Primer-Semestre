@@ -3,17 +3,8 @@ id: ANA-EXJ-E107
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesión de sumas parciales de $1/k!$: monotonía, acotación y convergencia
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Final de Análisis Matemático I, curso 2002-2003 (colección «de Jaime»), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Final 2002-2003, ej. 1: La sucesión $a_n = \sum_{k=1}^{n} \frac{1}{k!}$ es convergente

@@ -3,17 +3,8 @@ id: ANA-EXD-E13
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Límites en el infinito y signo de una función
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Trabajo de Control de Análisis Matemático I, Tema II (curso 2009-2010), Batería A, ejercicio 4 (colección de exámenes históricos)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # TCC Tema II 2009-2010, Batería A, ejercicio 4: Signo de un cociente con senos para $x$ grande

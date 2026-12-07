@@ -3,17 +3,8 @@ id: ANA-TOM3-E44
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad de funciones a trozos
-dificultad: media
-peso_examen: 1
 tipo: Análisis
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § V.2 «Propiedades elementales de las funciones continuas y continuidad de las funciones elementales», ejercicios para el trabajo independiente, ejercicio 2 (pág. 260)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § V.2: Continuidad de cinco funciones

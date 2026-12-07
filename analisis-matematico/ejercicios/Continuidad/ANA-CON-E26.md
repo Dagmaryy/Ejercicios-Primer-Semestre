@@ -3,17 +3,8 @@ id: ANA-CON-E26
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad en un punto y propiedades locales
-dificultad: alta
-peso_examen: 1
 tipo: Análisis de continuidad
 fuente: Clase 9 de ejercicios, ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 9, ejercicio 3: Continuidad en 0 de una función a trozos

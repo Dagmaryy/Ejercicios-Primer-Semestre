@@ -3,17 +3,8 @@ id: ANA-COM-E75
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Función inversa
-dificultad: media
-peso_examen: 1
 tipo: Pregunta de comprobación
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo V, pregunta de comprobación 12 (pág. 311)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Capítulo V: Defina función inversa y demuestre su teorema

@@ -3,17 +3,8 @@ id: ANA-CAP-E34
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesiones numéricas
-dificultad: alta
-peso_examen: 1
 tipo: Ejercicio teórico-práctico
 fuente: Colección de ejercicios del Capítulo 1 «Introducción al Análisis Matemático» (1ro de abril de 2022), epígrafe 1.2 «Sucesiones numéricas», ejercicio 27
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Capítulo 1, ep. 1.2, ejercicio 27: Dada la sucesión $x_n = \frac{n!}{(2n+1)!!}$, $n \in \mathbb{N}$

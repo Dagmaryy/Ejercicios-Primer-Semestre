@@ -3,17 +3,8 @@ id: ANA-DER-E50
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Teoremas básicos del cálculo diferencial
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Colección de ejercicios del Capítulo 3 «Derivada y diferencial» (18 de marzo de 2022), epígrafe 3.3 «Teoremas básicos del Cálculo Diferencial», ejercicio 9
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Capítulo 3, ep. 3.3, ejercicio 9: Demuestra que ∀𝑥 > 0 se cumple que 0 < ln 𝑥

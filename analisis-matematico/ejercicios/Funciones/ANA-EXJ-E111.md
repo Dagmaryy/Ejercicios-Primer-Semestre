@@ -3,17 +3,8 @@ id: ANA-EXJ-E111
 asignatura: Análisis Matemático
 tema: Funciones
 subtema: Función inversa de $f(x) = \ln \frac{x}{1+x}$
-dificultad: media
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Mundial (Extraordinario de Agosto) de Análisis Matemático I, curso 2002-2003 (colección «de Jaime»), ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Mundial 2002-2003, ej. 3: Función inversa de $f(x) = \ln \dfrac{x}{1+x}$

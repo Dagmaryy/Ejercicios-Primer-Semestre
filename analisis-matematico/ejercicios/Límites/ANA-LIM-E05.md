@@ -3,17 +3,8 @@ id: ANA-LIM-E05
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Sucesiones infinitesimales
-dificultad: baja
-peso_examen: 1
 tipo: Demostración
 fuente: Clases prácticas Tema 1, clase práctica 3, ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase práctica 3, ejercicio 1: El cuadrado de una infinitesimal es infinitesimal

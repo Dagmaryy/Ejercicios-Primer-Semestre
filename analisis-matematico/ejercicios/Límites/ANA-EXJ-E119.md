@@ -3,17 +3,8 @@ id: ANA-EXJ-E119
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Convergencia de tres sucesiones: un producto, una suma geométrica generalizada y $(-1)^n(1 + 1/n)$
-dificultad: alta
-peso_examen: 2
 tipo: Ejercicio de examen
 fuente: Trabajo de Control (TCC AMI) de Análisis Matemático I, curso 2003-2004 (colección «de Jaime»), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # TCC AMI 2003-2004, ej. 1: ¿Son convergentes las sucesiones $\{x_n\}$, $\{y_n\}$ y $\{z_n\}$?

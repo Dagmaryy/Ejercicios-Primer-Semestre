@@ -3,17 +3,8 @@ id: ANA-TOM1-E05
 asignatura: Análisis Matemático
 tema: Introducción y números reales
 subtema: Teoría de conjuntos: ecuaciones conjuntuales
-dificultad: alta
-peso_examen: 1
 tipo: Sistema de ecuaciones con conjuntos
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, § P.1 «Nociones y notaciones de la teoría de conjuntos», ejercicio 5 (pág. 16)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, § P.1 Conjuntos: Sistema de ecuaciones conjuntuales con diferencia

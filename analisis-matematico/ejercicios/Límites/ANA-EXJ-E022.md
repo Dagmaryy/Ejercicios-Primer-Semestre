@@ -3,17 +3,8 @@ id: ANA-EXJ-E022
 asignatura: Análisis Matemático
 tema: Límites
 subtema: Series numéricas: criterio de la integral (serie de Bertrand)
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Extraordinario de Análisis Matemático I, curso 2000-2001 (colección «de Jaime»), ejercicio 2 (a y b)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Extraordinario 2000-2001, ej. 2: Desigualdad con $\ln \ln n$ y la serie $\sum 1/(n \ln n)$

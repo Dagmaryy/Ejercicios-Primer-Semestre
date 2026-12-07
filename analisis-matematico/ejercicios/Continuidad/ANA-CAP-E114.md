@@ -3,17 +3,8 @@ id: ANA-CAP-E114
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Continuidad de funciones
-dificultad: media
-peso_examen: 1
 tipo: Demostración
 fuente: Colección de ejercicios del Capítulo 2 «Funciones y sus límites. Continuidad de funciones de una variable» (1ro de abril de 2022), epígrafe 2.3 «Continuidad de funciones de variable real», ejercicio 43
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Capítulo 2, ep. 2.3, ejercicio 43: Supongamos que $f(x)$ es una función continua en $[0, 1]$ y que su imagen es el intervalo $[0, 1]$. Demuestra que $f(x) = x$ para algún $x \in [0, 1]$

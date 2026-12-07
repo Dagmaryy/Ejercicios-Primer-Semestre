@@ -3,17 +3,8 @@ id: ANA-TOM3-E95
 asignatura: Análisis Matemático
 tema: Continuidad
 subtema: Valores a distancia $1/n$
-dificultad: alta
-peso_examen: 1
 tipo: Demostración
 fuente: Libro «Análisis Matemático I» (Sánchez Fernández), Tomo I, Capítulo V «Continuidad», ejercicios y problemas complementarios, ejercicio 19 (pág. 316)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Tomo I, Cap. V, complementarios: Si $f(0) = f(1)$, existe $x$ con $f(x) = f(x + 1/n)$
