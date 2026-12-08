@@ -3,17 +3,8 @@ id: ALG-EX2627-EF-E01
 asignatura: Álgebra
 tema: Polinomios y números complejos
 subtema: Restos de la división de polinomios
-dificultad: media
-peso_examen: 1
 tipo: Polinomios: restos de división
 fuente: Examen Final de Álgebra I, curso 2026-2027 (Ciencia de la Computación), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Final de Álgebra I 2026-2027, ejercicio 1: Restos al dividir un polinomio
