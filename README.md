@@ -1,7 +1,7 @@
-# Banco de Ejercicios — Comunidad Universitaria
+# Banco de Ejercicios 
 
 Bancos de ejercicios para estudiar y practicar, creados por y para estudiantes
-de primer año de Ciencia de Datos. La idea es que la comunidad universitaria
+de primer año de Ciencia de Datos y Ciencia de la Computación. La idea es que la comunidad universitaria
 aporte más ejercicios con el tiempo.
 
 ## Materias
@@ -9,7 +9,7 @@ aporte más ejercicios con el tiempo.
 - `logica/` — Lógica
 - `analisis-matematico/` — Análisis Matemático I
 - `programacion/` — Programación
-- `algebra/` — Álgebra (banco en creación)
+- `algebra/` — Álgebra
 
 Cada materia tiene dos carpetas:
 
