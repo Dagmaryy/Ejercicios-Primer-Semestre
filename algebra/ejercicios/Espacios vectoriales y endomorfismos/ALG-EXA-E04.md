@@ -31,6 +31,7 @@ Justifique todas sus respuestas.
 ## También aparece como
 
 - El mismo examen aparece en el paquete del curso 2024-2025 (2024-2025.zip) como «A1_EE_24-25.pdf» (Examen Extraordinario / 2ª Convocatoria de Álgebra I 2024-25); es el mismo documento, verificado por contenido el 2026-12-04.
+- El mismo ejercicio aparece también como ejercicio 5 del Examen Final de Álgebra I, curso 2022-2023; ver ALG-EX2223-EF-E05.
 
 ## Registro
 

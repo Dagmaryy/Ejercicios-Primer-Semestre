@@ -36,6 +36,10 @@ ii. Complete una base de $\mathbb{C}^2$–$\mathbb{R}$ a partir de la base halla
 
 (d) Sea $A$ la base encontrada en el inciso b y $B$ la base encontrada en el inciso c.i. Halle $P_{A \to B}$.
 
+## También aparece como
+
+- El mismo ejercicio aparece también como ejercicio 3 del Examen de Álgebra I, 3ra Convocatoria (Mundial), curso 2024-25; ver ALG-EX2425-EM-E03.
+
 ## Registro
 
 - Resultado:

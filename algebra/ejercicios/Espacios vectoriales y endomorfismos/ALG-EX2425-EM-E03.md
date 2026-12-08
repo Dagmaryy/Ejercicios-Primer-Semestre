@@ -32,6 +32,10 @@ b.2) Complete una base de $\mathbb{C}^2$–$\mathbb{R}$ espacio a partir de la b
 
 c. Halle el subespacio vectorial suplementario de $V$ en $\mathbb{C}^2$–$\mathbb{R}$ espacio. Expréselo de forma analítica.
 
+## También aparece como
+
+- El mismo ejercicio aparece también como ejercicio 3 del Examen Extraordinario de Álgebra I 2023; ver ALG-EX23-EE-E03.
+
 ## Registro
 
 - Resultado:

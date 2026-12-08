@@ -34,6 +34,10 @@ i. Halle la expresión analítica de la Imagen y del Kernel de $f$.
 
 ii. Halle una base de $\mathbb{R}_3[x]$ para la cual la matriz de $f$ en dicha base sea $B = \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{pmatrix}$.
 
+## También aparece como
+
+- El mismo ejercicio aparece también como ejercicio 4 del Examen Extraordinario de Álgebra I 2023; ver ALG-EX23-EE-E04.
+
 ## Registro
 
 - Resultado:

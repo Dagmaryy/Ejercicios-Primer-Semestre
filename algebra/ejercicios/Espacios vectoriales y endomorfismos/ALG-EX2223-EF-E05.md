@@ -26,6 +26,10 @@ Sea $V$ un $\mathbb{R}$-espacio vectorial de dimensión $n$. $B = \{u_1, u_2, \l
 
 5.2) Pruebe que $f$ es diagonalizable y calcule su forma diagonal, así como una base que diagonalice a $f$.
 
+## También aparece como
+
+- El mismo ejercicio aparece también como ejercicio 4 del Examen de Álgebra I, 2da Convocatoria 2024-25; ver ALG-EXA-E04.
+
 ## Registro
 
 - Resultado:

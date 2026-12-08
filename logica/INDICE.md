@@ -1,6 +1,6 @@
 # Banco de Lógica ordenado por temas y subtemas
 
-438 notas, 436 ejercicios únicos (verificado en disco el 2026-11-28). Dentro de cada tema, los ejercicios están agrupados por subtema; el título concreto de cada uno está en su nota. Las 29 notas de exámenes de los cursos 2016-2017 a 2020-2021 (LOG-EX16…, LOG-EX17…, LOG-EX18…, LOG-EX19…, LOG-EX20…) llegaron en el paquete de novedades y se incorporaron el 2026-11-27; ya están integradas en las tablas de sus temas y subtemas. Las 170 notas LOG-SMU (acertijos de Raymond Smullyan, «¿Cómo se llama este libro?», seleccionados por parecerse a los exámenes y CP) se incorporaron el 2026-11-28: 151 en «Lógica proposicional: lenguaje e interpretación» y 19 en «Deducción proposicional». El 2026-11-28 se desglosó además, pregunta a pregunta, la reserva de 33 documentos de examen (2016-2017 a 2025-2026): entraron 10 notas LOG-EX nuevas (versiones de examen de ejercicios del Compendio/CP que añaden un inciso de deducción o determinación) y se anotaron 34 apariciones más en notas ya existentes (24 ejercicios idénticos y 10 notas puente hacia la versión completa de examen). Una segunda entrega de la reserva (15 PDF de exámenes de Ciencia de la Computación, los controles parciales del curso 2007-2008 y dos colecciones de ejercicios en .doc) aportó 7 notas nuevas (5 de controles parciales, serie LOG-EX0708, y 2 de colecciones, serie LOG-COL) y 10 apariciones anotadas; los 15 PDF resultaron ser los mismos exámenes ya citados en el banco.
+446 notas, 444 ejercicios únicos (verificado en disco el 2026-12-08). Dentro de cada tema, los ejercicios están agrupados por subtema; el título concreto de cada uno está en su nota. Las 29 notas de exámenes de los cursos 2016-2017 a 2020-2021 (LOG-EX16…, LOG-EX17…, LOG-EX18…, LOG-EX19…, LOG-EX20…) llegaron en el paquete de novedades y se incorporaron el 2026-11-27; ya están integradas en las tablas de sus temas y subtemas. Las 170 notas LOG-SMU (acertijos de Raymond Smullyan, «¿Cómo se llama este libro?», seleccionados por parecerse a los exámenes y CP) se incorporaron el 2026-11-28: 151 en «Lógica proposicional: lenguaje e interpretación» y 19 en «Deducción proposicional». El 2026-11-28 se desglosó además, pregunta a pregunta, la reserva de 33 documentos de examen (2016-2017 a 2025-2026): entraron 10 notas LOG-EX nuevas (versiones de examen de ejercicios del Compendio/CP que añaden un inciso de deducción o determinación) y se anotaron 34 apariciones más en notas ya existentes (24 ejercicios idénticos y 10 notas puente hacia la versión completa de examen). Una segunda entrega de la reserva (15 PDF de exámenes de Ciencia de la Computación, los controles parciales del curso 2007-2008 y dos colecciones de ejercicios en .doc) aportó 7 notas nuevas (5 de controles parciales, serie LOG-EX0708, y 2 de colecciones, serie LOG-COL) y 10 apariciones anotadas; los 15 PDF resultaron ser los mismos exámenes ya citados en el banco. El 2026-12-01 se incorporó el Trabajo de Control 2 de Lógica del curso 2026-2027 (MATCOM): 2 notas nuevas, serie LOG-EX2627-TC2. El 2026-12-08 se incorporaron el Examen Final de Lógica del curso 2025-2026 (4 notas nuevas, serie LOG-EX2526-EF) y el Trabajo de Control 1 de Lógica del curso 2026-2027 (2 notas nuevas, serie LOG-EX2627-TC1).
 
 ## Conjuntos (21)
 
@@ -83,7 +83,7 @@
 | LOG-CP2-E01 | CP2, ejercicio 1 | Representación extensional de R y sus operaciones | media | 2 | no |
 | LOG-COL-REL-E01 | Colección Ejercicios de Relaciones, ejercicio 1 | Representación extensional de R y sus operaciones con A = {0, …, 9} | media | 2 | no |
 
-## Relaciones de equivalencia y funciones (49)
+## Relaciones de equivalencia y funciones (51)
 
 ### Equivalencias y particiones: demostraciones (17)
 
@@ -163,6 +163,13 @@
 |---|---|---|---|---|---|
 | LOG-CP3y4-E15 | CP3y4, ejercicio 15 | Orden parcial con máximo y mínimo: punto fijo | alta | 3 | no |
 | LOG-CP3y4-E16 | CP3y4, ejercicio 16 | Relación S inducida por un orden en A/R | alta | 2 | no |
+
+### Función complemento en 2^S (2)
+
+| Nota | Fuente | Título | Dificultad | Peso | Martes |
+|---|---|---|---|---|---|
+| LOG-EX2526-EF-E01 | Examen Final de Lógica, curso 2025-2026, pregunta 1 | Función complemento en 2^S: biyectividad y puntos fijos | alta | 3 | si |
+| LOG-EX2627-TC1-E01 | Trabajo de Control 1 de Lógica, curso 2026-2027, pregunta 1 | Función complemento en 2^S: involución y antitonicidad | alta | 3 | si |
 
 ## Funciones monótonas y puntos fijos en un orden parcial (2)
 
@@ -411,7 +418,7 @@
 |---|---|---|---|---|---|
 | LOG-CP6-E04 | CP6, ejercicio 4 | De tablas a fórmulas s1, s2, s3 | media | 2 | no |
 
-## Circuitos lógicos (52)
+## Circuitos lógicos (54)
 
 ### Formalizar un enunciado y diseñar el circuito (14)
 
@@ -432,7 +439,7 @@
 | LOG-COMP-CIRC-E7 | Compendio, ejercicio 7 (Circuitos) | Par reflexivo en S con números de 4 bits, solo con NOR | alta | 2 | no |
 | LOG-CP7-E07 | CP7, ejercicio 7 | Circuito: camino válido de recogida de mercancías | media | 3 | no |
 
-### Codificación y diseño (12)
+### Codificación y diseño (13)
 
 | Nota | Fuente | Título | Dificultad | Peso | Martes |
 |---|---|---|---|---|---|
@@ -448,6 +455,7 @@
 | LOG-EX2425-EM-E04 | Examen EM 2024-2025, pregunta 4 | Circuito para una clave basada en código Morse | alta | 3 | no |
 | LOG-EXEXT-E03 | Extraordinario 2025-2026, pregunta 3 | Diseño de circuito: sala de escape con 3 puzzles | alta | 3 | no |
 | LOG-EXORD-E02 | Ordinario 2025-2026, pregunta 2 | Diseño de circuito: horno digital con 27 recetas | alta | 3 | no |
+| LOG-EX2526-EF-E02 | Examen Final de Lógica, curso 2025-2026, pregunta 2 | Codificación y circuito: 100 habitantes, interrogatorio del inspector Craig | alta | 3 | si |
 
 ### Diseño desde una fórmula (12)
 
@@ -466,7 +474,7 @@
 | LOG-CP7-E03 | CP7, ejercicio 3 | Circuitos solo NOR y solo NAND | media | 3 | no |
 | LOG-CP7-E06 | CP7, ejercicio 6 | Circuito de pertenencia a D = (A − B) − (A − (B ∪ C)) | media | 2 | no |
 
-### Diseño de un sistema descrito (4)
+### Diseño de un sistema descrito (5)
 
 | Nota | Fuente | Título | Dificultad | Peso | Martes |
 |---|---|---|---|---|---|
@@ -474,6 +482,7 @@
 | LOG-CP7-E08 | CP7, ejercicio 8 | Circuito: acceso por pares de la misma categoría | alta | 3 | no |
 | LOG-CP7-E12 | CP7, ejercicio 12 | Circuito: elevador bimotor de 4 pisos | alta | 3 | no |
 | LOG-EX2526-EM-E03 | Examen EM 2025-2026, pregunta 3 | Circuito de reconstrucción RTS con solo NOR y NAND (memoria de cuarzo) | alta | 3 | no |
+| LOG-EX2627-TC1-E02 | Trabajo de Control 1 de Lógica, curso 2026-2027, pregunta 2 | Circuito de diagnóstico del rack: Estado Óptimo o Riesgo Térmico | alta | 3 | si |
 
 ### Diseño desde una tabla de verdad (5)
 
@@ -505,9 +514,9 @@
 |---|---|---|---|---|---|
 | LOG-EX2526-TC2-E01 | Examen TC2 2025-2026, pregunta 1 | Circuito secuencial: cinta de bits que para con tres 1 consecutivos | alta | 3 | no |
 
-## Deducción proposicional (64)
+## Deducción proposicional (66)
 
-### Truhanes y caballeros (21)
+### Truhanes y caballeros (22)
 
 | Nota | Fuente | Título | Dificultad | Peso | Martes |
 |---|---|---|---|---|---|
@@ -532,8 +541,9 @@
 | LOG-EX2021-EE-E04 | Examen EE 2020-2021, pregunta 4 | Tres cofres con un collar: determinar en qué cofre está | alta | 3 | si |
 | LOG-EX2021-EF-E04 | Examen EF 2020-2021, pregunta 4 | El diploma tras una de cuatro puertas: determinar la puerta | alta | 3 | si |
 | LOG-EX2021-EM-E04 | Examen EM 2020-2021, pregunta 4 | Los tres túneles de la cueva: qué camino no seguir | alta | 3 | si |
+| LOG-EX2526-EF-E03 | Examen Final de Lógica, curso 2025-2026, pregunta 3 | Truhanes y caballeros: el tesoro en la cueva y el puente | alta | 3 | si |
 
-### Casos del Inspector Craig (11)
+### Casos del Inspector Craig (12)
 
 | Nota | Fuente | Título | Dificultad | Peso | Martes |
 |---|---|---|---|---|---|
@@ -548,6 +558,7 @@
 | LOG-CP9-E09 | CP9, ejercicio 9 | Crimen en la isla: culpables y tipos | alta | 3 | si |
 | LOG-CP9-E11 | CP9, ejercicio 11 | Inspector Craig: robo de joyería | media | 3 | si |
 | LOG-EX1920-EF-E02 | Examen EF 2019-2020, pregunta 2 | El testigo mudo: determinar si el testigo principal es mudo | media | 3 | si |
+| LOG-EX2627-TC2-E01 | Trabajo de Control 2 2026-2027, pregunta 1 | Inspector Craig que alterna verdades y mentiras: deducir el culpable | alta | 3 | si |
 
 ### Demostración formal con reglas de inferencia (7)
 
@@ -623,9 +634,9 @@
 | LOG-CP10-E06 | CP10, ejercicio 6 | Interpretación: modelo donde nadie muere (Verona) | media | 2 | si |
 | LOG-EX0708-TC4-E01 | Control Parcial 4 2007-2008, ejercicio 4.1 | Interpretar una fórmula con D = {1, 2, 3}, f y r dadas | media | 2 | no |
 
-## Deducción en lógica de predicados (30)
+## Deducción en lógica de predicados (32)
 
-### Formalizar y deducir en predicados (19)
+### Formalizar y deducir en predicados (21)
 
 | Nota | Fuente | Título | Dificultad | Peso | Martes |
 |---|---|---|---|---|---|
@@ -648,6 +659,8 @@
 | LOG-EX2526-TC3-E01 | Examen TC3 2025-2026, pregunta 1 | Encuesta: imaginación, arte y cine; demostrar dos consecuencias | alta | 3 | si |
 | LOG-EXEXT-E04 | Extraordinario 2025-2026, pregunta 4 | Instrumentos financieros: spread y orden total | alta | 3 | si |
 | LOG-EX1920-EF-E01 | Examen EF 2019-2020, pregunta 1 | Frikis y Durakos: demostrar que existe una persona que no es Friki | alta | 3 | si |
+| LOG-EX2627-TC2-E02 | Trabajo de Control 2 2026-2027, pregunta 2 | Si todo elemento operado consigo mismo da e, la operación es conmutativa | alta | 3 | si |
+| LOG-EX2526-EF-E04 | Examen Final de Lógica, curso 2025-2026, pregunta 4 | El neutro es único: formalización en predicados | alta | 3 | si |
 
 ### Axiomas de Peano (6)
 
