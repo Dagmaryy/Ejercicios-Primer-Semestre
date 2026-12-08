@@ -3,17 +3,8 @@ id: ALG-EX2627-EF-E04
 asignatura: Álgebra
 tema: Espacios vectoriales y endomorfismos
 subtema: Endomorfismos y diagonalización
-dificultad: alta
-peso_examen: 1
 tipo: Endomorfismos y diagonalización
 fuente: Examen Final de Álgebra I, curso 2026-2027 (Ciencia de la Computación), ejercicio 4
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Final de Álgebra I 2026-2027, ejercicio 4: Endomorfismo, composición y diagonalización
