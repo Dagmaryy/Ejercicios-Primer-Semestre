@@ -3,17 +3,8 @@ id: ALG-EX1819-PI-E03
 asignatura: Álgebra
 tema: Sistemas de ecuaciones lineales
 subtema: Compatibilidad de un SEL con parámetro
-dificultad: media
-peso_examen: 1
 tipo: Sistema de ecuaciones lineales con parámetros
 fuente: Examen Intrasemestral de Álgebra I, curso 2018-2019 (Ciencias de la Computación), ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Intrasemestral de Álgebra I 2018-2019, ejercicio 3: Compatibilidad de un sistema según el parámetro $k$

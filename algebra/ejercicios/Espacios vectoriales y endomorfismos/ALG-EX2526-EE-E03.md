@@ -3,17 +3,8 @@ id: ALG-EX2526-EE-E03
 asignatura: Álgebra
 tema: Espacios vectoriales y endomorfismos
 subtema: Subespacios en R_4[x]: suma, base y suplementario
-dificultad: media
-peso_examen: 1
 tipo: Espacios vectoriales
 fuente: Examen Extraordinario de Álgebra I, enero de 2026, curso 2025-2026, ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Extraordinario de Álgebra I, enero de 2026, curso 2025-2026, ejercicio 3: Subespacios de polinomios: suma y suplementario

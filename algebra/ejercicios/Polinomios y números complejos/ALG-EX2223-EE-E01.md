@@ -3,17 +3,8 @@ id: ALG-EX2223-EE-E01
 asignatura: Álgebra
 tema: Polinomios y números complejos
 subtema: Polinomio: raíces cúbicas, factores irreducibles, fracciones simples y mcd
-dificultad: media
-peso_examen: 1
 tipo: Polinomios y números complejos
 fuente: Examen Extraordinario de Álgebra I, 1ra Convocatoria 2022 (Ciencia de la Computación), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Extraordinario de Álgebra I, 1ra Convocatoria 2022 (Ciencia de la Computación), ejercicio 1: Polinomio: factores, fracciones simples y mcd

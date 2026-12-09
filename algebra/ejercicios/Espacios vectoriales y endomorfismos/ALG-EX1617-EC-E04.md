@@ -3,17 +3,8 @@ id: ALG-EX1617-EC-E04
 asignatura: Álgebra
 tema: Espacios vectoriales y endomorfismos
 subtema: Matriz de cambio de coordenadas
-dificultad: media
-peso_examen: 1
 tipo: Bases y cambio de base
 fuente: Examen de Convalidación de Álgebra I, curso 2016-2017 (Ciencia de la Computación), ejercicio 4
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen de Convalidación de Álgebra I 2016-2017, ejercicio 4: Matriz de cambio de coordenadas

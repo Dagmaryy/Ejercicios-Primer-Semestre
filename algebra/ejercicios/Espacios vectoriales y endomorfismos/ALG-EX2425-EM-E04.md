@@ -3,17 +3,8 @@ id: ALG-EX2425-EM-E04
 asignatura: Álgebra
 tema: Espacios vectoriales y endomorfismos
 subtema: Base de un subespacio plano y complemento ortogonal
-dificultad: media
-peso_examen: 1
 tipo: Espacios vectoriales y endomorfismos
 fuente: Examen de Álgebra I, 3ra Convocatoria (Mundial), curso 2024-25 (Ciencia de la Computación), ejercicio 4
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen de Álgebra I, 3ra Convocatoria (Mundial), curso 2024-25 (Ciencia de la Computación), ejercicio 4: Base de un subespacio y complemento ortogonal

@@ -3,17 +3,8 @@ id: ALG-EX1617-PI-E02
 asignatura: Álgebra
 tema: Sistemas de ecuaciones lineales
 subtema: Sistema lineal paramétrico e inversibilidad
-dificultad: media
-peso_examen: 1
 tipo: Sistemas de ecuaciones lineales
 fuente: Examen Intrasemestral de Álgebra I, curso 2016-2017 (Ciencia de la Computación), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Intrasemestral de Álgebra I 2016-2017, ejercicio 2: Sistema con parámetros e inversibilidad

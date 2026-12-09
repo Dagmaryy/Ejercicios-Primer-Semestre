@@ -3,17 +3,8 @@ id: ALG-EX2627-EP1-E03
 asignatura: Álgebra
 tema: Polinomios y números complejos
 subtema: Números complejos: potencias recíprocas y coseno
-dificultad: media
-peso_examen: 1
 tipo: Números complejos
 fuente: Primer Examen Parcial de Álgebra I, curso 2026-2027, Bat-A (Bat-B idéntico), ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Primer Examen Parcial de Álgebra I, curso 2026-2027, Bat-A (Bat-B idéntico), ejercicio 3: Identidad z + 1/z = 2cos θ (opcional)

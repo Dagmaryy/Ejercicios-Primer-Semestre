@@ -3,17 +3,8 @@ id: ALG-EX2122-EE-E05
 asignatura: Álgebra
 tema: Espacios vectoriales y endomorfismos
 subtema: Valores y vectores propios
-dificultad: media
-peso_examen: 1
 tipo: Valores y vectores propios y diagonalización
 fuente: Examen Extraordinario de Álgebra I, curso 2021-2022 (Ciencias de la Computación), ejercicio 5
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Extraordinario de Álgebra I 2021-2022, ejercicio 5: Valores y vectores propios

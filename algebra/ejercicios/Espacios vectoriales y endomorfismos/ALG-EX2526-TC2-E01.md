@@ -3,17 +3,8 @@ id: ALG-EX2526-TC2-E01
 asignatura: Álgebra
 tema: Espacios vectoriales y endomorfismos
 subtema: Subespacio generado en M_2(K), coordenadas y cambio de base
-dificultad: media
-peso_examen: 1
 tipo: Espacios vectoriales
 fuente: Trabajo de Control de Álgebra Lineal, curso 2025-2026 (noviembre de 2025), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Trabajo de Control de Álgebra Lineal, curso 2025-2026 (noviembre de 2025), ejercicio 1: Subespacio generado en M₂(K) y cambio de base

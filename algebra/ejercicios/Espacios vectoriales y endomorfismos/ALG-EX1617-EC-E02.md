@@ -3,17 +3,8 @@ id: ALG-EX1617-EC-E02
 asignatura: Álgebra
 tema: Espacios vectoriales y endomorfismos
 subtema: Independencia lineal según el cuerpo
-dificultad: media
-peso_examen: 1
 tipo: Independencia lineal
 fuente: Examen de Convalidación de Álgebra I, curso 2016-2017 (Ciencia de la Computación), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen de Convalidación de Álgebra I 2016-2017, ejercicio 2: Independencia lineal en $\mathbb{C}_2[x]$ según el cuerpo

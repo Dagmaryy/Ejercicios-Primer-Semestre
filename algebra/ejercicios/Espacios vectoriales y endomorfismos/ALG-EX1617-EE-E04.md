@@ -3,17 +3,8 @@ id: ALG-EX1617-EE-E04
 asignatura: Álgebra
 tema: Espacios vectoriales y endomorfismos
 subtema: Subespacios suplementarios en $M_2(\mathbb{R})$
-dificultad: media
-peso_examen: 1
 tipo: Subespacios suplementarios
 fuente: Examen Extraordinario de Álgebra I, curso 2016-2017 (Ciencia de la Computación), ejercicio 4
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Extraordinario de Álgebra I 2016-2017, ejercicio 4: Subespacios suplementarios en $M_2(\mathbb{R})$

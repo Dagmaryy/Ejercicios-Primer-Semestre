@@ -3,17 +3,8 @@ id: ANA-EXD-E40
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Continuidad y derivabilidad con parámetros
-dificultad: alta
-peso_examen: 3
 tipo: Ejercicio de examen
 fuente: Examen Extraordinario de Análisis Matemático (curso 2010-2011), ejercicio 2 (colección de exámenes históricos)
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Extraordinario 2010-2011, ejercicio 2: Valores de $\alpha$ y $\beta$ para que $f$ sea continua y derivable en $\mathbb{R}$

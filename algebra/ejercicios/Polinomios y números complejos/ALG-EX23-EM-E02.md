@@ -3,17 +3,8 @@ id: ALG-EX23-EM-E02
 asignatura: Álgebra
 tema: Polinomios y números complejos
 subtema: Polinomio x^n + ... + 1 y raíz cis(4pi/5)
-dificultad: media
-peso_examen: 1
 tipo: Polinomios y números complejos
 fuente: Examen Mundial de Álgebra I, curso 2023 (Ciencias de la Computación), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Mundial de Álgebra I, curso 2023 (Ciencias de la Computación), ejercicio 2: Menor n para que cis(4π/5) sea raíz

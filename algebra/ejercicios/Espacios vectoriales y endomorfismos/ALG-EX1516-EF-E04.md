@@ -3,17 +3,8 @@ id: ALG-EX1516-EF-E04
 asignatura: Álgebra
 tema: Espacios vectoriales y endomorfismos
 subtema: Subespacios de $\mathbb{C}^2$ como $\mathbb{R}$-espacio
-dificultad: media
-peso_examen: 1
 tipo: Subespacios vectoriales: suma e intersección
 fuente: Examen Final de Álgebra I, curso 2015-2016 (Ciencia de la Computación), ejercicio 4
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Final de Álgebra I 2015-2016, ejercicio 4: Subespacios de $\mathbb{C}^2$ como $\mathbb{R}$-espacio

@@ -3,17 +3,8 @@ id: ALG-EX1516-EF-E02
 asignatura: Álgebra
 tema: Sistemas de ecuaciones lineales
 subtema: Sistema lineal paramétrico y método de Cramer
-dificultad: media
-peso_examen: 1
 tipo: Sistemas de ecuaciones lineales
 fuente: Examen Final de Álgebra I, curso 2015-2016 (Ciencia de la Computación), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Final de Álgebra I 2015-2016, ejercicio 2: Sistema con parámetros y Cramer

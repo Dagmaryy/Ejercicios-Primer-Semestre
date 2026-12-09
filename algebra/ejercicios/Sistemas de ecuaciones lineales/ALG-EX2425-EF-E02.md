@@ -3,17 +3,8 @@ id: ALG-EX2425-EF-E02
 asignatura: Álgebra
 tema: Sistemas de ecuaciones lineales
 subtema: SEL paramétrico AX = b por Kronecker-Capelli y Gauss
-dificultad: media
-peso_examen: 1
 tipo: Sistemas de ecuaciones lineales
 fuente: Examen Final de Álgebra I, curso 2024-25 (Ciencia de la Computación), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Final de Álgebra I, curso 2024-25 (Ciencia de la Computación), ejercicio 2: Sistema AX = b por Kronecker-Capelli

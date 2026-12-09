@@ -3,17 +3,8 @@ id: ANA-DER-E92
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Concepto de derivada
-dificultad: media
-peso_examen: 1
 tipo: Cálculo
 fuente: Clase 11 de ejercicios resueltos, ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 11 (respuestas), ejercicio 1: Derivada por definición de $x^2 - x + 1$ y de $\ln x$

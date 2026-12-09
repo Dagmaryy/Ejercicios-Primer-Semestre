@@ -3,17 +3,8 @@ id: ALG-EX1516-EF-E03
 asignatura: Álgebra
 tema: Espacios vectoriales y endomorfismos
 subtema: Bases y cambio de base en matrices simétricas
-dificultad: media
-peso_examen: 1
 tipo: Bases y cambio de base
 fuente: Examen Final de Álgebra I, curso 2015-2016 (Ciencia de la Computación), ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Final de Álgebra I 2015-2016, ejercicio 3: Bases y cambio de base en $MS_2(\mathbb{R})$

@@ -3,17 +3,8 @@ id: ALG-EX2223-TC2-E01
 asignatura: Álgebra
 tema: Verdadero o falso
 subtema: Verdadero o falso justificado
-dificultad: media
-peso_examen: 1
 tipo: Verdadero o falso justificado
 fuente: Prueba Intrasemestral de Álgebra I, 2022 (Ciencia de la Computación), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Prueba Intrasemestral de Álgebra I, 2022 (Ciencia de la Computación), ejercicio 1: Verdadero o falso

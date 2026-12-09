@@ -3,17 +3,8 @@ id: ALG-EX1415-PI2-E03
 asignatura: Álgebra
 tema: Polinomios y números complejos
 subtema: Raíz compleja de un polinomio, descomposición en irreducibles y fracciones simples
-dificultad: media
-peso_examen: 1
 tipo: Polinomios: raíces y factorización
 fuente: Examen Intrasemestral de Álgebra I, curso 2014-2015 (Ciencia de la Computación), Tema 2, ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Intrasemestral de Álgebra I 2014-2015, Tema 2, ejercicio 1: Raíz $3-2i$, descomposición en irreducibles y fracciones simples

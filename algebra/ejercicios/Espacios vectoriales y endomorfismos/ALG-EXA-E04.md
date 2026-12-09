@@ -3,17 +3,8 @@ id: ALG-EXA-E04
 asignatura: Álgebra
 tema: Espacios vectoriales y endomorfismos
 subtema: Espacios vectoriales y endomorfismos
-dificultad: media
-peso_examen: 1
 tipo: Endomorfismos y diagonalización
 fuente: Examen de Álgebra I, 2da Convocatoria 2024-25 (Ciencia de la Computación), ejercicio 4
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen de Álgebra I, 2da Convocatoria 2024-25, ejercicio 4: Endomorfismo y diagonalización

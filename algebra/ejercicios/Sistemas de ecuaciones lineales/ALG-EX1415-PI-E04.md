@@ -3,17 +3,8 @@ id: ALG-EX1415-PI-E04
 asignatura: Álgebra
 tema: Sistemas de ecuaciones lineales
 subtema: Sistema con parámetro k: clasificación
-dificultad: media
-peso_examen: 1
 tipo: Sistema con parámetros
 fuente: Examen Intrasemestral de Álgebra I, curso 2014-2015 (Ciencia de la Computación), Tema 2, ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Intrasemestral de Álgebra I 2014-2015, Tema 2, ejercicio 2: Sistema con parámetro k

@@ -3,17 +3,8 @@ id: ALG-EX1920-EF-E03
 asignatura: Álgebra
 tema: Sistemas de ecuaciones lineales
 subtema: Clasificación por Kronecker-Capelli de un SEL con parámetros
-dificultad: media
-peso_examen: 1
 tipo: Sistema de ecuaciones lineales con parámetros
 fuente: Examen Final de Álgebra I, curso 2019-2020 (Ciencia de la Computación), ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Final de Álgebra I 2019-2020, ejercicio 3: Sistema con parámetros y teorema de Kronecker-Capelli

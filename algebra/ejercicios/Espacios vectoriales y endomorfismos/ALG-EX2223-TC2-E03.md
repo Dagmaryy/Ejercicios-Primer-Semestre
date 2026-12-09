@@ -3,17 +3,8 @@ id: ALG-EX2223-TC2-E03
 asignatura: Álgebra
 tema: Espacios vectoriales y endomorfismos
 subtema: Subespacios en R_5[x]: suma e intersección
-dificultad: media
-peso_examen: 1
 tipo: Espacios vectoriales
 fuente: Prueba Intrasemestral de Álgebra I, 2022 (Ciencia de la Computación), ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Prueba Intrasemestral de Álgebra I, 2022 (Ciencia de la Computación), ejercicio 3: Subespacios de polinomios: suma e intersección

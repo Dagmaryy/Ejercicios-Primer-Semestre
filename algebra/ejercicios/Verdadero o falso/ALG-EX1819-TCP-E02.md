@@ -3,17 +3,8 @@ id: ALG-EX1819-TCP-E02
 asignatura: Álgebra
 tema: Verdadero o falso
 subtema: Verdadero o falso justificado sobre subespacios y suma directa
-dificultad: media
-peso_examen: 1
 tipo: Verdadero o falso justificado
 fuente: TCP de Álgebra I, curso 2018-2019 (Ciencias de la Computación), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # TCP de Álgebra I 2018-2019, ejercicio 2: Verdadero o falso: subespacios y suma directa

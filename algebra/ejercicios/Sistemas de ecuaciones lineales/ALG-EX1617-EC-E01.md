@@ -3,17 +3,8 @@ id: ALG-EX1617-EC-E01
 asignatura: Álgebra
 tema: Sistemas de ecuaciones lineales
 subtema: Clasificación de un sistema lineal paramétrico
-dificultad: media
-peso_examen: 1
 tipo: Sistemas de ecuaciones lineales
 fuente: Examen de Convalidación de Álgebra I, curso 2016-2017 (Ciencia de la Computación), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen de Convalidación de Álgebra I 2016-2017, ejercicio 1: Clasificación de un sistema con parámetros

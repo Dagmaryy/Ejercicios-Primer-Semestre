@@ -3,17 +3,8 @@ id: ALG-EX2526-TC1-E02
 asignatura: Álgebra
 tema: Polinomios y números complejos
 subtema: Polinomio paramétrico: mcd, raíz primitiva y fracciones simples
-dificultad: media
-peso_examen: 1
 tipo: Polinomios
 fuente: Primer Examen Intrasemestral de Álgebra I, curso 2025-2026, ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Primer Examen Intrasemestral de Álgebra I, curso 2025-2026, ejercicio 2: Polinomio paramétrico y fracciones simples

@@ -3,17 +3,8 @@ id: ALG-EX1819-PI-E02
 asignatura: Álgebra
 tema: Polinomios y números complejos
 subtema: Restos de la división de polinomios
-dificultad: media
-peso_examen: 1
 tipo: Polinomios: restos de división
 fuente: Examen Intrasemestral de Álgebra I, curso 2018-2019 (Ciencias de la Computación), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Intrasemestral de Álgebra I 2018-2019, ejercicio 2: Restos al dividir un polinomio

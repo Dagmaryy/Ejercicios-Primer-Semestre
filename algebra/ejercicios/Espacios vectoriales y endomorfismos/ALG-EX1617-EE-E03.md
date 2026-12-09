@@ -3,17 +3,8 @@ id: ALG-EX1617-EE-E03
 asignatura: Álgebra
 tema: Espacios vectoriales y endomorfismos
 subtema: Sistema linealmente independiente maximal en $\mathbb{R}_6[x]$
-dificultad: media
-peso_examen: 1
 tipo: Subespacio generado y bases
 fuente: Examen Extraordinario de Álgebra I, curso 2016-2017 (Ciencia de la Computación), ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Extraordinario de Álgebra I 2016-2017, ejercicio 3: Subsistema l.i. maximal y subespacio generado

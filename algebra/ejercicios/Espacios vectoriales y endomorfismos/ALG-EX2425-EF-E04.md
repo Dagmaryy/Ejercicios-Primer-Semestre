@@ -3,17 +3,8 @@ id: ALG-EX2425-EF-E04
 asignatura: Álgebra
 tema: Espacios vectoriales y endomorfismos
 subtema: Endomorfismo nilpotente: valores propios y matriz en una base
-dificultad: media
-peso_examen: 1
 tipo: Endomorfismos
 fuente: Examen Final de Álgebra I, curso 2024-25 (Ciencia de la Computación), ejercicio 4
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Final de Álgebra I, curso 2024-25 (Ciencia de la Computación), ejercicio 4: Endomorfismo nilpotente

@@ -3,17 +3,8 @@ id: ALG-EX1718-EF-E01
 asignatura: Álgebra
 tema: Espacios vectoriales y endomorfismos
 subtema: Polinomios pares e impares como subespacios suplementarios
-dificultad: media
-peso_examen: 1
 tipo: Subespacios vectoriales y bases
 fuente: Examen Final de Álgebra I, curso 2017-2018 (Ciencia de la Computación), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Final de Álgebra I 2017-2018, ejercicio 1: Polinomios pares e impares: subespacios suplementarios

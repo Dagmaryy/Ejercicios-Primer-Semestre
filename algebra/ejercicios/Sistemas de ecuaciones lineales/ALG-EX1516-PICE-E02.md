@@ -3,17 +3,8 @@ id: ALG-EX1516-PICE-E02
 asignatura: Álgebra
 tema: Sistemas de ecuaciones lineales
 subtema: Sistema lineal paramétrico
-dificultad: media
-peso_examen: 1
 tipo: Sistemas de ecuaciones lineales
 fuente: Examen Intrasemestral de Álgebra I, Convocatoria Especial, curso 2015-2016 (Ciencia de la Computación), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Intrasemestral Convocatoria Especial de Álgebra I 2015-2016, ejercicio 2: Sistema de ecuaciones lineales con parámetros

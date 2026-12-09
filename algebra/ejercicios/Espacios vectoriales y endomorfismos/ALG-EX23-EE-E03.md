@@ -3,17 +3,8 @@ id: ALG-EX23-EE-E03
 asignatura: Álgebra
 tema: Espacios vectoriales y endomorfismos
 subtema: C^2 como R-espacio: base, dimensión y cambio de base
-dificultad: media
-peso_examen: 1
 tipo: Espacios vectoriales
 fuente: Examen Extraordinario de Álgebra I, curso 2023 (Ciencias de la Computación), ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Extraordinario de Álgebra I, curso 2023 (Ciencias de la Computación), ejercicio 3: Subespacio de C² como R-espacio y cambio de base

@@ -3,17 +3,8 @@ id: ALG-EX1415-EE-E01
 asignatura: Álgebra
 tema: Polinomios y números complejos
 subtema: Polinomios: mcd, factores irreducibles y número complejo
-dificultad: media
-peso_examen: 1
 tipo: Polinomios y números complejos
 fuente: Examen Extraordinario de Álgebra I, curso 2014-2015 (Ciencia de la Computación), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Extraordinario de Álgebra I 2014-2015, ejercicio 1: Polinomios y número complejo

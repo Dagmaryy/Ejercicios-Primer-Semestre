@@ -3,17 +3,8 @@ id: ALG-EX1415-EF-E03
 asignatura: Álgebra
 tema: Espacios vectoriales y endomorfismos
 subtema: Subespacio, base y cambio de coordenadas en R_3[x]
-dificultad: media
-peso_examen: 1
 tipo: Subespacios, bases y cambio de base
 fuente: Examen Final de Álgebra I, curso 2014-2015 (Ciencia de la Computación), ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Final de Álgebra I 2014-2015, ejercicio 3: Subespacio, base y cambio de coordenadas

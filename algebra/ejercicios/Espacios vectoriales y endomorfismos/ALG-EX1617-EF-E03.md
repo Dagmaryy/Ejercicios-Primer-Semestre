@@ -3,17 +3,8 @@ id: ALG-EX1617-EF-E03
 asignatura: Álgebra
 tema: Espacios vectoriales y endomorfismos
 subtema: Subespacio generado por un sistema de matrices
-dificultad: media
-peso_examen: 1
 tipo: Subespacio generado y bases
 fuente: Examen Final de Álgebra I, curso 2016-2017 (Ciencia de la Computación), ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Final de Álgebra I 2016-2017, ejercicio 3: Subespacio generado por matrices triangulares

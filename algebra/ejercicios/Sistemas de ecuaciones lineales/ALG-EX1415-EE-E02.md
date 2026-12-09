@@ -3,17 +3,8 @@ id: ALG-EX1415-EE-E02
 asignatura: Álgebra
 tema: Sistemas de ecuaciones lineales
 subtema: Matriz ampliada de un SEL con parámetros y rango
-dificultad: media
-peso_examen: 1
 tipo: Sistema con parámetros
 fuente: Examen Extraordinario de Álgebra I, curso 2014-2015 (Ciencia de la Computación), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Extraordinario de Álgebra I 2014-2015, ejercicio 2: Matriz ampliada de un SEL y rango

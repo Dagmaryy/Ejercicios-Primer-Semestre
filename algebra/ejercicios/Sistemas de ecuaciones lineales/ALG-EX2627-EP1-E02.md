@@ -3,17 +3,8 @@ id: ALG-EX2627-EP1-E02
 asignatura: Álgebra
 tema: Sistemas de ecuaciones lineales
 subtema: Clasificación de un SEL según los parámetros
-dificultad: media
-peso_examen: 1
 tipo: Sistemas de ecuaciones lineales
 fuente: Primer Examen Parcial de Álgebra I, curso 2026-2027, Bat-A (Bat-B idéntico), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Primer Examen Parcial de Álgebra I, curso 2026-2027, Bat-A (Bat-B idéntico), ejercicio 2: Clasificación de un sistema según a y b

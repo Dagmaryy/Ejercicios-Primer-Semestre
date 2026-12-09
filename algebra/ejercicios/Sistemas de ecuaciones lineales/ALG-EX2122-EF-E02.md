@@ -3,17 +3,8 @@ id: ALG-EX2122-EF-E02
 asignatura: Álgebra
 tema: Sistemas de ecuaciones lineales
 subtema: Rango de una matriz con parámetros y clasificación por Kronecker-Capelli
-dificultad: media
-peso_examen: 1
 tipo: Matrices, rango y sistemas de ecuaciones lineales
 fuente: Examen Final de Álgebra I, curso 2021-2022 (Ciencia de la Computación), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Final de Álgebra I 2021-2022, ejercicio 2: Rango de una matriz y sistema asociado

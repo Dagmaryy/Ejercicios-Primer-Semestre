@@ -3,17 +3,8 @@ id: ALG-EX2526-EE-E01
 asignatura: Álgebra
 tema: Polinomios y números complejos
 subtema: Polinomio de menor grado con condiciones
-dificultad: media
-peso_examen: 1
 tipo: Polinomios
 fuente: Examen Extraordinario de Álgebra I, enero de 2026, curso 2025-2026, ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Extraordinario de Álgebra I, enero de 2026, curso 2025-2026, ejercicio 1: Polinomio de menor grado con condiciones

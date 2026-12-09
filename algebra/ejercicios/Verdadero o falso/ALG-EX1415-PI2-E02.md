@@ -3,17 +3,8 @@ id: ALG-EX1415-PI2-E02
 asignatura: Álgebra
 tema: Verdadero o falso
 subtema: Verdadero o falso justificado
-dificultad: media
-peso_examen: 1
 tipo: Verdadero o falso justificado
 fuente: Examen Intrasemestral de Álgebra I, curso 2014-2015 (Ciencia de la Computación), Tema 1, ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Intrasemestral de Álgebra I 2014-2015, Tema 1, ejercicio 2: Verdadero o falso

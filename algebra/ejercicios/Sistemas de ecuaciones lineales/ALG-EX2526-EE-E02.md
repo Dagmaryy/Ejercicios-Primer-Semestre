@@ -3,17 +3,8 @@ id: ALG-EX2526-EE-E02
 asignatura: Álgebra
 tema: Sistemas de ecuaciones lineales
 subtema: Compatibilidad de un SEL según el parámetro k
-dificultad: media
-peso_examen: 1
 tipo: Sistemas de ecuaciones lineales
 fuente: Examen Extraordinario de Álgebra I, enero de 2026, curso 2025-2026, ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Extraordinario de Álgebra I, enero de 2026, curso 2025-2026, ejercicio 2: Compatibilidad de un sistema según k

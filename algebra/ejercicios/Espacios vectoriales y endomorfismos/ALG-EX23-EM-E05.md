@@ -3,17 +3,8 @@ id: ALG-EX23-EM-E05
 asignatura: Álgebra
 tema: Espacios vectoriales y endomorfismos
 subtema: Endomorfismo en R_3[x] definido por condiciones
-dificultad: media
-peso_examen: 1
 tipo: Endomorfismos
 fuente: Examen Mundial de Álgebra I, curso 2023 (Ciencias de la Computación), ejercicio 5
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Mundial de Álgebra I, curso 2023 (Ciencias de la Computación), ejercicio 5: Endomorfismo en R₃[x] definido por condiciones

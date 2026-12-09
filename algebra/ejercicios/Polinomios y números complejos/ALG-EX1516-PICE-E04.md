@@ -3,17 +3,8 @@ id: ALG-EX1516-PICE-E04
 asignatura: Álgebra
 tema: Polinomios y números complejos
 subtema: Números complejos: triángulo equilátero (opcional)
-dificultad: media
-peso_examen: 1
 tipo: Números complejos
 fuente: Examen Intrasemestral de Álgebra I, Convocatoria Especial, curso 2015-2016 (Ciencia de la Computación), ejercicio 4
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Intrasemestral Convocatoria Especial de Álgebra I 2015-2016, ejercicio 4: Triángulo equilátero en complejos (opcional)

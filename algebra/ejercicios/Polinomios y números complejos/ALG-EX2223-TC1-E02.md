@@ -3,17 +3,8 @@ id: ALG-EX2223-TC1-E02
 asignatura: Álgebra
 tema: Polinomios y números complejos
 subtema: Polinomio de menor grado con condiciones
-dificultad: media
-peso_examen: 1
 tipo: Polinomios
 fuente: Trabajo de Control de Álgebra I, 2022 (Ciencia de la Computación), Bat B, ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Trabajo de Control de Álgebra I, 2022 (Ciencia de la Computación), Bat B, ejercicio 2: Polinomio de menor grado con condiciones

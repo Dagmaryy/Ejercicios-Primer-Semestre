@@ -3,17 +3,8 @@ id: ALG-EX1718-PI-E02
 asignatura: Álgebra
 tema: Polinomios y números complejos
 subtema: Divisibilidad de polinomios
-dificultad: media
-peso_examen: 1
 tipo: Demostración de divisibilidad
 fuente: Prueba Intrasemestral de Álgebra I, curso 2017-2018 (Ciencia de la Computación, sesión de la tarde), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Prueba Intrasemestral de Álgebra I 2017-2018 (sesión de la tarde), ejercicio 2: Divisibilidad por $(x-1)^3$

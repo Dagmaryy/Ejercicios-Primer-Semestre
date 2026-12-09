@@ -3,17 +3,8 @@ id: ALG-EX2122-EF-E05
 asignatura: Álgebra
 tema: Espacios vectoriales y endomorfismos
 subtema: Aplicación lineal definida por su núcleo e imagen
-dificultad: media
-peso_examen: 1
 tipo: Aplicaciones lineales: núcleo, imagen, rango y nulidad
 fuente: Examen Final de Álgebra I, curso 2021-2022 (Ciencia de la Computación), ejercicio 4
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Final de Álgebra I 2021-2022, ejercicio 4: Aplicación lineal: unicidad, rango y nulidad

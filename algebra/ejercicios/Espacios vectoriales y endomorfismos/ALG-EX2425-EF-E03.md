@@ -3,17 +3,8 @@ id: ALG-EX2425-EF-E03
 asignatura: Álgebra
 tema: Espacios vectoriales y endomorfismos
 subtema: Producto escalar en M_2(C) y base ortonormal en MS_2(R)
-dificultad: media
-peso_examen: 1
 tipo: Espacios vectoriales y endomorfismos
 fuente: Examen Final de Álgebra I, curso 2024-25 (Ciencia de la Computación), ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Final de Álgebra I, curso 2024-25 (Ciencia de la Computación), ejercicio 3: Producto escalar y base ortonormal

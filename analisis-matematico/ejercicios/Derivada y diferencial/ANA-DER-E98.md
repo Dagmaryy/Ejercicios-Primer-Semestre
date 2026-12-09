@@ -3,17 +3,8 @@ id: ANA-DER-E98
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Continuidad y derivabilidad de una función a trozos
-dificultad: alta
-peso_examen: 1
 tipo: Análisis de propiedades
 fuente: Clase 12 de ejercicios resueltos, ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Clase 12 (respuestas), ejercicio 3: Continuidad, derivabilidad y tangente de una función a trozos

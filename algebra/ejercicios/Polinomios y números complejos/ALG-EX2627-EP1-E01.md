@@ -3,17 +3,8 @@ id: ALG-EX2627-EP1-E01
 asignatura: Álgebra
 tema: Polinomios y números complejos
 subtema: Polinomio a partir de las sumas de potencias de sus raíces
-dificultad: media
-peso_examen: 1
 tipo: Polinomios
 fuente: Primer Examen Parcial de Álgebra I, curso 2026-2027, Bat-A (Bat-B idéntico), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Primer Examen Parcial de Álgebra I, curso 2026-2027, Bat-A (Bat-B idéntico), ejercicio 1: Polinomio desde las sumas de potencias de sus raíces

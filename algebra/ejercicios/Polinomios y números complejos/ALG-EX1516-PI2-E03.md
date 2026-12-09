@@ -3,17 +3,8 @@ id: ALG-EX1516-PI2-E03
 asignatura: Álgebra
 tema: Polinomios y números complejos
 subtema: Raíz compleja múltiple y divisibilidad
-dificultad: media
-peso_examen: 1
 tipo: Polinomios: raíces múltiples
 fuente: II Examen Intrasemestral de Álgebra I, curso 2015-2016 (Ciencia de la Computación), ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # II Examen Intrasemestral de Álgebra I 2015-2016, ejercicio 3: Raíz múltiple compleja de un polinomio real

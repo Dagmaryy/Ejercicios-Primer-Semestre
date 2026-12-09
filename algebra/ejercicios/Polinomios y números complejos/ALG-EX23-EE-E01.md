@@ -3,17 +3,8 @@ id: ALG-EX23-EE-E01
 asignatura: Álgebra
 tema: Polinomios y números complejos
 subtema: Polinomio de grado mínimo con condiciones
-dificultad: media
-peso_examen: 1
 tipo: Polinomios
 fuente: Examen Extraordinario de Álgebra I, curso 2023 (Ciencias de la Computación), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Extraordinario de Álgebra I, curso 2023 (Ciencias de la Computación), ejercicio 1: Polinomio de grado mínimo con condiciones

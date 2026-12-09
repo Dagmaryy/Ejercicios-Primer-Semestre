@@ -3,17 +3,8 @@ id: ALG-EX23-EM-E06
 asignatura: Álgebra
 tema: Polinomios y números complejos
 subtema: Polinomio cúbico con tres raíces enteras
-dificultad: media
-peso_examen: 1
 tipo: Polinomios
 fuente: Examen Mundial de Álgebra I, curso 2023 (Ciencias de la Computación), ejercicio 6
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Mundial de Álgebra I, curso 2023 (Ciencias de la Computación), ejercicio 6: Polinomio con tres raíces enteras (opcional)

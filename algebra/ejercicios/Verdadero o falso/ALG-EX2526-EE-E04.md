@@ -3,17 +3,8 @@ id: ALG-EX2526-EE-E04
 asignatura: Álgebra
 tema: Verdadero o falso
 subtema: Verdadero o falso justificado
-dificultad: media
-peso_examen: 1
 tipo: Verdadero o falso justificado
 fuente: Examen Extraordinario de Álgebra I, enero de 2026, curso 2025-2026, ejercicio 4
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Extraordinario de Álgebra I, enero de 2026, curso 2025-2026, ejercicio 4: Verdadero o falso

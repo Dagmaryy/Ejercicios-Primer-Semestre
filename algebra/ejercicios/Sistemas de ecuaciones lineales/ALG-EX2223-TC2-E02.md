@@ -3,17 +3,8 @@ id: ALG-EX2223-TC2-E02
 asignatura: Álgebra
 tema: Sistemas de ecuaciones lineales
 subtema: Matriz ampliada y teorema de Kronecker-Capelli
-dificultad: media
-peso_examen: 1
 tipo: Sistemas de ecuaciones lineales
 fuente: Prueba Intrasemestral de Álgebra I, 2022 (Ciencia de la Computación), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Prueba Intrasemestral de Álgebra I, 2022 (Ciencia de la Computación), ejercicio 2: Clasificación de un SEL por Kronecker-Capelli

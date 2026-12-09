@@ -3,17 +3,8 @@ id: ALG-EX1718-TCP-E01
 asignatura: Álgebra
 tema: Polinomios y números complejos
 subtema: Raíces conjugadas, raíces primitivas de la unidad y determinante antisimétrico
-dificultad: media
-peso_examen: 1
 tipo: Demostraciones
 fuente: Trabajo de Control Parcial de Álgebra I, curso 2017-2018 (Ciencia de la Computación), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Trabajo de Control Parcial de Álgebra I 2017-2018, ejercicio 1: Demuestre cada afirmación

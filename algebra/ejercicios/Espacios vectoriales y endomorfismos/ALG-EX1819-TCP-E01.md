@@ -3,17 +3,8 @@ id: ALG-EX1819-TCP-E01
 asignatura: Álgebra
 tema: Espacios vectoriales y endomorfismos
 subtema: Bases y matriz de cambio de coordenadas
-dificultad: media
-peso_examen: 1
 tipo: Bases y cambio de coordenadas
 fuente: TCP de Álgebra I, curso 2018-2019 (Ciencias de la Computación), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # TCP de Álgebra I 2018-2019, ejercicio 1: Base y matriz de cambio de coordenadas

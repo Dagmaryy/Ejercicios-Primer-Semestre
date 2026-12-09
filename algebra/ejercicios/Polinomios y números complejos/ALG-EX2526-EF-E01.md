@@ -3,17 +3,8 @@ id: ALG-EX2526-EF-E01
 asignatura: Álgebra
 tema: Polinomios y números complejos
 subtema: Resto de una división polinómica y factores irreducibles
-dificultad: media
-peso_examen: 1
 tipo: Polinomios
 fuente: Examen Final de Álgebra I, curso 2025-2026 (Ciencia de la Computación y Ciencia de Datos), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Final de Álgebra I, curso 2025-2026 (Ciencia de la Computación y Ciencia de Datos), ejercicio 1: Resto de dividir por h(x) y factores de q(x)

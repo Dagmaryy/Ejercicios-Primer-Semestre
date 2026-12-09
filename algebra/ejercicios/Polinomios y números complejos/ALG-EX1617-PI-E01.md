@@ -3,17 +3,8 @@ id: ALG-EX1617-PI-E01
 asignatura: Álgebra
 tema: Polinomios y números complejos
 subtema: Números complejos y raíces de la unidad
-dificultad: media
-peso_examen: 1
 tipo: Números complejos
 fuente: Examen Intrasemestral de Álgebra I, curso 2016-2017 (Ciencia de la Computación), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Intrasemestral de Álgebra I 2016-2017, ejercicio 1: Números complejos y raíz primitiva sexta

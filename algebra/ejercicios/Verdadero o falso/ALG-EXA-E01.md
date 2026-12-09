@@ -3,17 +3,8 @@ id: ALG-EXA-E01
 asignatura: Álgebra
 tema: Verdadero o falso
 subtema: Verdadero o falso justificado
-dificultad: media
-peso_examen: 1
 tipo: Verdadero o falso justificado
 fuente: Examen de Álgebra I, 2da Convocatoria 2024-25 (Ciencia de la Computación), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen de Álgebra I, 2da Convocatoria 2024-25, ejercicio 1: Verdadero o falso

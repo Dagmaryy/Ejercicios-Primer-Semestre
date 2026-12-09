@@ -3,17 +3,8 @@ id: ALG-EX2526-EF-E04
 asignatura: Álgebra
 tema: Espacios vectoriales y endomorfismos
 subtema: Matriz con vectores propios dados: valores propios y matriz diagonal
-dificultad: media
-peso_examen: 1
 tipo: Endomorfismos y diagonalización
 fuente: Examen Final de Álgebra I, curso 2025-2026 (Ciencia de la Computación y Ciencia de Datos), ejercicio 4
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Final de Álgebra I, curso 2025-2026 (Ciencia de la Computación y Ciencia de Datos), ejercicio 4: Matriz a partir de sus vectores propios

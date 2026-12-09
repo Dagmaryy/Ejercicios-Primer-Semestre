@@ -3,17 +3,8 @@ id: ALG-EX2122-EE-E02
 asignatura: Álgebra
 tema: Polinomios y números complejos
 subtema: Polinomio determinado por su mcd, una raíz doble y un resto; fracciones simples
-dificultad: media
-peso_examen: 1
 tipo: Polinomios y fracciones simples
 fuente: Examen Extraordinario de Álgebra I, curso 2021-2022 (Ciencias de la Computación), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Extraordinario de Álgebra I 2021-2022, ejercicio 2: Hallar un polinomio y su descomposición

@@ -3,17 +3,8 @@ id: ALG-EX2223-EF-E03
 asignatura: Álgebra
 tema: Espacios vectoriales y endomorfismos
 subtema: Subespacios en R_4[x]: suma, intersección y suplementario
-dificultad: media
-peso_examen: 1
 tipo: Espacios vectoriales
 fuente: Examen Final de Álgebra I, curso 2022-2023 (Ciencia de la Computación), ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Final de Álgebra I, curso 2022-2023 (Ciencia de la Computación), ejercicio 3: Subespacios de polinomios: suma y suplementario

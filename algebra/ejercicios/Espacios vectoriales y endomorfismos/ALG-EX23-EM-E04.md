@@ -3,17 +3,8 @@ id: ALG-EX23-EM-E04
 asignatura: Álgebra
 tema: Espacios vectoriales y endomorfismos
 subtema: Subespacio de matrices que conmutan en cierto sentido con B
-dificultad: media
-peso_examen: 1
 tipo: Espacios vectoriales
 fuente: Examen Mundial de Álgebra I, curso 2023 (Ciencias de la Computación), ejercicio 4
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Mundial de Álgebra I, curso 2023 (Ciencias de la Computación), ejercicio 4: Subespacio de M₂ₓ₂(R) y suplementario

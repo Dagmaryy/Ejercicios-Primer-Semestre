@@ -3,17 +3,8 @@ id: ALG-EXA-E02
 asignatura: Álgebra
 tema: Polinomios y números complejos
 subtema: Polinomios y números complejos
-dificultad: media
-peso_examen: 1
 tipo: Polinomios y números complejos
 fuente: Examen de Álgebra I, 2da Convocatoria 2024-25 (Ciencia de la Computación), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen de Álgebra I, 2da Convocatoria 2024-25, ejercicio 2: Polinomios y números complejos

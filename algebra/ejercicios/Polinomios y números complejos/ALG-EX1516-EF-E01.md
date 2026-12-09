@@ -3,17 +3,8 @@ id: ALG-EX1516-EF-E01
 asignatura: Álgebra
 tema: Polinomios y números complejos
 subtema: Polinomios, divisibilidad y números complejos
-dificultad: media
-peso_examen: 1
 tipo: Polinomios y números complejos
 fuente: Examen Final de Álgebra I, curso 2015-2016 (Ciencia de la Computación), ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Final de Álgebra I 2015-2016, ejercicio 1: Polinomios y números complejos

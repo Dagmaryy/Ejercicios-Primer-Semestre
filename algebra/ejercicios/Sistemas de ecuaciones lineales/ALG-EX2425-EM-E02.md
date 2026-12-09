@@ -3,17 +3,8 @@ id: ALG-EX2425-EM-E02
 asignatura: Álgebra
 tema: Sistemas de ecuaciones lineales
 subtema: Rango de una matriz paramétrica y SEL por Kronecker-Capelli
-dificultad: media
-peso_examen: 1
 tipo: Sistemas de ecuaciones lineales
 fuente: Examen de Álgebra I, 3ra Convocatoria (Mundial), curso 2024-25 (Ciencia de la Computación), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen de Álgebra I, 3ra Convocatoria (Mundial), curso 2024-25 (Ciencia de la Computación), ejercicio 2: Rango de una matriz y SEL

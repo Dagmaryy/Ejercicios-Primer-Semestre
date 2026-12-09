@@ -3,17 +3,8 @@ id: ALG-EX2223-EE-E03
 asignatura: Álgebra
 tema: Sistemas de ecuaciones lineales
 subtema: Rango de una matriz paramétrica y SEL por Kronecker-Capelli
-dificultad: media
-peso_examen: 1
 tipo: Sistemas de ecuaciones lineales
 fuente: Examen Extraordinario de Álgebra I, 1ra Convocatoria 2022 (Ciencia de la Computación), ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Extraordinario de Álgebra I, 1ra Convocatoria 2022 (Ciencia de la Computación), ejercicio 3: Rango, SEL y verdadero o falso

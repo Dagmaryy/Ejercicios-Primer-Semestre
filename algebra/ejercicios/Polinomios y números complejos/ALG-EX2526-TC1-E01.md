@@ -3,17 +3,8 @@ id: ALG-EX2526-TC1-E01
 asignatura: Álgebra
 tema: Polinomios y números complejos
 subtema: Sumas simétricas y raíces primitivas de la unidad de orden 5
-dificultad: media
-peso_examen: 1
 tipo: Polinomios y números complejos
 fuente: Primer Examen Intrasemestral de Álgebra I, curso 2025-2026, ejercicio 1
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Primer Examen Intrasemestral de Álgebra I, curso 2025-2026, ejercicio 1: Raíces primitivas de la unidad de orden 5

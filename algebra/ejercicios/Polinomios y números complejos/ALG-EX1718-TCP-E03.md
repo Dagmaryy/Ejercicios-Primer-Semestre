@@ -3,17 +3,8 @@ id: ALG-EX1718-TCP-E03
 asignatura: Álgebra
 tema: Polinomios y números complejos
 subtema: Módulos de números complejos
-dificultad: media
-peso_examen: 1
 tipo: Demostración con números complejos
 fuente: Trabajo de Control Parcial de Álgebra I, curso 2017-2018 (Ciencia de la Computación), ejercicio 3
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Trabajo de Control Parcial de Álgebra I 2017-2018, ejercicio 3: Módulos de números complejos (opcional)

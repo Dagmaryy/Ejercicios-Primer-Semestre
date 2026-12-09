@@ -3,17 +3,8 @@ id: ALG-EX1415-TC-E02
 asignatura: Álgebra
 tema: Espacios vectoriales y endomorfismos
 subtema: Sistema de vectores en R_4[x]: dimensión, base y coordenadas
-dificultad: media
-peso_examen: 1
 tipo: Bases, dimensión y coordenadas
 fuente: Trabajo de Clase de Álgebra I, curso 2014-2015 (Ciencia de la Computación), Tema 1, ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Trabajo de Clase de Álgebra I 2014-2015, Tema 1, ejercicio 2: Sistema de vectores en R_4[x]

@@ -3,17 +3,8 @@ id: ALG-EX1920-EF-E02
 asignatura: Álgebra
 tema: Espacios vectoriales y endomorfismos
 subtema: Subespacios, aplicaciones lineales y suplementarios en $\mathbb{R}_5[x]$
-dificultad: media
-peso_examen: 1
 tipo: Aplicaciones lineales y subespacios
 fuente: Examen Final de Álgebra I, curso 2019-2020 (Ciencia de la Computación), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Final de Álgebra I 2019-2020, ejercicio 2: Subespacios y aplicaciones lineales en $\mathbb{R}_5[x]$

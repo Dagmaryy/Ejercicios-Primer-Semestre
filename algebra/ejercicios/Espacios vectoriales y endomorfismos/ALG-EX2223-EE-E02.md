@@ -3,17 +3,8 @@ id: ALG-EX2223-EE-E02
 asignatura: Álgebra
 tema: Espacios vectoriales y endomorfismos
 subtema: Subespacios de C^2 como R-espacio y como C-espacio
-dificultad: media
-peso_examen: 1
 tipo: Espacios vectoriales
 fuente: Examen Extraordinario de Álgebra I, 1ra Convocatoria 2022 (Ciencia de la Computación), ejercicio 2
-evaluacion_viernes: no
-dominio: 0
-intentos: 0
-fallos: 0
-causa_error: 
-ultimo_intento: 
-proximo_repaso: 
 ---
 
 # Examen Extraordinario de Álgebra I, 1ra Convocatoria 2022 (Ciencia de la Computación), ejercicio 2: Subespacios de C² como R-espacio
