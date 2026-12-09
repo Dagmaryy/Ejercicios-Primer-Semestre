@@ -1,18 +1,18 @@
 # Índices de Análisis Matemático I y Análisis Matemático II
 
-Actualizado el 2026-11-28 con conteos verificados en disco. **Análisis Matemático I: 934 notas. Análisis Matemático II: 189 notas.** (Total de ambos bancos: 1.123.)
+Actualizado el 2026-12-08 con conteos verificados en disco. **Análisis Matemático I: 946 notas. Análisis Matemático II: 189 notas.** (Total de ambos bancos: 1.135.)
 
 Las notas viven en `Banco/Análisis Matemático/` (AMI) y `Banco/Análisis Matemático II/` (AMII), una carpeta por tema. El banco es solo de enunciados: las soluciones, cuando existen, están únicamente en los PDF fuente que subió Dagmary.
 
 ---
 
-# Análisis Matemático I — 934 notas
+# Análisis Matemático I — 946 notas
 
 ## Por tema (carpeta)
 
-- Límites: 350
-- Continuidad: 205
-- Derivada y diferencial: 158
+- Límites: 351
+- Continuidad: 206
+- Derivada y diferencial: 168
 - Introducción y números reales: 126
 - Funciones: 95
 
@@ -29,12 +29,13 @@ Las notas viven en `Banco/Análisis Matemático/` (AMI) y `Banco/Análisis Matem
 | ANA-PRE | 8 | E01–E08 | Clases prácticas Tema 1, clase práctica 1 |
 | ANA-LIM | 45 | E01–E51 (con huecos) | Clases prácticas Tema 1 (CP2–CP6) y clases de ejercicios 5, 6, 8 y 9 |
 | ANA-CON | 35 | E01–E48 (con huecos) | Clases de ejercicios 7, 8, 9 y 10 |
-| ANA-DER | 93 | E02–E98 | Cap. 3 de 2022 (la mayoría) + Clase 11 de ejercicios (E89–E91) + Clases 11 y 12 de ejercicios resueltos (E92–E98; solo enunciados, las soluciones quedan en los PDF) |
+| ANA-DER | 103 | E02–E108 | Cap. 3 de 2022 (la mayoría) + Clase 11 de ejercicios (E89–E91) + Clases 11 y 12 de ejercicios resueltos (E92–E98; solo enunciados, las soluciones quedan en los PDF) + Clase 11 de ejercicios, ej. 5 de la clase y estudio independiente 1–4 y 6 (E99–E104) + Clase 12 de ejercicios, estudio independiente 1–4 (E105–E108) |
 | ANA-EXD | 36 | E10–E45 | Colección de exámenes históricos de Juan Carlos, carpetas fuera de «Pruebas diana» (1999–2014) |
 | ANA-EXJ | 127 | E001–E431 (numeración compartida con AM2-EXJ) | Colección de exámenes «de Jaime» (1999–2016) |
 | ANA-EXH | 40 | Bloques E001–E004, E100–E122, E200–E223 (numeración compartida con AM2-EXH) | Colección «Pruebas diana» de Juan Carlos: 54 exámenes, 1999–2013 |
 | ANA-EXA | 4 | E01–E05 (la E04 se fusionó en ANA-CON-E45) | Examen Extraordinario de Análisis Matemático I, curso 2024-2025 (foto) |
 | ANA-REC | 29 | E01–E29 | Exámenes recientes en foto que la profesora mandó a mirar (ver detalle abajo) |
+| ANA-EX2627-EP1 | 2 | E01–E02 | Examen Intrasemestral 1 de Análisis Matemático I, curso 2026-2027 (PDF del examen y solución oficial, subidos por Dagmary el 2026-12-08) |
 
 ### El Tomo I (series ANA-TOM y ANA-COM)
 
@@ -47,6 +48,14 @@ Las notas viven en `Banco/Análisis Matemático/` (AMI) y `Banco/Análisis Matem
 29 notas nuevas y 16 referencias cruzadas en notas existentes, de 14 fotos: Extraordinario Curso 2023, Mundial Curso 2022, Final Curso 2021, Extraordinario Curso 2021, Extraordinario Curso 2022, Final Curso 2022, Extraordinario Curso 2024, Final 2024-2025, Tercera Convocatoria 2024-2025, TC 1 y TC 2 de 2024-2025, Intrasemestral 1 Curso 2022 (Variante A), Intrasemestral 2021 e Intrasemestral 1 2025-26. Solo enunciados impresos; las anotaciones manuscritas de corrección no se incorporan.
 
 Comparación de formato (hecha el 2026-11-28): frente a los 29 exámenes completos históricos, los 10 completos recientes suben en continuidad (58,6 % → 90 %), convergencia de sucesiones (55,2 % → 90 %) y Bolzano/raíces (34,5 % → 80 %), y **las series numéricas desaparecen (58,6 % → 0 %)**. La guía de estudio con el detalle está en `goals/exercise-banks-and-community-repository/files/guia-estudio-analisis-matematico-i.md`.
+
+### Serie ANA-EX2627-EP1 (Examen Intrasemestral 1, curso 2026-2027)
+
+2 notas nuevas del 2026-12-08, del examen del curso actual de Dagmary con su solución oficial (PDF subidos por ella esa noche): E01, Verdadero o falso sobre sucesiones (Límites), y E02, continuidad de una función a trozos (Continuidad). Es el primer examen del curso 2026-2027 en el banco; el Ordinario del 1 de diciembre todavía no está bankeado. La solución oficial NO se incorpora a las notas, como manda la regla del banco.
+
+### Clases 11 y 12 de ejercicios (2026-12-08)
+
+Los PDF «Clase 11. Ejercicios» y «Clase 12. Ejercicios» (Tema III, Derivada y diferencial), enviados por Dagmary el 2026-12-08, se cruzaron ejercicio a ejercicio contra el banco: **11 ejercicios ya estaban** (Clase 11: ej. 1–4 y 6 de la clase → ANA-DER-E92–E95 y E89; estudio independiente 7 y 8 → ANA-DER-E90 y E91; Clase 12: ej. 1–4 de la clase → ANA-DER-E96, E97, E98 y ANA-EXD-E40) y se les añadió la referencia cruzada; **10 son nuevos** (ANA-DER-E99–E108). El inciso d) de ANA-DER-E98, marcado [dudoso] porque el documento de respuestas no traía su enunciado, quedó confirmado con el texto exacto del documento de ejercicios. El enunciado del ejercicio de parámetros $a, b, c$ aparece dos veces en el PDF de la Clase 11 (estudio independiente, numerado 5 y 7); queda una sola nota, ANA-DER-E90. Los incisos c)–f) de ANA-DER-E106 aparecen también en ANA-DER-E06 (Cap. 3, ep. 3.1, ej. 6, incisos e)–h)); la batería completa es distinta y queda como nota propia, con el solape anotado.
 
 ## Advertencias vigentes (Análisis I)
 

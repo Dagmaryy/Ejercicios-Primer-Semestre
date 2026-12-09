@@ -3,8 +3,17 @@ id: ANA-DER-E92
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Concepto de derivada
+dificultad: media
+peso_examen: 1
 tipo: Cálculo
 fuente: Clase 11 de ejercicios resueltos, ejercicio 1
+evaluacion_viernes: no
+dominio: 0
+intentos: 0
+fallos: 0
+causa_error: 
+ultimo_intento: 
+proximo_repaso: 
 ---
 
 # Clase 11 (respuestas), ejercicio 1: Derivada por definición de $x^2 - x + 1$ y de $\ln x$
@@ -16,6 +25,9 @@ Utilizando la definición de la derivada, calcule la derivada de las siguientes 
 a) $f(x) = x^2 - x + 1$
 
 b) $f(x) = \ln x$
+
+## También aparece como
+- También aparece en: «Clase 11. Ejercicios. Análisis Matemático», ejercicio 1 de la clase (copia DOC-20261109-WA0023_5_axq2.pdf enviada por Dagmary el 2026-12-08).
 
 ## Registro
 

@@ -3,8 +3,17 @@ id: ANA-DER-E98
 asignatura: Análisis Matemático
 tema: Derivada y diferencial
 subtema: Continuidad y derivabilidad de una función a trozos
+dificultad: alta
+peso_examen: 1
 tipo: Análisis de propiedades
 fuente: Clase 12 de ejercicios resueltos, ejercicio 3
+evaluacion_viernes: no
+dominio: 0
+intentos: 0
+fallos: 0
+causa_error: 
+ultimo_intento: 
+proximo_repaso: 
 ---
 
 # Clase 12 (respuestas), ejercicio 3: Continuidad, derivabilidad y tangente de una función a trozos
@@ -21,7 +30,12 @@ b) Estudie la derivabilidad de $f$.
 
 c) Halle la ecuación de la recta tangente a la gráfica de $f$ en el punto de abscisa $x = \dfrac{\pi}{2}$.
 
-d) [dudoso] El enunciado exacto de este inciso no aparece en el documento de respuestas; por su desarrollo (que evalúa la tangente del inciso c) en el intervalo $\left[\dfrac{\pi}{4}, \dfrac{3\pi}{4}\right]$ y concluye que es paralela al eje $x$), se pregunta por la existencia de un punto de dicho intervalo en el que la recta tangente sea paralela al eje $x$.
+d) ¿Existirá algún punto $x \in \left[\dfrac{\pi}{4}, \dfrac{3\pi}{4}\right]$ donde la recta tangente sea paralela al eje $x$? En caso afirmativo calcula dicha recta tangente.
+
+> Nota: el enunciado exacto de este inciso quedó confirmado por el documento «Clase 12. Ejercicios. Análisis Matemático» (copia DOC-20261119-WA0006_6_u6gf.pdf enviada por Dagmary el 2026-12-08); antes estaba marcado [dudoso] porque el documento de respuestas no lo traía.
+
+## También aparece como
+- También aparece en: «Clase 12. Ejercicios. Análisis Matemático», ejercicio 3 de la clase (copia DOC-20261119-WA0006_6_u6gf.pdf enviada por Dagmary el 2026-12-08).
 
 ## Registro
 
