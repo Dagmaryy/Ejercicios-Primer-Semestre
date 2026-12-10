@@ -1,18 +1,18 @@
 # Índices de Análisis Matemático I y Análisis Matemático II
 
-Actualizado el 2026-12-08 con conteos verificados en disco. **Análisis Matemático I: 946 notas. Análisis Matemático II: 189 notas.** (Total de ambos bancos: 1.135.)
+Actualizado el 2026-12-10 con conteos verificados en disco. **Análisis Matemático I: 1.000 notas. Análisis Matemático II: 191 notas.** (Total de ambos bancos: 1.191.)
 
 Las notas viven en `Banco/Análisis Matemático/` (AMI) y `Banco/Análisis Matemático II/` (AMII), una carpeta por tema. El banco es solo de enunciados: las soluciones, cuando existen, están únicamente en los PDF fuente que subió Dagmary.
 
 ---
 
-# Análisis Matemático I — 946 notas
+# Análisis Matemático I — 1.000 notas
 
 ## Por tema (carpeta)
 
-- Límites: 351
-- Continuidad: 206
-- Derivada y diferencial: 168
+- Límites: 380
+- Continuidad: 208
+- Derivada y diferencial: 191
 - Introducción y números reales: 126
 - Funciones: 95
 
@@ -27,9 +27,9 @@ Las notas viven en `Banco/Análisis Matemático/` (AMI) y `Banco/Análisis Matem
 | ANA-CAP | 115 | E01–E121 (con huecos de fusiones) | Colecciones de ejercicios por capítulos, curso 2022: Cap. 1 «Introducción al Análisis Matemático», Cap. 2 «Funciones y sus límites. Continuidad», Cap. 3 «Derivada y diferencial» |
 | ANA-FUN | 62 | E01–E65 (con huecos) | Curso FUNCIONES (MSc. Valentina Badía Albanés, MATCOM-UH) |
 | ANA-PRE | 8 | E01–E08 | Clases prácticas Tema 1, clase práctica 1 |
-| ANA-LIM | 45 | E01–E51 (con huecos) | Clases prácticas Tema 1 (CP2–CP6) y clases de ejercicios 5, 6, 8 y 9 |
-| ANA-CON | 35 | E01–E48 (con huecos) | Clases de ejercicios 7, 8, 9 y 10 |
-| ANA-DER | 103 | E02–E108 | Cap. 3 de 2022 (la mayoría) + Clase 11 de ejercicios (E89–E91) + Clases 11 y 12 de ejercicios resueltos (E92–E98; solo enunciados, las soluciones quedan en los PDF) + Clase 11 de ejercicios, ej. 5 de la clase y estudio independiente 1–4 y 6 (E99–E104) + Clase 12 de ejercicios, estudio independiente 1–4 (E105–E108) |
+| ANA-LIM | 74 | E01–E80 (con huecos) | Clases prácticas Tema 1 (CP2–CP6) y clases de ejercicios 5, 6, 8 y 9 + Clases Prácticas sueltas 3–16 (E52–E80, 2026-12-10) |
+| ANA-CON | 37 | E01–E50 (con huecos) | Clases de ejercicios 7, 8, 9 y 10 + Clases Prácticas sueltas 9 y 11 (E49–E50, 2026-12-10) |
+| ANA-DER | 126 | E02–E131 | Cap. 3 de 2022 (la mayoría) + Clase 11 de ejercicios (E89–E91) + Clases 11 y 12 de ejercicios resueltos (E92–E98; solo enunciados, las soluciones quedan en los PDF) + Clase 11 de ejercicios, ej. 5 de la clase y estudio independiente 1–4 y 6 (E99–E104) + Clase 12 de ejercicios, estudio independiente 1–4 (E105–E108) + Clases Prácticas sueltas 14 y 16 (E109–E131, 2026-12-10) |
 | ANA-EXD | 36 | E10–E45 | Colección de exámenes históricos de Juan Carlos, carpetas fuera de «Pruebas diana» (1999–2014) |
 | ANA-EXJ | 127 | E001–E431 (numeración compartida con AM2-EXJ) | Colección de exámenes «de Jaime» (1999–2016) |
 | ANA-EXH | 40 | Bloques E001–E004, E100–E122, E200–E223 (numeración compartida con AM2-EXH) | Colección «Pruebas diana» de Juan Carlos: 54 exámenes, 1999–2013 |
@@ -53,6 +53,10 @@ Comparación de formato (hecha el 2026-11-28): frente a los 29 exámenes complet
 
 2 notas nuevas del 2026-12-08, del examen del curso actual de Dagmary con su solución oficial (PDF subidos por ella esa noche): E01, Verdadero o falso sobre sucesiones (Límites), y E02, continuidad de una función a trozos (Continuidad). Es el primer examen del curso 2026-2027 en el banco; el Ordinario del 1 de diciembre todavía no está bankeado. La solución oficial NO se incorpora a las notas, como manda la regla del banco.
 
+### Clases Prácticas sueltas 3–16 (2026-12-10)
+
+Las 13 hojas de Clase Práctica sueltas (MSc. Valentina Badía Albanés), enviadas por Dagmary el 2026-12-10, se revisaron página por página (171 págs.) y se cruzaron ejercicio a ejercicio contra el banco: **54 notas nuevas en Análisis I** (ANA-LIM-E52–E80: 29; ANA-CON-E49–E50: 2; ANA-DER-E109–E131: 23) y **2 notas nuevas en Análisis II** (AM2-CP-E01–E02, series de las hojas manuscritas mezcladas en los archivos de CP 11 y 12; solo viven en el vault, no suben al repo). Lo demás ya estaba banqueado (la CP 8 impresa entera, las CP 11 y 12 impresas casi enteras, la CP 13 entera vía las notas de la Clase 11, el archivo Tema I entero). Las dos baterías V/F nuevas van como una nota cada una, completas (CP 4, EI ej. 5 → ANA-LIM-E61; CP 6, EI ej. 10 → ANA-LIM-E73). Los ejercicios de Taylor y L'Hôpital de la CP 16 van en Análisis I por orden expresa (Taylor es materia de la asignatura; solo está recortada de este examen). La CP 15 no existe (nunca se pasó en clase). Correcciones al informe de revisión que dejó la transcripción: la CP 6 ej. 3 dice $(n+5)!$ y no hay errata (coincide con ANA-LIM-E12); la CP 5 EI 6 dice $9^{2n+3}$; la CP 5 EI 9 son cuadrados, no cubos; la CP 6 EI 1c es $(n+4)^2/4^n$; la CP 6 EI 9a es $1/(4+1)+1/(4^2+2)+\dots$; la CP 11 serie b) es $(1+1/(n+1))^{(n^3+1)/(n+5)}$; la CP 4 EI 5n es $x_n=(3^n+1)/(2\cdot 3^n+8)$ (el PDF de actualizaciones del cheatsheet trae $3^{n+1}$ por error de lectura, pendiente de corregir). Quedan pendientes de decisión de Dagmary: la discrepancia del inciso d) de ANA-TOM3-E63 (el libro trae $(1+\operatorname{arcsen} x)^{1/a^{x-1}}$; las dos copias manuscritas dicen $1/(a^x-1)$, y la resolución calcula $1/\ln a$) y los huecos de ANA-DER-E93 (puntos de a y b) y ANA-DER-E94 (redacción).
+
 ### Clases 11 y 12 de ejercicios (2026-12-08)
 
 Los PDF «Clase 11. Ejercicios» y «Clase 12. Ejercicios» (Tema III, Derivada y diferencial), enviados por Dagmary el 2026-12-08, se cruzaron ejercicio a ejercicio contra el banco: **11 ejercicios ya estaban** (Clase 11: ej. 1–4 y 6 de la clase → ANA-DER-E92–E95 y E89; estudio independiente 7 y 8 → ANA-DER-E90 y E91; Clase 12: ej. 1–4 de la clase → ANA-DER-E96, E97, E98 y ANA-EXD-E40) y se les añadió la referencia cruzada; **10 son nuevos** (ANA-DER-E99–E108). El inciso d) de ANA-DER-E98, marcado [dudoso] porque el documento de respuestas no traía su enunciado, quedó confirmado con el texto exacto del documento de ejercicios. El enunciado del ejercicio de parámetros $a, b, c$ aparece dos veces en el PDF de la Clase 11 (estudio independiente, numerado 5 y 7); queda una sola nota, ANA-DER-E90. Los incisos c)–f) de ANA-DER-E106 aparecen también en ANA-DER-E06 (Cap. 3, ep. 3.1, ej. 6, incisos e)–h)); la batería completa es distinta y queda como nota propia, con el solape anotado.
@@ -74,7 +78,7 @@ Los PDF «Clase 11. Ejercicios» y «Clase 12. Ejercicios» (Tema III, Derivada 
 
 ---
 
-# Análisis Matemático II — 189 notas
+# Análisis Matemático II — 191 notas
 
 Banco de la asignatura del segundo semestre, creado el 2026-11-28: lo que en las colecciones de exámenes caía después de L'Hôpital no se descartó, se clasificó aquí. Frontmatter con `asignatura: Análisis Matemático II`.
 
@@ -83,7 +87,7 @@ Banco de la asignatura del segundo semestre, creado el 2026-11-28: lo que en las
 - Integrales: 63
 - Aplicaciones de la integral: 24
 - Verdadero o falso: 69
-- Series: 17
+- Series: 19
 - Integrales impropias: 7
 - Ecuaciones diferenciales: 3
 - Continuidad (de varias variables): 2
@@ -98,6 +102,7 @@ Banco de la asignatura del segundo semestre, creado el 2026-11-28: lo que en las
 | AM2-EXH | 59 | E001–E227 (numeración compartida con ANA-EXH; bloques E001–E004, E100–E128, E200–E227) | Colección «Pruebas diana» de Juan Carlos |
 | AM2-VF | 72 | E01–E82 (la numeración sigue el nº de ítem de la batería; sin nota propia los ítems 2, 3, 8, 9, 10, 32, 60, 69, 74, 76 y 83, ya presentes en el banco y registrados como referencias cruzadas en ANA-EXJ-E117, ANA-EXJ-E313, ANA-DER-E29, ANA-EXJ-E025, ANA-EXJ-E309, AM2-EXJ-E210, ANA-EXH-E213, ANA-EXJ-E022 y AM2-MIG-E11) | Segundo TCC de Análisis Matemático II, curso 2007-2008: batería de 83 proposiciones de verdadero o falso (PDF «Verdaderos y Falsos», subido el 2026-11-28; el documento trae las respuestas desarrolladas, que NO se incorporan al banco) |
 | AM2-MIG | 11 | E01–E11 | Ejercicios de examen COMPLETOS y fieles que viven en este banco por la regla de fidelidad (al menos un inciso de Análisis II → la nota entera va a Análisis II): E01 ← ANA-EXJ-E023, E02 ← ANA-EXJ-E344, E03 ← ANA-EXJ-E347, E04 ← ANA-EXJ-E346, E05 ← ANA-EXJ-E104, E06 ← ANA-EXJ-E110, E07 ← ANA-EXJ-E130 (estos siete de la colección «de Jaime»), E08 ← ANA-EXJ-E339 (con el inciso c de AM2-EXD-E01 fusionado), E09 ← ANA-EXJ-E341 (con el inciso d de AM2-EXD-E03 fusionado), E10 ← ANA-EXH-E114 y E11 ← ANA-EXH-E102 (estos dos de «Pruebas diana») |
+| AM2-CP | 2 | E01–E02 | Clases Prácticas sueltas 11 y 12 (MSc. Valentina Badía Albanés): ejercicios de series en hojas manuscritas mezcladas en los archivos («Pág 267 #2», 5 series; «pág 294», 3 series). Solo viven en el vault; no suben al repo (Análisis II reservado para el segundo semestre) |
 
 ## Advertencias vigentes (Análisis II)
 
