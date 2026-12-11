@@ -1,18 +1,18 @@
 # Índices de Análisis Matemático I y Análisis Matemático II
 
-Actualizado el 2026-12-10 con conteos verificados en disco. **Análisis Matemático I: 1.000 notas. Análisis Matemático II: 191 notas.** (Total de ambos bancos: 1.191.)
+Actualizado el 2026-12-11 con conteos verificados en disco. **Análisis Matemático I: 1.004 notas. Análisis Matemático II: 191 notas.** (Total de ambos bancos: 1.195.)
 
 Las notas viven en `Banco/Análisis Matemático/` (AMI) y `Banco/Análisis Matemático II/` (AMII), una carpeta por tema. El banco es solo de enunciados: las soluciones, cuando existen, están únicamente en los PDF fuente que subió Dagmary.
 
 ---
 
-# Análisis Matemático I — 1.000 notas
+# Análisis Matemático I — 1.004 notas
 
 ## Por tema (carpeta)
 
-- Límites: 380
-- Continuidad: 208
-- Derivada y diferencial: 191
+- Límites: 381
+- Continuidad: 210
+- Derivada y diferencial: 192
 - Introducción y números reales: 126
 - Funciones: 95
 
@@ -36,6 +36,7 @@ Las notas viven en `Banco/Análisis Matemático/` (AMI) y `Banco/Análisis Matem
 | ANA-EXA | 4 | E01–E05 (la E04 se fusionó en ANA-CON-E45) | Examen Extraordinario de Análisis Matemático I, curso 2024-2025 (foto) |
 | ANA-REC | 29 | E01–E29 | Exámenes recientes en foto que la profesora mandó a mirar (ver detalle abajo) |
 | ANA-EX2627-EP1 | 2 | E01–E02 | Examen Intrasemestral 1 de Análisis Matemático I, curso 2026-2027 (PDF del examen y solución oficial, subidos por Dagmary el 2026-12-08) |
+| ANA-EX2627-EX | 4 | E01–E04 | Examen Extraordinario de Análisis Matemático I, curso 2026-2027 (foto del examen subida por Dagmary el 2026-12-11) |
 
 ### El Tomo I (series ANA-TOM y ANA-COM)
 
@@ -52,6 +53,11 @@ Comparación de formato (hecha el 2026-11-28): frente a los 29 exámenes complet
 ### Serie ANA-EX2627-EP1 (Examen Intrasemestral 1, curso 2026-2027)
 
 2 notas nuevas del 2026-12-08, del examen del curso actual de Dagmary con su solución oficial (PDF subidos por ella esa noche): E01, Verdadero o falso sobre sucesiones (Límites), y E02, continuidad de una función a trozos (Continuidad). Es el primer examen del curso 2026-2027 en el banco; el Ordinario del 1 de diciembre todavía no está bankeado. La solución oficial NO se incorpora a las notas, como manda la regla del banco.
+
+### Serie ANA-EX2627-EX (Examen Extraordinario, curso 2026-2027)
+
+4 notas nuevas del 2026-12-11, del Extraordinario del curso actual (foto del examen subida por Dagmary esa mañana): E01, Verdadero o falso sobre sucesiones (Límites); E02, continuidad y derivabilidad de una función a trozos con parámetros a y b (Continuidad); E03, Verdadero o falso sobre una función continua con límites finitos en ±∞ (Continuidad); E04, las tangentes a una parábola se cortan en la abscisa media (Derivada y diferencial). Los 4 enunciados son nuevos como tales en el banco (la idea de E01a ya existía en versión de subsucesiones, ANA-LIM-E20a y ANA-TOM2-E18a; la de E04 no tiene equivalente previo). El Ordinario del 1 de diciembre sigue sin banquear.
+
 
 ### Clases Prácticas sueltas 3–16 (2026-12-10)
 
